@@ -1451,6 +1451,12 @@
   ],
   "fotosFijas": {
     "_nota": "Fotos que reemplazan a la del proveedor cuando la suya está equivocada (id de la fila → fotos).",
+    "cu-medical-cu-sp1-auto": [
+      "img/venta/cu-medical-cu-sp1-auto.jpg",
+      "img/venta/web-cu-sp1-auto-etiquetas.jpg",
+      "img/venta/web-cu-sp1-auto-prueba.jpg",
+      "img/venta/web-cu-sp1-auto-bateria.jpg"
+    ],
     "perlove-099414": [
       "img/venta/perlove-rx-digital.jpg"
     ],
