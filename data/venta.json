@@ -1838,10 +1838,61 @@
   },
   "cadena-frio": {
    "slug": "refrigeradoras-de-medicamentos-y-vacunas",
-   "h1": "Cadena de frío",
+   "h1": "Refrigeradoras de medicamentos y vacunas",
    "titulo": "Refrigeradoras de medicamentos y vacunas: precios en Perú",
-   "descripcion": "Refrigeradoras de medicamentos y vacunas, congeladores de laboratorio y conservadoras de banco de sangre, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-   "entrada": "Refrigeradoras y congeladores de uso médico, que no son lo mismo que una refrigeradora doméstica: mantienen la temperatura estable dentro del rango exigido, llevan registro y alarma de temperatura, y es lo que pide DIGEMID para conservar vacunas y medicamentos."
+   "descripcion": "Refrigeradoras de medicamentos y vacunas de +2 a +8 °C, de 130 a 525 litros, congeladores de laboratorio y conservadoras de banco de sangre. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
+   "entrada": "Refrigeradoras y congeladores de uso médico, que no son lo mismo que una refrigeradora doméstica: mantienen la temperatura estable dentro del rango exigido, llevan registro y alarma de temperatura, y es lo que pide DIGEMID para conservar vacunas y medicamentos. Aquí están los modelos que tenemos, con su capacidad y su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "rangos": {
+    "medicamentos": "refrigeradora de medicamentos"
+   },
+   "guia": [
+    {
+     "h": "¿Por qué no sirve una refrigeradora doméstica?",
+     "p": "Es la pregunta que más nos hacen, y la respuesta no es comercial: una refrigeradora de casa <b>no mantiene el rango</b>.<br><br>Una doméstica enfría por ciclos y por convección natural. Eso significa que el fondo baja de 0 °C y congela, la puerta sube de 8 °C cada vez que se abre, y entre el estante de arriba y el cajón de abajo puede haber cinco o seis grados de diferencia. Una vacuna congelada se pierde igual que una vacuna caliente, y no se nota a simple vista.<br><br>Una <b>refrigeradora de medicamentos</b> está construida para lo contrario: aire forzado o pared refrigerada para que todo el interior esté a la misma temperatura, control que no deja bajar de +2 °C, pantalla con la temperatura a la vista, registro del histórico, <b>alarma de alta y de baja</b> con respaldo de batería, y cerradura.<br><br>Y hay una razón práctica además de la técnica: en una inspección de DIGEMID o en un expediente del Estado, una refrigeradora doméstica <b>no se acepta</b> para conservar productos farmacéuticos. No es cuestión de criterio del inspector."
+    },
+    {
+     "h": "¿Qué temperatura necesita lo que voy a guardar?",
+     "p": "De esto depende el equipo, y es lo primero que hay que tener claro.<br><br><b>+2 a +8 °C · refrigeración.</b> Vacunas del calendario, insulinas, biológicos, sueros, reactivos, colirios. Es el rango de la gran mayoría de lo que guarda una farmacia, un centro de salud o un consultorio. Aquí van las refrigeradoras de medicamentos y vacunas.<br><br><b>+4 °C · banco de sangre.</b> Los concentrados de glóbulos rojos se conservan refrigerados en un rango estrecho alrededor de +4 °C, en un equipo dedicado y con registro continuo. No se guardan junto con medicamentos.<br><br><b>−20 a −40 °C · congelación.</b> Plasma, muestras, reactivos y controles de laboratorio. Congelador vertical de laboratorio, no un congelador de alimentos: lo que importa es que no haya ciclo de descongelado automático, porque ese ciclo sube la temperatura a propósito.<br><br><b>−86 °C · ultracongelación.</b> Muestras biológicas, ADN y ARN, líneas celulares y algunas vacunas. Es otro tipo de equipo y otro orden de precio.<br><br>Si vas a guardar cosas de dos rangos distintos, son dos equipos. No existe uno que haga bien las dos cosas."
+    },
+    {
+     "h": "¿Qué capacidad necesito?",
+     "p": "La capacidad se mide en litros útiles de cámara y manda el volumen que guardas, no el tamaño del local. Como orientación:<br><br><b>130 litros</b> · consultorio, farmacia o botica, puesto de salud, tópico. Cabe debajo del mesón y alcanza para el stock de una semana.<br><b>315 litros</b> · centro de salud, farmacia con rotación, servicio de inmunizaciones, laboratorio pequeño. Es la medida más pedida.<br><b>525 litros o más</b> · almacén de establecimiento, red de salud, droguería, clínica. Menos aperturas de puerta por unidad guardada, que es lo que de verdad cuida la temperatura.<br><br>Dos consejos que ahorran plata. El primero: no compres justo. Una refrigeradora llena hasta el tope pierde circulación de aire y deja de ser uniforme, así que el criterio es ocupar más o menos dos tercios. El segundo: cuenta las aperturas de puerta, no solo las cajas. Donde se abre mucho conviene subir un tamaño o separar en dos equipos, porque cada apertura es un pico de temperatura."
+    },
+    {
+     "h": "Lo que pide la norma en el Perú",
+     "p": "Hay dos normas distintas y conviene no confundirlas.<br><br><b>Para vacunas:</b> desde enero de 2026 rige la <b>NTS N° 242-MINSA/DGIESP-2026</b>, «Norma Técnica de Salud para el Manejo de la Cadena de Frío en Inmunizaciones», aprobada por la <b>R.M. N° 074-2026/MINSA</b>. Esta norma <b>derogó</b> la R.M. N° 497-2017/MINSA, que era la que aprobaba la conocida NTS N° 136-MINSA/2017. Si tu expediente o tu procedimiento interno todavía cita la NTS 136, está desactualizado. La norma alcanza tanto a los establecimientos públicos como a los privados que conservan, manejan, transportan o distribuyen vacunas.<br><br><b>Para medicamentos en general:</b> el <b>Manual de Buenas Prácticas de Almacenamiento</b> aprobado por la <b>R.M. N° 132-2015/MINSA</b>, que es lo que revisa DIGEMID en farmacias, boticas, droguerías y almacenes. En lo que toca al frío pide, en resumen: instrumentos de control de temperatura <b>calibrados y verificados por lo menos una vez al año</b>, como mínimo un termómetro de máxima y mínima, <b>mapeo de temperatura</b> para ubicar los puntos más fríos y más calientes, procedimientos escritos de control y registro, y un programa de mantenimiento preventivo de los equipos.<br><br>Traducido a la compra: el equipo es solo la mitad. La otra mitad son el termómetro calibrado con su certificado, el registro de temperatura y el mantenimiento. Pregúntanos por eso antes de comprar, no después de la inspección."
+    },
+    {
+     "h": "Cómo se compra una refrigeradora en el Estado",
+     "p": "Si el equipo es para un establecimiento público, el expediente no suele pedir «una refrigeradora de 315 litros»: pide un <b>código</b>.<br><br>El Ministerio de Salud mantiene un listado de denominaciones de equipamiento, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>, donde cada tipo de equipo tiene el suyo. El que corresponde aquí es el <b>D-288, REFRIGERADORA PARA MEDICAMENTOS</b>. Ese código es una partida del programa médico arquitectónico: dice qué equipo va en qué ambiente, no qué modelo hay que comprar.<br><br>Lo que mucha gente confunde: <b>la denominación no fija la capacidad ni el rango que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta una refrigeradora de medicamentos en Perú?",
+     "r": "Depende de la capacidad. Una refrigeradora de medicamentos y vacunas de +2 a +8 °C cuesta entre {medicamentos_min} ({medicamentos_min_cap}) y {medicamentos_max} ({medicamentos_max_cap}), con IGV incluido. Los equipos de banco de sangre, los congeladores de laboratorio y los ultracongeladores de −86 °C están en otro orden de precio: los verás arriba, en la lista."
+    },
+    {
+     "q": "¿Sirve una refrigeradora doméstica para guardar vacunas?",
+     "r": "No. Una refrigeradora doméstica congela en el fondo, se calienta en la puerta y no tiene registro ni alarma de temperatura, así que no garantiza el rango de +2 a +8 °C. Además no se acepta en una inspección de DIGEMID ni en un expediente del Estado para conservar productos farmacéuticos."
+    },
+    {
+     "q": "¿Qué norma rige hoy la cadena de frío de vacunas en el Perú?",
+     "r": "La NTS N° 242-MINSA/DGIESP-2026, aprobada por la R.M. N° 074-2026/MINSA y publicada el 22 de enero de 2026. Reemplazó a la NTS N° 136-MINSA/2017, cuya resolución quedó derogada. Para medicamentos en general, lo que revisa DIGEMID es el Manual de Buenas Prácticas de Almacenamiento de la R.M. N° 132-2015/MINSA."
+    },
+    {
+     "q": "¿Qué código NTS corresponde a una refrigeradora de medicamentos?",
+     "r": "El D-288, REFRIGERADORA PARA MEDICAMENTOS, del listado de denominaciones NTS N° 113-MINSA/DGIEM-V.01. Ten presente que el código identifica el tipo de equipo y el ambiente donde va, no la capacidad ni el rango: eso lo fija la especificación técnica de cada expediente."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   }
  },
  "codigosEquipo": {
