@@ -1780,61 +1780,448 @@
    "foto": "edan-100806",
    "slug": "monitores-de-signos-vitales",
    "h1": "Monitores de signos vitales",
-   "titulo": "Monitores de signos vitales: precios en Perú",
-   "descripcion": "Monitores multiparámetro, pulsioxímetros y monitores para UCI, con stock en Lima. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
-   "entrada": "Monitores de cabecera, de transporte y de UCI, pulsioxímetros de mesa y de mano. Aquí están los modelos que tenemos, con su precio con IGV. Lo que define el precio es el número de parámetros (ECG, SpO2, presión, temperatura, capnografía), el tamaño de la pantalla y si lleva impresora."
+   "titulo": "Monitores de signos vitales en Perú: precios y modelos",
+   "descripcion": "Monitores de signos vitales de 5 a 8 parámetros, monitores modulares y pulsioxímetros, de 8 a 17 pulgadas. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
+   "entrada": "Monitores de signos vitales desde el de triaje hasta el modular de UCI, y pulsioxímetros de mano y de sobremesa. Aquí están los modelos que tenemos, con su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "rangos": {
+    "monitor": "monitor de signos vitales",
+    "oximetro": "pulsioxímetro"
+   },
+   "guia": [
+    {
+     "h": "¿Qué son «5 parámetros» y cuándo necesitas más?",
+     "p": "Cuando una especificación dice «monitor de 5 parámetros» se refiere casi siempre a los mismos cinco: <b>ECG, respiración, SpO₂, presión no invasiva y temperatura</b>. Con eso trabaja la gran mayoría de los servicios: hospitalización, emergencia, recuperación, sala de partos, consultorio.<br><br>Los parámetros que se agregan después son los caros y los que de verdad distinguen un servicio crítico:<br><br><b>etCO₂ (capnografía)</b> · paciente intubado, sedación, transporte ventilado. Si hay vía aérea artificial, esto deja de ser opcional.<br><b>Presión invasiva (PI)</b> · UCI y sala de operaciones, una o dos líneas.<br><b>Gasto cardiaco, gases anestésicos, BIS</b> · quirófano y UCI de alta complejidad.<br><br>Un consejo que ahorra plata de verdad: no compres etCO₂ o PI «por si acaso». Son módulos caros, con consumibles propios, y en un servicio que no los usa terminan apagados. Compra los cinco y deja el equipo <b>preparado para ampliarse</b>, que es distinto de comprarlo ampliado."
+    },
+    {
+     "h": "Preconfigurado o modular",
+     "p": "Un monitor <b>preconfigurado</b> trae sus parámetros fijos de fábrica. Es más barato, más simple y no se le pierden piezas. Para hospitalización, emergencia y recuperación es lo correcto.<br><br>Un monitor <b>modular</b> acepta módulos que se insertan y se sacan. La ventaja real no es ampliarlo: es que <b>el módulo viaja con el paciente</b>. Se saca de la UCI, se lleva en la camilla y se enchufa en el monitor de tomografía sin perder el registro. Si tu hospital mueve pacientes críticos entre servicios, eso vale lo que cuesta. Si no los mueve, es dinero parado.<br><br>Ojo con una trampa de presupuesto: en varios equipos modulares <b>los módulos se cotizan aparte</b>. Un monitor modular «barato» puede terminar costando más que un preconfigurado completo. Pregunta siempre qué módulos entran en el precio."
+    },
+    {
+     "h": "Tamaño de pantalla, impresora y central",
+     "p": "<b>Pantalla.</b> De 8 a 10 pulgadas para un carro de triaje o una camilla; de 12 a 15 para hospitalización y UCI, donde la curva se lee desde el pasillo; de 17 para una cabecera que se mira de lejos. El tamaño es comodidad de lectura, no calidad de medición.<br><br><b>Impresora térmica.</b> Útil donde hay que dejar la tira en la historia clínica. Suma costo de equipo y papel; si el servicio ya registra en sistema, sobra.<br><br><b>Central de monitoreo.</b> Si vas a comprar varios monitores para una misma área, decide <b>ahora</b> si habrá central. Conectar después monitores de marcas distintas es caro o imposible, y es el arrepentimiento más común que escuchamos.<br><br><b>Batería.</b> Para traslados internos pregunta las horas reales con la pantalla encendida y midiendo, no el dato de catálogo en reposo.<br><br><b>Consumibles.</b> Brazaletes de varios tamaños, sensor de SpO₂ adulto y pediátrico, cables de ECG. Son baratos de uno en uno y caros cuando faltan."
+    },
+    {
+     "h": "Cómo se compra un monitor en el Estado",
+     "p": "El expediente de un establecimiento público pide un <b>código</b> del listado de denominaciones del Ministerio de Salud, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>. Los que corresponden aquí son el <b>D-18, MONITOR DE FUNCIONES VITALES DE 5 PARÁMETROS</b>, el <b>D-17, PULSIOXÍMETRO</b> y el <b>D-334, PULSIOXÍMETRO PORTÁTIL</b>.<br><br>Fíjate en esto, que se repite mucho: la denominación dice «de 5 parámetros», pero eso no significa que la EETT pida solo cinco. Varias entidades usan el código D-18 y luego exigen capnografía o presión invasiva en la especificación. El código no manda; manda la EETT.<br><br>Lo que mucha gente confunde: <b>la denominación no fija lo que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta un monitor de signos vitales en Perú?",
+     "r": "Los monitores de signos vitales que tenemos van de {monitor_min} a {monitor_max} con IGV, según el tamaño de pantalla, el número de parámetros y si son preconfigurados o modulares. Un pulsioxímetro, que mide solo SpO₂ y pulso, va de {oximetro_min} a {oximetro_max}."
+    },
+    {
+     "q": "¿Qué parámetros incluye un monitor de 5 parámetros?",
+     "r": "ECG, respiración, saturación de oxígeno (SpO₂), presión arterial no invasiva y temperatura. Los que se agregan después son capnografía (etCO₂), presión invasiva y, en alta complejidad, gasto cardiaco o gases anestésicos."
+    },
+    {
+     "q": "¿Conviene un monitor modular?",
+     "r": "Conviene si el hospital traslada pacientes críticos entre servicios, porque el módulo viaja con el paciente sin perder el registro. Si no, un preconfigurado cuesta menos y hace lo mismo. Ojo: en varios equipos modulares los módulos se cotizan aparte, así que pregunta qué entra en el precio."
+    },
+    {
+     "q": "¿Puedo conectarlos a una central de monitoreo?",
+     "r": "Sí, pero decídelo antes de comprar. Conectar después monitores de marcas distintas a una misma central es caro o directamente imposible. Si vas a equipar un área completa, conviene definir la central desde la primera compra."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   },
   "reanimacion": {
    "foto": "cu-medical-dea",
    "slug": "desfibriladores-y-dea",
    "h1": "Desfibriladores y reanimación",
-   "titulo": "Desfibriladores y DEA: precios en Perú",
-   "descripcion": "Desfibriladores con monitor, DEA de acceso público y coches de paro, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
-   "entrada": "Desfibriladores bifásicos con monitor para emergencia y UCI, desfibriladores externos automáticos (DEA) para ambulancias, colegios y empresas, y coches de paro equipados. El DEA es el de uso guiado por voz, pensado para que lo use personal no médico; el desfibrilador con monitor es el de uso hospitalario, con paletas y marcapaso."
+   "titulo": "Desfibriladores y DEA en Perú: precios y modelos",
+   "descripcion": "Desfibriladores externos automáticos (DEA) y desfibriladores con monitor y paletas, laringoscopios y coches de paro. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
+   "entrada": "Equipos de reanimación: desfibriladores externos automáticos para respuesta rápida, desfibriladores con monitor y paletas para emergencia y UCI, laringoscopios y coches de paro. Aquí están los modelos que tenemos, con su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "rangos": {
+    "dea": "desfibrilador externo automático",
+    "monitor": "desfibrilador con monitor"
+   },
+   "guia": [
+    {
+     "h": "¿DEA o desfibrilador con monitor? Es la decisión que define el precio",
+     "p": "Son dos equipos distintos para dos situaciones distintas, y confundirlos sale caro.<br><br>El <b>DEA</b>, desfibrilador externo automático, está hecho para que lo use <b>alguien que no es médico</b>. Se pegan dos parches, el equipo analiza el ritmo solo y decide si corresponde descargar. Guía por voz paso a paso. No muestra trazado para interpretar ni deja elegir la energía, porque justamente eso es lo que no se le quiere pedir a un socorrista. Va en recepciones, gimnasios, colegios, oficinas, ambulancias y pasillos de hospital.<br><br>El <b>desfibrilador con monitor y paletas</b> lo usa personal clínico. Muestra el ECG en pantalla, permite <b>descarga manual sincronizada</b> (cardioversión), trae paletas externas reutilizables y casi siempre <b>marcapaso transcutáneo</b>. Es lo que pide un tópico de emergencia, una sala de operaciones, una UCI o una ambulancia medicalizada.<br><br>Regla práctica: si quien va a usarlo no sabe leer un ECG, es un DEA. Si hay que hacer cardioversión o estimular, es desfibrilador con monitor. Un DEA no reemplaza al segundo, por más que los dos «desfibrilen»."
+    },
+    {
+     "h": "Qué mirar en un DEA antes de comprarlo",
+     "p": "<b>Automático o semiautomático.</b> El totalmente automático descarga solo cuando detecta el ritmo; el semiautomático avisa y espera que alguien apriete el botón. Para personal no entrenado el automático quita una duda de encima.<br><br><b>Parches: cuántos vienen y cuánto duran.</b> Es el costo escondido del DEA. Los parches vencen —normalmente a los dos años— y se gastan en cada uso. Pregunta siempre si el precio incluye un juego de repuesto y cuánto cuesta reponerlo.<br><br><b>Batería.</b> Las hay de larga vida no recargable, que duran años y se cambian de una vez, y recargables, que piden base. Para un equipo que va a estar colgado en una pared sin que nadie lo toque, la de larga vida da menos problemas.<br><br><b>Pediátrico.</b> Se resuelve con parches pediátricos o con una llave que baja la energía. Si el lugar recibe niños, confírmalo antes.<br><br><b>Autochequeo.</b> Un DEA serio se prueba solo y avisa con una luz o un pitido si algo está mal. Sin eso, nadie se entera de que el equipo murió hasta el día que se necesita."
+    },
+    {
+     "h": "Energía, paletas y marcapaso en el desfibrilador con monitor",
+     "p": "<b>Energía.</b> El estándar en desfibriladores bifásicos de hospital llega hasta <b>360 J</b>. Más joules no es mejor: lo que importa es que la onda sea bifásica, que compense la impedancia del paciente y que el equipo cargue rápido.<br><br><b>Paletas o parches.</b> Las paletas externas reutilizables no tienen costo por uso y sirven para toda la vida del equipo. Los parches adhesivos permiten descarga sin manos y monitoreo continuo, pero se compran de nuevo cada vez. La mayoría de servicios tiene las dos cosas.<br><br><b>Marcapaso transcutáneo.</b> Es lo que convierte al desfibrilador en un equipo de emergencia completo: permite estimular una bradicardia sintomática mientras se resuelve el caso. Casi todas las EETT de emergencia lo piden.<br><br><b>Parámetros adicionales.</b> SpO₂, presión no invasiva y capnografía suelen ser opcionales. Súbelos solo si el equipo va a trabajar como monitor de traslado: en un carro de paro que vive al lado de un monitor, se pagan dos veces.<br><br><b>Batería.</b> Pregunta cuántas descargas a máxima energía da con la batería llena. Ese número, y no las horas de monitoreo, es el que dice si el equipo aguanta un traslado."
+    },
+    {
+     "h": "Cómo se compra un desfibrilador en el Estado",
+     "p": "Si el equipo es para un establecimiento público, el expediente no pide «un desfibrilador»: pide un <b>código</b> del listado de denominaciones del Ministerio de Salud, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>.<br><br>Aquí los dos que corresponden son el <b>D-373, DESFIBRILADOR EXTERNO AUTOMÁTICO</b> y el <b>D-447, DESFIBRILADOR CON MONITOR Y PALETAS EXTERNAS</b>. Son partidas del programa médico arquitectónico: dicen qué equipo va en qué ambiente.<br><br>Lo que mucha gente confunde: <b>la denominación no fija lo que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta un desfibrilador en Perú?",
+     "r": "Depende del tipo. Un desfibrilador externo automático (DEA) va de {dea_min} a {dea_max} con IGV. Un desfibrilador con monitor y paletas, que es el de uso clínico, está entre {monitor_min} y {monitor_max} según los parámetros que lleve."
+    },
+    {
+     "q": "¿Cuál es la diferencia entre un DEA y un desfibrilador con monitor?",
+     "r": "El DEA analiza el ritmo solo y guía por voz, para que lo use personal no médico; no muestra trazado ni permite elegir la energía. El desfibrilador con monitor muestra el ECG, permite cardioversión sincronizada manual y suele traer marcapaso transcutáneo: lo usa personal clínico en emergencia, sala de operaciones y UCI."
+    },
+    {
+     "q": "¿Los parches del DEA se cambian?",
+     "r": "Sí. Los parches vencen, normalmente a los dos años, y se gastan en cada uso, así que son un costo recurrente. Al cotizar pregúntanos si el precio incluye un juego de repuesto y cuánto cuesta reponerlo: es la parte que la gente olvida presupuestar."
+    },
+    {
+     "q": "¿Qué código NTS corresponde a un desfibrilador?",
+     "r": "El D-373 para el desfibrilador externo automático y el D-447 para el desfibrilador con monitor y paletas externas, del listado NTS N° 113-MINSA/DGIEM-V.01. El código identifica el tipo de equipo y el ambiente donde va, no sus características: eso lo fija la especificación técnica de cada expediente."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   },
   "diagnostico": {
    "slug": "equipos-de-diagnostico-clinico",
    "h1": "Equipos de diagnóstico",
-   "titulo": "Electrocardiógrafos, tensiómetros y equipos de diagnóstico: precios en Perú",
-   "descripcion": "Electrocardiógrafos, espirómetros, MAPA, tensiómetros, estetoscopios y equipos de otorrino y oftalmología, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-   "entrada": "Es la familia más variada: desde un estetoscopio hasta un electrocardiógrafo de 12 canales o un oftalmoscopio indirecto. Aquí están todos los equipos con su precio con IGV, para que ubiques rápido lo que buscas."
+   "titulo": "Equipos de diagnóstico clínico en Perú: precios y modelos",
+   "descripcion": "Electrocardiógrafos de 3, 6 y 12 canales, tensiómetros aneroides, sets de diagnóstico con otoscopio y oftalmoscopio, dermatoscopios, espirómetros y audiómetros. Precios con IGV y entrega en Lima y provincias.",
+   "entrada": "Lo que equipa un consultorio y un tópico: electrocardiógrafos, tensiómetros, sets de diagnóstico con otoscopio y oftalmoscopio, dermatoscopios, espirómetros, audiómetros y holter. Aquí están los modelos que tenemos, con su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "rangos": {
+    "ecg": "electrocardiógrafo",
+    "tensiometro": "tensiómetro",
+    "set": "set de diagnóstico"
+   },
+   "guia": [
+    {
+     "h": "Electrocardiógrafo: 3, 6 o 12 canales no es lo que parece",
+     "p": "Conviene aclararlo porque la confusión está en todas partes: <b>todos los electrocardiógrafos clínicos toman las 12 derivaciones</b>. Los «canales» son cuántas de esas derivaciones se <b>imprimen a la vez</b>.<br><br><b>3 canales</b> · imprime de a tres y el trazado completo sale en cuatro bloques. Papel angosto, equipo compacto, precio bajo. Perfecto para consultorio, tópico y chequeos.<br><b>6 canales</b> · dos bloques. Es el punto cómodo para un centro médico con volumen.<br><b>12 canales</b> · las doce en una hoja, que es lo que quiere un cardiólogo para comparar derivaciones y medir intervalos en el mismo latido. Emergencia, cardiología y preoperatorio.<br><br>Qué más mirar: <b>interpretación automática</b> (ayuda, no reemplaza al médico), <b>memoria y exportación</b> a PDF o USB si vas a archivar, <b>batería</b> si el equipo se mueve entre consultorios, y el <b>formato del papel</b>. Ese último es el que te amarra: un papel raro que solo trae el proveedor es un problema a los dos años."
+    },
+    {
+     "h": "Tensiómetro aneroide: de mano, de mesa, de pared o rodable",
+     "p": "La medición es la misma; lo que cambia es dónde vive el equipo y eso decide si se usa bien.<br><br><b>De mano</b> · visita domiciliaria, campaña, ronda.<br><b>De mesa</b> · escritorio del consultorio.<br><b>De pared</b> · tópico y consultorio fijo. No se cae, no se pierde y siempre está a la misma altura.<br><b>Rodable</b> · se lleva a la cama del paciente en hospitalización.<br><br>Lo que de verdad importa en un aneroide: <b>el brazalete correcto</b>. Un brazalete chico en un brazo grande sobreestima la presión, y eso diagnostica hipertensos que no lo son. Si atiendes adultos de todas las tallas, pide el juego con brazalete grande; si ves niños, el pediátrico es obligatorio, no opcional.<br><br>Y una advertencia honesta: el aneroide <b>se descalibra con el uso y con los golpes</b>. Hay que verificarlo periódicamente contra un patrón. Es barato hacerlo y caro no hacerlo."
+    },
+    {
+     "h": "Sets de diagnóstico: xenón, LED y la decisión del mango",
+     "p": "Un set de diagnóstico es otoscopio más oftalmoscopio sobre un mango común. Tres decisiones y ya está.<br><br><b>La luz.</b> El <b>LED</b> da luz blanca de alta reproducción de color, no se calienta y dura prácticamente toda la vida del equipo. El xenón-halógeno tira a amarillo y la lámpara se cambia. Hoy casi no hay motivo para no ir a LED.<br><br><b>El mango.</b> A <b>pilas</b> es más barato y nunca te deja sin equipo si tienes repuestos; <b>recargable</b> sale más a cuenta con uso diario y evita la basura de pilas, pero necesita su base y, con los años, cambiar la batería. Para un consultorio que atiende todos los días, recargable; para uno de dos tardes por semana, pilas.<br><br><b>La gama.</b> La diferencia real entre una gama básica y una superior está en la óptica del oftalmoscopio: apertura, filtros y enfoque. Si vas a hacer fondo de ojo de verdad —y no solo descartar— ahí sí se nota.<br><br>Si lo que necesitas es solo mirar oídos y garganta, un otoscopio solo cuesta mucho menos que el set. No compres oftalmoscopio para que se quede en el cajón."
+    },
+    {
+     "h": "Cómo se compra equipamiento de consultorio en el Estado",
+     "p": "El expediente de un establecimiento público pide un <b>código</b> del listado de denominaciones del Ministerio de Salud, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>. En esta familia aparecen, entre otros, el <b>D-1, ELECTROCARDIÓGRAFO</b> y el <b>D-131, PANTOSCOPIO</b>.<br><br>En equipamiento de consultorio pasa algo particular: como son montos bajos, muchas veces se compran por <b>contratación directa o compra menor</b>, y lo que define es la ficha técnica y el plazo. Aun así la lógica es la misma.<br><br>Lo que mucha gente confunde: <b>la denominación no fija lo que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta un electrocardiógrafo en Perú?",
+     "r": "Los electrocardiógrafos que tenemos van de {ecg_min} a {ecg_max} con IGV, según sean de 3, 6 o 12 canales y según la pantalla y las opciones de memoria y exportación."
+    },
+    {
+     "q": "¿Qué significa que un electrocardiógrafo sea de 3, 6 o 12 canales?",
+     "r": "Todos toman las 12 derivaciones. Los canales son cuántas derivaciones se imprimen a la vez: el de 3 canales saca el trazado completo en cuatro bloques, el de 6 en dos, y el de 12 imprime las doce en una sola hoja, que es lo que quiere un cardiólogo para comparar en el mismo latido."
+    },
+    {
+     "q": "¿Cuánto cuesta un tensiómetro aneroide?",
+     "r": "Entre {tensiometro_min} y {tensiometro_max} con IGV, según sea de mano, de mesa, de pared o rodable. Lo que más conviene cuidar no es el modelo sino el brazalete: uno pequeño en un brazo grande sobreestima la presión."
+    },
+    {
+     "q": "¿Conviene un set de diagnóstico LED o halógeno?",
+     "r": "LED, salvo que haya una razón concreta para lo contrario. Da luz blanca de alta reproducción de color, no se calienta y dura prácticamente toda la vida del equipo, mientras que la lámpara halógena tira a amarillo y hay que cambiarla."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   },
   "neonatal": {
    "foto": "david-yp-2000",
    "slug": "incubadoras-y-equipos-neonatales",
    "h1": "Neonatología y obstetricia",
-   "titulo": "Incubadoras, cunas de calor radiante y monitores fetales: precios en Perú",
-   "descripcion": "Incubadoras, cunas de calor radiante, monitores fetales y detectores de latidos, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
-   "entrada": "Equipos para sala de partos, neonatología y control prenatal: incubadoras estándar y de transporte, cunas de calor radiante, monitores fetales de uno y dos bebés, y detectores de latidos de mano y de mesa."
+   "titulo": "Incubadoras neonatales y monitores fetales: precios en Perú",
+   "descripcion": "Incubadoras neonatales y de transporte, cunas de calor radiante, monitores fetales gemelares y detectores de latidos fetales. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
+   "entrada": "Equipos de neonatología y obstetricia: incubadoras de cuidado y de transporte, cunas de calor radiante, monitores fetales y detectores de latidos. Aquí están los modelos que tenemos, con su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "rangos": {
+    "incubadora": "incubadora",
+    "fetal": "monitor fetal",
+    "detector": "detector de latidos"
+   },
+   "guia": [
+    {
+     "h": "Incubadora o cuna de calor radiante",
+     "p": "Las dos dan calor, pero no sirven para lo mismo.<br><br>La <b>incubadora</b> es un ambiente cerrado: controla temperatura y humedad, aísla del ruido y de las corrientes de aire, y permite enriquecer con oxígeno. Es lo que necesita un prematuro que va a estar días o semanas, porque la piel inmadura pierde agua y calor por evaporación y la humedad controlada es la mitad del tratamiento.<br><br>La <b>cuna de calor radiante</b> es abierta, con una fuente de calor arriba. Su ventaja es el acceso: se puede intervenir al recién nacido sin abrir nada. Es lo de sala de partos, de recepción del recién nacido y de procedimientos. No controla humedad y la pérdida insensible de agua es mayor.<br><br>Un servicio de neonatología completo tiene las dos, y normalmente más cunas que incubadoras: por cada recién nacido que se queda hay muchos que solo se reciben, se estabilizan y se van con la madre."
+    },
+    {
+     "h": "La incubadora de transporte es otro equipo",
+     "p": "No es una incubadora con ruedas. Lo que la define es que <b>funciona sin estar enchufada</b>: batería propia para el traslado, estructura que aguanta el movimiento de la ambulancia y sujeción del colchón.<br><br>Qué preguntar antes de comprar una:<br><br><b>Autonomía real de batería</b>, con el equipo calentando, no en reposo. Es el dato que decide si el traslado llega.<br><b>Alimentación de 12 V</b> para enchufar a la ambulancia.<br><b>Soporte de balones de oxígeno</b> y sitio para el ventilador de transporte.<br><b>Peso y medidas</b>, y si entra por la puerta de la ambulancia que realmente tienes. Suena obvio y es el problema más frecuente.<br><b>Camilla de transporte</b>: si viene incluida o se cotiza aparte.<br><br>Si el establecimiento refiere recién nacidos a otro hospital, este equipo no es un lujo: es la diferencia entre referir y no poder referir."
+    },
+    {
+     "h": "Monitor fetal y detector de latidos: no son lo mismo",
+     "p": "El <b>detector de latidos fetales</b> (doppler fetal) es un equipo de auscultación: da la frecuencia cardiaca en un momento. Sirve para el control prenatal de consultorio y para confirmar vitalidad. Sonda de 2 MHz, de mano o de sobremesa, con batería.<br><br>El <b>monitor fetal</b> hace cardiotocografía: registra de forma continua la frecuencia cardiaca fetal junto con la dinámica uterina, e imprime la tira. Es lo que permite leer aceleraciones, desaceleraciones y variabilidad, o sea tomar decisiones. Va en sala de dilatación y en monitoreo prenatal.<br><br>Tres cosas que conviene definir:<br><br><b>Gemelar.</b> Dos canales de frecuencia fetal. Si el servicio atiende embarazos múltiples, pídelo desde el principio.<br><b>Materno.</b> Las versiones fetal-materno agregan ECG, presión no invasiva, SpO₂ y temperatura de la madre. Para alto riesgo evita tener dos equipos al lado.<br><b>Presión intrauterina.</b> Es para casos puntuales y lleva consumible propio; no la compres por completar la lista.<br><br>Y un costo escondido: el <b>papel térmico</b> del monitor fetal. Verifica que sea de un formato que se consiga en el país."
+    },
+    {
+     "h": "Cómo se compra neonatología en el Estado",
+     "p": "El expediente de un establecimiento público pide un <b>código</b> del listado de denominaciones del Ministerio de Salud, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>. Los que corresponden aquí son el <b>D-112, INCUBADORA DE TRANSPORTE</b>, el <b>D-15, MONITOR FETAL</b>, el <b>D-16, MONITOR FETAL GEMELAR</b>, el <b>D-96, DETECTOR DE LATIDOS FETALES DE SOBREMESA</b> y el <b>D-97, DETECTOR DE LATIDOS FETALES PORTÁTIL</b>.<br><br>Fíjate que el listado separa «monitor fetal» de «monitor fetal gemelar» y «detector de sobremesa» de «detector portátil»: son códigos distintos para equipos que a simple vista parecen el mismo. Ofertar el que no es se cae en la evaluación.<br><br>Lo que mucha gente confunde: <b>la denominación no fija lo que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta una incubadora neonatal en Perú?",
+     "r": "Las incubadoras que tenemos van de {incubadora_min} a {incubadora_max} con IGV, según sean de cuidado o de transporte y según las opciones que lleven: balanza incorporada, sensor de oxígeno, pantalla táctil o camilla de transporte."
+    },
+    {
+     "q": "¿Cuál es la diferencia entre incubadora y cuna de calor radiante?",
+     "r": "La incubadora es un ambiente cerrado que controla temperatura y humedad y aísla al recién nacido: es para el prematuro que se queda días. La cuna de calor radiante es abierta y da acceso inmediato al bebé: es la de sala de partos, recepción del recién nacido y procedimientos. Un servicio completo tiene las dos."
+    },
+    {
+     "q": "¿Cuánto cuesta un monitor fetal?",
+     "r": "Entre {fetal_min} y {fetal_max} con IGV, según el tamaño de pantalla y si incluye monitoreo gemelar y parámetros maternos. Un detector de latidos fetales, que es un equipo de auscultación y no registra, va de {detector_min} a {detector_max}."
+    },
+    {
+     "q": "¿Qué debo mirar en una incubadora de transporte?",
+     "r": "La autonomía real de batería con el equipo calentando, la alimentación de 12 V para la ambulancia, el soporte de balones de oxígeno, si la camilla de transporte viene incluida y, muy importante, si el equipo entra por la puerta de la ambulancia que tienes."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   },
   "quirofano": {
    "slug": "equipos-de-quirofano",
    "h1": "Quirófano y aspiración",
-   "titulo": "Mesas de operaciones, lámparas quirúrgicas y electrobisturíes: precios en Perú",
-   "descripcion": "Mesas de operaciones, lámparas quirúrgicas, electrobisturíes, máquinas de anestesia y aspiradores de secreciones, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-   "entrada": "Todo lo que lleva una sala de operaciones: la mesa, la lámpara de techo o rodable, el electrobisturí, la máquina de anestesia y el aspirador. Si estás equipando un quirófano completo, arma la cotización con todo junto y te la mandamos en un solo documento."
+   "titulo": "Equipos de quirófano en Perú: lámparas, electrocauterios y aspiradores",
+   "descripcion": "Lámparas quirúrgicas LED de techo, pared y rodables, electrocauterios monopolares y bipolares, aspiradores de secreciones portátiles y rodables y máquinas de anestesia. Precios con IGV y entrega en Lima y provincias.",
+   "entrada": "Equipamiento de sala de operaciones y de procedimientos: lámparas quirúrgicas LED, electrocauterios, aspiradores de secreciones, lámparas de exploración y máquinas de anestesia. Aquí están los modelos que tenemos, con su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "rangos": {
+    "lampara": "lámpara quirúrgica",
+    "electrocauterio": "electrocauterio",
+    "aspirador": "aspirador"
+   },
+   "guia": [
+    {
+     "h": "Lámpara quirúrgica: los lux son solo el primer número",
+     "p": "La iluminancia se mide en <b>lux a un metro</b>. Una lámpara de procedimientos anda por los 60 000 lux y una de sala de operaciones llega a 100 000 o más. Pero los lux solos no dicen si la lámpara es buena.<br><br><b>Reproducción de color (CRI o Ra).</b> Qué tan fiel se ve el color del tejido. Por debajo de 90 el campo se ve plano y cuesta distinguir estructuras. Es, de lejos, el dato que más se nota operando.<br><br><b>Sombra.</b> Una lámpara «sin sombras» lo es porque suma muchas fuentes desde ángulos distintos. Por eso las de sala tienen decenas de LED y por eso la <b>doble cúpula</b> existe: con dos domos, la cabeza del cirujano no apaga el campo.<br><br><b>Diámetro de campo y profundidad.</b> Si el campo iluminado es chico, hay que reacomodar la lámpara a cada rato. Si la profundidad es corta, una cavidad queda oscura.<br><br><b>Calor.</b> El LED prácticamente no irradia calor al campo, que fue siempre el problema del halógeno. Hoy no hay motivo para comprar halógeno nuevo.<br><br><b>Montaje.</b> De <b>techo</b> para sala de operaciones, y exige losa y punto previsto. De <b>pared</b> donde no hay techo útil. <b>Rodable</b> para tópico, emergencia y donde la lámpara se mueve de ambiente. Decidir esto tarde cuesta obra."
+    },
+    {
+     "h": "Electrocauterio: cuántos watts y para qué",
+     "p": "La potencia manda según lo que vayas a cortar.<br><br><b>50 a 80 W</b> · dermatología, ginecología de consultorio, cirugía menor, procedimientos de piel y partes blandas.<br><b>200 W o más</b> · cirugía general y sala de operaciones, donde hay que coagular tejido grueso y vasos.<br><br><b>Monopolar y bipolar.</b> El monopolar necesita <b>placa de paciente</b> y la corriente atraviesa el cuerpo; el bipolar trabaja entre las dos ramas de la pinza y es el que se usa cerca de estructuras delicadas y en pacientes con marcapaso. Casi todos los equipos traen los dos modos; lo que cambia es la potencia disponible en cada uno.<br><br><b>Seguridad.</b> Exige <b>monitoreo de la placa neutra</b>, que avisa si la placa se despega: es lo que evita una quemadura. Es el accesorio del que nadie habla hasta que pasa algo.<br><br><b>Accesorios.</b> Lápiz, pedal, pinza bipolar, cables y placas: confirma qué entra en el precio y si las placas son reutilizables o descartables, porque ahí está el costo del año siguiente."
+    },
+    {
+     "h": "Aspirador de secreciones: el flujo y el vacío mandan",
+     "p": "Dos números y una decisión.<br><br>El <b>flujo</b>, en litros por minuto, es la velocidad con la que el equipo mueve aire; el <b>vacío</b>, en mmHg o kPa, es la fuerza con la que succiona. Para aspiración de vía aérea en un paciente, lo que se siente es el flujo.<br><br><b>Portátil de 16 a 40 L/min</b> · consultorio, ambulancia, domicilio, traslado. Frasco de 1 litro. Los que traen <b>batería</b> funcionan en la ambulancia y en un corte de luz.<br><b>Rodable de 60 a 90 L/min</b> · sala de operaciones, emergencia, UCI. Dos frascos grandes con intercambiador para no parar cuando uno se llena, y pedal para operar sin manos.<br><b>A pedal, sin electricidad</b> · es el que funciona cuando no hay corriente. En campaña, en ambulancia y como respaldo de un tópico, vale lo que cuesta.<br><br>Mira también el <b>filtro antibacteriano</b> y el <b>flotador de seguridad</b>, que es el que impide que el líquido llegue a la bomba y la arruine. Y confirma si los frascos son autoclavables o descartables."
+    },
+    {
+     "h": "Cómo se compra equipamiento de quirófano en el Estado",
+     "p": "El expediente de un establecimiento público pide un <b>código</b> del listado de denominaciones del Ministerio de Salud, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>. En esta familia aparecen, entre otros, el <b>D-33, LÁMPARA QUIRÚRGICA DE TECHO SIMPLE</b>, el <b>D-34, LÁMPARA QUIRÚRGICA RODABLE</b>, el <b>D-86, ASPIRADOR DE SECRECIÓN PORTÁTIL</b> y el <b>D-88, ASPIRADOR DE SECRECIONES RODABLE</b>.<br><br>En lámparas de techo hay un punto que conviene resolver antes de la licitación y no después: la <b>instalación</b>. Requiere punto estructural y, muchas veces, trabajo de obra. Si el expediente no lo contempla, la lámpara llega y se queda en la caja.<br><br>Lo que mucha gente confunde: <b>la denominación no fija lo que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta una lámpara quirúrgica LED en Perú?",
+     "r": "Las lámparas quirúrgicas que tenemos van de {lampara_min} a {lampara_max} con IGV, según sean rodables, de pared o de techo y según la iluminancia. Si es de techo, recuerda presupuestar la instalación, que necesita punto estructural."
+    },
+    {
+     "q": "¿Cuántos lux necesita una lámpara quirúrgica?",
+     "r": "Una lámpara de procedimientos anda por los 60 000 lux a un metro y una de sala de operaciones llega a 100 000 o más. Pero mira también la reproducción de color: por debajo de 90 de CRI el campo se ve plano y cuesta distinguir estructuras. Es lo que más se nota operando."
+    },
+    {
+     "q": "¿Cuántos watts debe tener un electrocauterio?",
+     "r": "De 50 a 80 W para dermatología, ginecología de consultorio y cirugía menor; de 200 W o más para cirugía general y sala de operaciones. Los que tenemos van de {electrocauterio_min} a {electrocauterio_max} con IGV. Exige siempre monitoreo de placa neutra: es lo que evita una quemadura."
+    },
+    {
+     "q": "¿Qué aspirador de secreciones necesito?",
+     "r": "Un portátil de 16 a 40 L/min para consultorio, ambulancia y domicilio; un rodable de 60 a 90 L/min para sala de operaciones, emergencia y UCI. Si necesitas que funcione sin corriente, existe el aspirador a pedal. Los que tenemos van de {aspirador_min} a {aspirador_max}."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   },
   "uci": {
    "foto": "siare-aria-104",
    "slug": "ventiladores-mecanicos-y-bombas-de-infusion",
    "h1": "Ventilación e infusión",
    "titulo": "Ventiladores mecánicos y bombas de infusión: precios en Perú",
-   "descripcion": "Ventiladores mecánicos de UCI y de transporte y bombas de infusión, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
-   "entrada": "Ventiladores mecánicos para cuidados intensivos y para traslado, y bombas de infusión volumétricas. Son equipos de soporte vital: la instalación, la capacitación del personal y el mantenimiento después de la venta van incluidos en la entrega."
+   "descripcion": "Ventiladores mecánicos de UCI y de transporte, bombas de infusión volumétricas y de jeringa, y calentadores de sangre y soluciones. Precios con IGV, garantía de 12 meses y entrega en Lima y provincias.",
+   "entrada": "Equipos de cuidados intensivos: ventiladores mecánicos de UCI y de transporte, bombas de infusión volumétricas y de jeringa, y calentadores de sangre y soluciones. Aquí están los modelos que tenemos, con su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "rangos": {
+    "ventilador": "ventilador",
+    "bomba": "bomba de infusión"
+   },
+   "guia": [
+    {
+     "h": "Turbina o aire comprimido: la pregunta que decide la instalación",
+     "p": "Es lo primero que hay que resolver, porque cambia la obra, no solo el equipo.<br><br>Un ventilador <b>con turbina incorporada</b> genera su propio flujo de aire. Solo necesita oxígeno y un tomacorriente. Funciona donde no hay red de aire medicinal: un hospital de provincia, una UCI improvisada, un traslado, una contingencia.<br><br>Un ventilador <b>de aire comprimido</b> depende de la red del hospital, a 4 bar. Donde esa red existe y es confiable es una solución limpia; donde no existe, el equipo es un adorno hasta que alguien compre una compresora.<br><br>En el Perú, fuera de los hospitales grandes de Lima, la red de aire medicinal no siempre está o no siempre tiene la presión. Por eso la turbina es la opción segura salvo que sepas con certeza que la red funciona. Pregúntale a mantenimiento antes de redactar la especificación, no después."
+    },
+    {
+     "h": "¿Qué ventilador para qué servicio?",
+     "p": "<b>UCI.</b> Ventilador de cuidados intensivos: modos controlados por volumen y por presión, presión soporte, ventilación no invasiva, monitoreo gráfico de curvas y bucles, batería de respaldo y compresor o turbina. Pantalla grande, porque el personal lee curvas todo el turno.<br><br><b>Transporte y ambulancia.</b> Ventilador compacto, liviano, con batería de varias horas y consumo bajo de oxígeno. No reemplaza al de UCI: tiene menos modos y menos monitoreo, a cambio de poder moverse.<br><br><b>Adulto, pediátrico y neonatal.</b> El rango de volumen corriente es lo que separa un ventilador adulto-pediátrico de uno que también hace neonatal. Si el servicio atiende recién nacidos, eso tiene que estar en la especificación desde el principio: no se agrega después con un accesorio.<br><br><b>Lo que casi nadie revisa y luego duele.</b> Cuántos circuitos de paciente vienen incluidos, si el circuito es reutilizable o descartable, y si el equipo necesita sensor de flujo que se cambia periódicamente. Ese es el costo real del año dos."
+    },
+    {
+     "h": "Bomba volumétrica o bomba de jeringa",
+     "p": "No son intercambiables y la diferencia es el volumen.<br><br>La <b>bomba volumétrica</b> infunde desde un equipo de venoclisis y maneja volúmenes grandes: hidratación, antibióticos, nutrición, sangre. Es la que se usa para la mayoría de las indicaciones de hospitalización.<br><br>La <b>bomba de jeringa</b> empuja el émbolo de una jeringa y sirve para volúmenes pequeños con mucha exactitud: sedación, vasoactivos, insulina, infusiones neonatales. En UCI se usan las dos, y normalmente varias jeringas por cama.<br><br>Qué comparar: <b>exactitud</b> (±5 % es el estándar), <b>niveles de oclusión</b> ajustables, <b>detector de aire</b>, <b>biblioteca de fármacos</b> con límites de dosis, <b>autonomía de batería</b> y si las bombas son <b>apilables en rack</b>, que es lo que ordena una cama de UCI con cuatro infusiones.<br><br>Un detalle de costo: algunas bombas solo trabajan bien con el equipo de venoclisis de su propia marca. Pregúntalo antes de comprar diez."
+    },
+    {
+     "h": "Lo que pide el Estado y lo que pide el mantenimiento",
+     "p": "Si el equipo es para un establecimiento público, el expediente pide un <b>código</b> del listado de denominaciones del Ministerio de Salud, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>, y luego una EETT con las características.<br><br>Dos cosas que conviene mirar desde la compra, porque después no se arreglan. La primera: <b>el ventilador necesita verificación periódica</b> con un analizador de gases y de flujo, igual que una balanza necesita calibración. La segunda: <b>pregunta por los repuestos de desgaste</b> —circuitos, sensores, filtros, baterías, celdas de oxígeno— y por su disponibilidad en el país. Un ventilador parado por una celda de oxígeno que tarda dos meses no sirve de nada.<br><br>Lo que mucha gente confunde: <b>la denominación no fija lo que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta un ventilador mecánico en Perú?",
+     "r": "Los ventiladores que tenemos van de {ventilador_min} a {ventilador_max} con IGV, según sean de transporte o de cuidados intensivos y según el tamaño de pantalla y los modos que incluyan."
+    },
+    {
+     "q": "¿Qué ventaja tiene un ventilador con turbina?",
+     "r": "Que genera su propio flujo de aire y no depende de la red de aire comprimido del hospital: solo necesita oxígeno y corriente. Es la opción segura donde la red de aire medicinal no existe o no es confiable, que es el caso de muchos establecimientos fuera de Lima."
+    },
+    {
+     "q": "¿Cuál es la diferencia entre bomba volumétrica y bomba de jeringa?",
+     "r": "La volumétrica infunde desde un equipo de venoclisis y maneja volúmenes grandes: hidratación, antibióticos, nutrición. La de jeringa empuja el émbolo de una jeringa y da mucha exactitud en volúmenes pequeños: sedación, vasoactivos, insulina, neonatología. En UCI se usan las dos."
+    },
+    {
+     "q": "¿Cuánto cuesta una bomba de infusión?",
+     "r": "Entre {bomba_min} y {bomba_max} con IGV, según sea de jeringa o volumétrica y según el número de canales y las opciones de conectividad."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   },
   "imagenes": {
    "slug": "ecografos-y-rayos-x",
    "h1": "Imagenología",
-   "titulo": "Ecógrafos y equipos de rayos X: precios en Perú",
-   "descripcion": "Ecógrafos Doppler color portátiles y rodables y equipos de rayos X digitales, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-   "entrada": "Ecógrafos Doppler color, portátiles y rodables, con sus transductores, y equipos de rayos X digitales. Lo que marca la diferencia de precio es el número y el tipo de transductores que incluye y las aplicaciones que trae cargadas. Dinos para qué especialidad es y te decimos qué configuración te conviene."
+   "titulo": "Ecógrafos y equipos de rayos X digital: precios en Perú",
+   "descripcion": "Ecógrafos Doppler color portátiles y rodables y equipos de rayos X digital con detector plano. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
+   "entrada": "Ecógrafos portátiles y rodables con Doppler color, y equipos de rayos X digital con detector plano. Aquí están los modelos que tenemos, con su precio con IGV, y después una guía corta para elegir sin equivocarse. En imagenología el equipo es la mitad de la compra: la otra mitad son los transductores.",
+   "rangos": {
+    "ecografo": "ecógrafo"
+   },
+   "guia": [
+    {
+     "h": "Los transductores definen el equipo, no la pantalla",
+     "p": "Es el error más caro que vemos en ecografía: elegir por el tamaño del monitor y dejar los transductores para el final. El transductor es el que decide qué puedes estudiar.<br><br><b>Convexo</b>, de banda baja, más o menos 1 a 8 MHz: abdomen, obstetricia, ginecología. Es el de uso general.<br><b>Lineal</b>, de banda alta, 4 a 18 MHz: partes pequeñas, tiroides, mama, vascular, musculoesquelético y accesos guiados.<br><b>Sectorial o phased array</b>, 1 a 5 MHz: cardiología, porque pasa entre las costillas.<br><b>Endocavitario</b>: transvaginal y transrectal.<br><b>Volumétrico</b>: 3D y 4D obstétrico.<br><br>Frecuencia alta es más resolución y menos penetración; frecuencia baja, al revés. Por eso no existe «un transductor que haga todo».<br><br>Antes de cotizar, haz la lista de los estudios que vas a facturar y de ahí salen los transductores. Luego mira cuántos <b>puertos activos</b> tiene el equipo: si tienes cuatro transductores y dos puertos, alguien va a estar desconectando sondas todo el día, y el conector es la pieza que más se malogra."
+    },
+    {
+     "h": "Portátil o rodable",
+     "p": "Un <b>ecógrafo portátil</b> se lleva a la cama del paciente, a una campaña o a un consultorio que comparte espacio. Pantalla de 12 a 15 pulgadas, batería, dos puertos. Para obstetricia de consultorio, control prenatal y uso general alcanza y sobra.<br><br>Un <b>ecógrafo rodable</b> tiene más canales, mejor procesamiento, más puertos, pantalla grande y panel con teclado completo. Se nota en pacientes difíciles, en Doppler fino, en elastografía y en jornadas largas, donde la ergonomía del panel deja de ser un lujo.<br><br>Dicho sin vueltas: si el ecógrafo va a trabajar ocho horas al día y de él depende el informe, el rodable se paga solo. Si es apoyo ocasional, el portátil es la decisión correcta y lo demás es gasto."
+    },
+    {
+     "h": "Rayos X digital: lo que de verdad cambia el precio",
+     "p": "<b>El detector plano.</b> Es la pieza cara del equipo. Un detector de 17 × 17 pulgadas cubre tórax y abdomen; los hay fijos en la mesa, en el bucky mural, o <b>inalámbricos</b> para usar en camilla. Los equipos con <b>dos detectores</b> —uno en mesa y otro en mural— no hacen que el técnico mueva el detector entre estudios, y ese es el motivo real de la diferencia de precio.<br><br><b>El generador.</b> Los kW dicen cuánto puede acortar el tiempo de exposición. Más potencia significa menos movimiento del paciente y menos placas repetidas, que es donde se pierde plata y dosis.<br><br><b>La mesa.</b> Fija, elevada o <b>flotante</b>. La flotante se mueve en los dos ejes con el paciente encima y es la que usa un servicio con volumen.<br><br><b>Lo que no es el equipo.</b> Un equipo de rayos X necesita <b>sala blindada, licencia del IPEN y personal con dosimetría</b>. Eso es obra y trámite, no accesorio, y hay que presupuestarlo desde el principio. También conviene definir desde el inicio si el equipo va a enviar a PACS por DICOM."
+    },
+    {
+     "h": "Cómo se compra imagenología en el Estado",
+     "p": "El expediente de un establecimiento público pide un <b>código</b> del listado de denominaciones del Ministerio de Salud, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>. En rayos X el que corresponde es el <b>D-20, EQUIPO DE RAYOS X ESTACIONARIO DIGITAL</b>.<br><br>En ecografía hay además un detalle que decide licitaciones: las EETT suelen listar los transductores exigidos con su rango de frecuencia y su número de elementos. Si la oferta no los cubre uno por uno, se cae, por bueno que sea el equipo. Por eso vale la pena mandarnos la ficha antes de armar la oferta.<br><br>Lo que mucha gente confunde: <b>la denominación no fija lo que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta un ecógrafo en Perú?",
+     "r": "Los ecógrafos que tenemos van de {ecografo_min} a {ecografo_max} con IGV, según sean portátiles o rodables y según la gama. Ten en cuenta que los transductores se cotizan aparte y pueden representar una parte importante del total."
+    },
+    {
+     "q": "¿Qué transductores necesito?",
+     "r": "Depende de los estudios que vayas a hacer. Convexo para abdomen, obstetricia y ginecología; lineal para partes pequeñas, tiroides, mama, vascular y musculoesquelético; sectorial para cardiología; endocavitario para transvaginal y transrectal; volumétrico para 3D y 4D. Haz primero la lista de estudios y de ahí salen los transductores."
+    },
+    {
+     "q": "¿Qué necesito además del equipo de rayos X?",
+     "r": "Sala blindada, licencia del IPEN y personal con dosimetría. Eso es obra y trámite, no accesorio, y conviene presupuestarlo desde el principio. También define desde el inicio si el equipo va a enviar estudios a PACS por DICOM."
+    },
+    {
+     "q": "¿Qué código NTS corresponde a un equipo de rayos X digital?",
+     "r": "El D-20, EQUIPO DE RAYOS X ESTACIONARIO DIGITAL, del listado NTS N° 113-MINSA/DGIEM-V.01. El código identifica el tipo de equipo y el ambiente donde va, no sus características: eso lo fija la especificación técnica de cada expediente."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   },
   "laboratorio": {
    "slug": "equipos-de-laboratorio-clinico",
    "h1": "Equipos de laboratorio",
-   "titulo": "Analizadores, microscopios y centrífugas de laboratorio: precios en Perú",
-   "descripcion": "Analizadores hematológicos y bioquímicos, microscopios, centrífugas, balanzas, incubadoras de cultivo y cabinas de flujo laminar, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-   "entrada": "Equipamiento para laboratorio clínico y de investigación: analizadores de hematología, bioquímica y coagulación, microscopios binoculares y estereoscópicos, centrífugas, balanzas analíticas y de precisión, estufas, incubadoras y cabinas de flujo laminar. Es nuestra familia más grande."
+   "titulo": "Equipos de laboratorio clínico en Perú: precios y modelos",
+   "descripcion": "Analizadores hematológicos de 3 y 5 diferenciales, analizadores bioquímicos, de coagulación e inmunoensayo, centrífugas, microscopios, balanzas y estufas. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
+   "entrada": "Equipamiento de laboratorio clínico y de investigación: analizadores hematológicos, bioquímicos, de coagulación e inmunoensayo, centrífugas, microscopios, balanzas, estufas, incubadoras y cabinas de flujo laminar. Aquí están los modelos que tenemos, con su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "rangos": {
+    "hematologico": "analizador hematológico",
+    "centrifuga": "centrífuga",
+    "microscopio": "microscopio"
+   },
+   "guia": [
+    {
+     "h": "El analizador no es la compra: el reactivo lo es",
+     "p": "Es lo más importante de esta página y lo que menos se mira cuando se compara precios.<br><br>Un analizador hematológico o bioquímico trabaja con <b>reactivos</b>, calibradores y controles, casi siempre <b>cerrados de la marca</b>. Durante los próximos cinco años vas a gastar en reactivo varias veces lo que cuesta el equipo. Un analizador más barato con reactivo caro, o con reactivo que no se consigue, es la compra más cara que puedes hacer.<br><br>Antes de decidir, pide tres números: <b>costo por prueba</b>, <b>presentación y vencimiento</b> del reactivo, y <b>quién lo importa al Perú</b> y con qué frecuencia. Multiplica el costo por prueba por tu volumen mensual y compáralo con la diferencia de precio entre equipos. Muchas veces el que parecía caro se paga en un año.<br><br>Pregunta también por el <b>consumo en reposo</b>: varios analizadores gastan reactivo en lavados y controles aunque no proceses muestras. En un laboratorio de bajo volumen eso pesa."
+    },
+    {
+     "h": "3 o 5 diferenciales en hematología",
+     "p": "El «diferencial» es la separación de los glóbulos blancos.<br><br>Un analizador de <b>3 diferenciales</b> separa en tres poblaciones: linfocitos, monocitos y granulocitos. Da hemograma completo y es suficiente para un laboratorio de consultorio, un tópico o un centro de salud que hace tamizaje y chequeos.<br><br>Uno de <b>5 diferenciales</b> separa neutrófilos, linfocitos, monocitos, eosinófilos y basófilos. Eosinófilos y basófilos por separado importan en alergia, parasitosis y seguimiento hematológico. Es lo que pide un laboratorio clínico que atiende derivaciones o un hospital.<br><br>Lo demás que decide:<br><br><b>Rendimiento</b>, en muestras por hora. Cuenta tu pico de la mañana, no tu promedio.<br><b>Automuestreador</b>. Si procesas en tandas grandes, cargar de a uno consume una persona entera.<br><b>Conexión al sistema</b> del laboratorio, para no transcribir resultados a mano, que es donde ocurren los errores.<br><br>Si tu volumen crece, es más barato comprar el de 5 desde el principio que cambiar el de 3 a los dos años y quedarte con reactivo que ya no usas."
+    },
+    {
+     "h": "Centrífugas, microscopios y balanzas: lo que importa de cada uno",
+     "p": "<b>Centrífuga.</b> El dato útil no son las rpm sino la <b>fuerza centrífuga relativa (g)</b>, porque depende del radio del rotor: dos equipos a las mismas rpm con rotores distintos no dan lo mismo. Define primero el <b>rotor</b> —cuántos tubos y de qué tamaño— y después el equipo, y pregunta si ese rotor entra en el precio. La de <b>microhematocrito</b> es un equipo aparte, con su propio rotor de capilares.<br><br><b>Microscopio.</b> Lo que cambia la imagen son los <b>objetivos</b>: acromáticos, plan (campo plano, que es lo que quieres si vas a fotografiar o a mirar mucho rato) o plan apocromáticos. La iluminación LED da luz fría y estable. El <b>invertido</b> es para cultivos celulares y el <b>estereoscópico</b> para muestras macroscópicas; no se reemplazan entre sí.<br><br><b>Balanza.</b> Decide por la <b>legibilidad</b>, no por la capacidad: una analítica de 0,1 mg no es lo mismo que una de precisión de 0,01 g. La analítica necesita mesa antivibratoria, sin corrientes de aire, y <b>calibración trazable periódica</b>. Si vas a pesar reactivo para preparar soluciones, esto no es negociable."
+    },
+    {
+     "h": "Cómo se compra laboratorio en el Estado",
+     "p": "El expediente de un establecimiento público pide un <b>código</b> del listado de denominaciones del Ministerio de Salud, la <b>NTS N° 113-MINSA/DGIEM-V.01</b>. En esta familia aparecen, entre otros, el <b>D-448, ANALIZADOR HEMATOLÓGICO</b>, el <b>D-245, ANALIZADOR BIOQUÍMICO SEMI AUTOMÁTICO</b>, el <b>D-268, CENTRÍFUGA PARA 24 TUBOS</b>, el <b>D-269, CENTRÍFUGA PARA MICROHEMATOCRITO</b>, el <b>D-60, MICROSCOPIO BINOCULAR ESTÁNDAR</b>, el <b>D-280, BALANZA ANALÍTICA DE PRECISIÓN</b> y el <b>D-369, INCUBADORA PARA CULTIVO</b>.<br><br>Un consejo para quien redacta la EETT: si el expediente no incluye el reactivo del primer año, el laboratorio recibe un equipo que no puede encender. Vale la pena preverlo en el mismo procedimiento o en uno inmediato.<br><br>Lo que mucha gente confunde: <b>la denominación no fija lo que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> de cada expediente, y cada entidad la redacta con su propio criterio. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, línea por línea.<br><br><b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, punto por punto, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta un analizador hematológico en Perú?",
+     "r": "Los analizadores hematológicos que tenemos van de {hematologico_min} a {hematologico_max} con IGV, según sean de 3, 5 o 6 diferenciales y según tengan automuestreador. Recuerda que el reactivo es un costo aparte y recurrente: pide el costo por prueba antes de comparar equipos."
+    },
+    {
+     "q": "¿Qué diferencia hay entre 3 y 5 diferenciales?",
+     "r": "El de 3 diferenciales separa los glóbulos blancos en linfocitos, monocitos y granulocitos. El de 5 separa neutrófilos, linfocitos, monocitos, eosinófilos y basófilos. Eosinófilos y basófilos por separado importan en alergia, parasitosis y seguimiento hematológico, así que el de 5 es lo que pide un laboratorio clínico que atiende derivaciones."
+    },
+    {
+     "q": "¿Cuánto cuesta una centrífuga de laboratorio?",
+     "r": "Entre {centrifuga_min} y {centrifuga_max} con IGV, según el número y el tamaño de tubos y el tipo de rotor. Define primero el rotor que necesitas y pregunta si entra en el precio: es lo que decide la capacidad y la fuerza centrífuga real."
+    },
+    {
+     "q": "¿Qué microscopio necesito?",
+     "r": "Para rutina clínica, un binocular con objetivos plan y LED. Para cultivos celulares, un invertido. Para muestras macroscópicas, un estereoscópico. No se reemplazan entre sí: lo que cambia la imagen son los objetivos, no los aumentos del ocular. Los microscopios que tenemos van de {microscopio_min} a {microscopio_max}."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    }
+   ]
   },
   "cadena-frio": {
    "slug": "refrigeradoras-de-medicamentos-y-vacunas",

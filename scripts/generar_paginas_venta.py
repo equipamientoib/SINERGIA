@@ -797,17 +797,27 @@ def pagina_producto(p, cats, cfg, base, fijas, locales, promos, prev, sig, mismo
     # marca la ficha como elemento no válido y deja de mostrar el precio en
     # la búsqueda. Así que si no hay precio en la fuente no hay bloque
     # «offers»: el dato que no tenemos no se menciona.
+    # Sin stock NO es «agotado». «OutOfStock» le dice a Google que el equipo no
+    # se puede comprar y apaga el resultado con precio; «BackOrder» dice lo que
+    # de verdad pasa aquí: el equipo se trae por pedido al fabricante, que es lo
+    # mismo que la página ya avisa con «consultar plazo de nuevo lote».
+    # Importamos a pedido, así que declarar «agotado» era castigarnos solos.
     oferta = None
     if p.get('precio'):
         oferta = {'@type': 'Offer', 'priceCurrency': 'PEN', 'url': SITIO + ruta,
-                  'availability': 'https://schema.org/InStock' if (p.get('stock') or 0) > 0 else 'https://schema.org/OutOfStock',
+                  'availability': 'https://schema.org/InStock' if (p.get('stock') or 0) > 0 else 'https://schema.org/BackOrder',
                   'seller': {'@id': SITIO + '/#negocio'},
                   # «8000.00», nunca «8,000»: sin separador de miles y con los dos
                   # decimales, que es el formato que pide Google para este campo.
                   'price': '%.2f' % p['precio'],
                   # Nunca la vigencia comercial: esa vence a los 14 días de tocar la
                   # hoja y apagaría el precio en Google sin que nadie se entere.
-                  'priceValidUntil': vigencia_schema().isoformat()}
+                  'priceValidUntil': vigencia_schema().isoformat(),
+                  # «validFrom» cierra el otro extremo de la vigencia. Google lo
+                  # pide para la ficha de comercio y lo echaba en falta en las 52
+                  # que tiene procesadas. El robot sincroniza el precio con la hoja
+                  # todos los días, así que el precio publicado rige desde hoy.
+                  'validFrom': datetime.date.today().isoformat()}
     jsonld = [{'@type': 'Product', 'name': nombre, 'description': p.get('resumen') or nombre,
                **({'additionalProperty': [{'@type': 'PropertyValue', 'name': 'Código',
                                            'value': cod_de(p)}]}
