@@ -1371,13 +1371,13 @@ def ficha_a4_venta(p, cfg, base, fijas, locales):
      el recuadro de «Se usa en» y nada más. Un milímetro menos por bloque, sobre
      nueve o diez bloques, es una hoja menos. */
   .grupos{{columns:2;column-gap:7mm;margin-top:4mm}}
-  .g{{break-inside:avoid;margin-bottom:2.8mm}}
-  h4{{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#fff;background:#17191D;padding:1.6mm 2.5mm;border-radius:1.5mm 1.5mm 0 0}}
+  .g{{break-inside:avoid;margin-bottom:2.4mm}}
+  h4{{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#fff;background:#17191D;padding:1.1mm 2.5mm;border-radius:1.5mm 1.5mm 0 0}}
   table{{width:100%;border-collapse:collapse;font-size:8.6pt}}
   /* 1,3 mm en vez de 1,5. Sobre una ficha de cincuenta filas son doce
      milímetros, que es justo lo que hacía falta para que el pie entrara en la
      última hoja en vez de arrastrar una nueva. */
-  th,td{{padding:1.3mm 2.5mm;border-bottom:1px solid #ebe8e1;vertical-align:top;text-align:left}}
+  th,td{{padding:1.15mm 2.5mm;border-bottom:1px solid #ebe8e1;vertical-align:top;text-align:left}}
   th{{font-weight:400;color:#6E727A}}td{{font-weight:600}}
   .g:first-child th{{width:44%}}
   tr:nth-child(even) th,tr:nth-child(even) td{{background:#FBFAF6}}
@@ -1387,7 +1387,7 @@ def ficha_a4_venta(p, cfg, base, fijas, locales):
   /* El recuadro va DENTRO del flujo de dos columnas, como un bloque más: así
      se acomoda en la columna que tenga sitio en vez de ocupar todo el ancho al
      final y empujar el pie a una hoja nueva. */
-  .incluye{{break-inside:avoid;page-break-inside:avoid;border:1px solid #e3e0d8;border-radius:2mm;padding:2.2mm 3.5mm;font-size:9pt;margin-bottom:2.8mm}}
+  .incluye{{break-inside:avoid;page-break-inside:avoid;border:1px solid #e3e0d8;border-radius:2mm;padding:2mm 3.5mm;font-size:9pt;margin-bottom:2.4mm}}
   .incluye b{{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#9A7F4E}}
   .incluye ul{{margin-top:1.5mm;padding-left:4mm}}
   /* En pantalla el pie se va al fondo de la hoja, que es como se ve bien.
