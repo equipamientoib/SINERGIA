@@ -1,0 +1,130 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "metro-lifeline-lec2",
+  "titulo": "Coche de paro de 4 cajones Metro Lifeline",
+  "resumen": "Carro de paro de polímero avanzado con protección antimicrobiana Microban, quinta rueda de dirección patentada, plataforma para desfibrilador con brazo oscilante y cierre por segmentos.",
+  "fuente": "catálogo del fabricante Metro «Lifeline», versión en español del portal",
+  "secciones": [
+    {
+      "titulo": "Estructura y control de infecciones",
+      "filas": [
+        [
+          "Construcción",
+          "Polímero avanzado ligero, con esquinas redondeadas"
+        ],
+        [
+          "Protección antimicrobiana",
+          "Microban, incorporada al material"
+        ],
+        [
+          "Por qué importa",
+          "La superficie sin uniones y las esquinas redondeadas facilitan la limpieza y ayudan al control de infecciones"
+        ]
+      ]
+    },
+    {
+      "titulo": "Movilidad",
+      "filas": [
+        [
+          "Sistema de dirección",
+          "Quinta rueda de dirección patentada, para control y maniobrabilidad durante la urgencia"
+        ],
+        [
+          "Frenos",
+          "Dos ruedas con freno en la parte delantera, que dan estabilidad"
+        ],
+        [
+          "Peso",
+          "Construcción ligera"
+        ]
+      ]
+    },
+    {
+      "titulo": "Almacenamiento",
+      "filas": [
+        [
+          "Cajones",
+          "De apertura total, con guías deslizantes de cierre automático"
+        ],
+        [
+          "Profundidades de cajón",
+          "76, 152, 229 y 305 mm (3\", 6\", 9\" y 12\")"
+        ],
+        [
+          "Cajetines basculantes",
+          "Permiten que varias personas accedan a la vez a distintos productos"
+        ],
+        [
+          "Almacenamiento superior",
+          "Empotrado, con cubierta extraíble, para medicamentos de primera necesidad o equipo de vía aérea, sin tapar el acceso a las bandejas"
+        ],
+        [
+          "Bandejas y separadores",
+          "Incluidos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Soportes y accesorios",
+      "filas": [
+        [
+          "Desfibrilador",
+          "Plataforma sin correas, ajustable a distintos desfibriladores"
+        ],
+        [
+          "Brazo oscilante",
+          "Acerca el desfibrilador al paciente y despeja la zona de trabajo"
+        ],
+        [
+          "Soporte de suero",
+          "Extensible"
+        ],
+        [
+          "Oxígeno",
+          "Soporte para tanque"
+        ],
+        [
+          "Aspiración",
+          "Estante para bomba de succión"
+        ],
+        [
+          "Otros",
+          "Soporte para guantes, contenedor para objetos punzantes con llave y tomas de corriente de calidad hospitalaria"
+        ],
+        [
+          "Tabla de masaje cardiaco",
+          "Se monta en la parte delantera o trasera del carro"
+        ],
+        [
+          "Cables",
+          "Disposición y sistema de sujeción que los mantiene organizados y protege el equipo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad",
+      "filas": [
+        [
+          "Cerradura",
+          "Asegura el compartimento superior, los cajones y los cajetines laterales; se puede cerrar por segmentos o todo a la vez"
+        ],
+        [
+          "Tiradores",
+          "Color estándar, con opción de colores para pediatría"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Emergencia",
+    "UCI",
+    "Hospitalización",
+    "Sala de operaciones"
+  ],
+  "revisar": [
+    "El catálogo es de la línea Lifeline completa y no trae tabla de medidas, peso ni capacidad de carga. Pedírsela al proveedor si el expediente la exige.",
+    "La página publica la versión de 4 cajones. El catálogo ofrece cuatro profundidades distintas: confirmar con el proveedor qué combinación entra en el precio.",
+    "Los soportes de suero, oxígeno, aspiración, guantes y punzocortantes, y la tabla de masaje, pueden ser opcionales. Confirmar cuáles vienen.",
+    "Confirmar que la plataforma del desfibrilador sirva para el modelo de desfibrilador que tenga el cliente."
+  ]
+}

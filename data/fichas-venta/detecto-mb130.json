@@ -1,0 +1,105 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "detecto-mb130",
+  "titulo": "Balanza pediátrica digital Detecto MB130",
+  "resumen": "Balanza pediátrica digital de hasta 20 kg con doble graduación, bandeja de bebé removible que la convierte en balanza de pie para niños pequeños, y pantalla LCD de 25 mm.",
+  "fuente": "catálogo del fabricante Detecto «MB130 Balanza pediátrica digital», boletín C235, traducción de A. Jaime Rojas Representaciones Generales S.A.",
+  "secciones": [
+    {
+      "titulo": "Capacidad y graduación",
+      "filas": [
+        [
+          "Capacidad",
+          "Hasta 20 kg / 40 lb"
+        ],
+        [
+          "Graduación de 0 a 10 kg",
+          "5 g (0 a 20 lb × 0,01 lb)"
+        ],
+        [
+          "Graduación de 10 a 20 kg",
+          "10 g (20 a 40 lb × 0,02 lb)"
+        ],
+        [
+          "Doble graduación",
+          "Pensada para pasar de cuidado neonatal a pediátrico"
+        ],
+        [
+          "Unidades",
+          "Kilogramos y libras"
+        ]
+      ]
+    },
+    {
+      "titulo": "Pantalla y mando",
+      "filas": [
+        [
+          "Pantalla",
+          "LCD grande de 25 mm (1 pulgada), de 5 dígitos"
+        ],
+        [
+          "Teclas",
+          "ON/ZERO/OFF, HOLD y UNIT"
+        ],
+        [
+          "Tiempo de estabilización",
+          "1 a 2 segundos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas",
+      "filas": [
+        [
+          "Base (ancho × profundidad × alto)",
+          "340 × 330 × 50 mm"
+        ],
+        [
+          "Bandeja",
+          "585 × 280 × 120 mm"
+        ],
+        [
+          "Bandeja removible",
+          "Se retira y la balanza queda como balanza de pie para niños pequeños"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación y uso",
+      "filas": [
+        [
+          "Batería",
+          "Una pila alcalina de 9 V (NO incluida)"
+        ],
+        [
+          "Adaptador",
+          "Adaptador de corriente alterna, incluido"
+        ],
+        [
+          "Consumo",
+          "Bajo"
+        ],
+        [
+          "Temperatura de operación",
+          "5 a 40 °C"
+        ],
+        [
+          "Portabilidad",
+          "Diseño ligero y alimentación a pila; maletín de transporte opcional"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Consultorio pediátrico",
+    "Neonatología",
+    "Centro de salud",
+    "Visita domiciliaria"
+  ],
+  "revisar": [
+    "La pila de 9 V NO viene incluida, según el propio catálogo. El adaptador de corriente sí.",
+    "El maletín de transporte es opcional.",
+    "El catálogo no da el peso del equipo ni la clase de exactitud metrológica. Si el expediente pide clase III o certificado de calibración, hay que pedírselos al proveedor.",
+    "El documento es una traducción libre del representante, no el catálogo original en inglés. Para una licitación exigente conviene pedir el boletín C235 original."
+  ]
+}

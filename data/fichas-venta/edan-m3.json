@@ -1,0 +1,155 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-m3",
+  "titulo": "Pulsioxímetro de sobremesa Edan M3",
+  "resumen": "Oxímetro de pulso de sobremesa con pantalla a color de 5,6 pulgadas, batería de litio de hasta 8 horas, impresora térmica opcional y opción de tecnología Nellcor OxiMax.",
+  "fuente": "catálogo del fabricante Edan «M3 Oxímetro de pulso», versión en español del portal, con tabla de especificaciones",
+  "secciones": [
+    {
+      "titulo": "Equipo",
+      "filas": [
+        [
+          "Pantalla",
+          "TFT-LCD a color de 5,6 pulgadas"
+        ],
+        [
+          "Resolución",
+          "640 × 480"
+        ],
+        [
+          "Medidas",
+          "200,8 mm (largo) × 241 mm (alto) × 189 mm (ancho)"
+        ],
+        [
+          "Peso",
+          "3 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Saturación de oxígeno (SpO2 Edan)",
+      "filas": [
+        [
+          "Rango de medición y alarma",
+          "0 a 100 %"
+        ],
+        [
+          "Resolución",
+          "1 %"
+        ],
+        [
+          "Exactitud",
+          "±2 % entre 70 y 100 % en adulto y pediátrico · ±3 % en neonato"
+        ],
+        [
+          "Frecuencia de actualización",
+          "1 segundo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Frecuencia de pulso",
+      "filas": [
+        [
+          "Rango de medición y alarma",
+          "30 a 300 lpm"
+        ],
+        [
+          "Resolución",
+          "1 lpm"
+        ],
+        [
+          "Exactitud",
+          "±2 lpm"
+        ]
+      ]
+    },
+    {
+      "titulo": "SpO2 Nellcor OxiMax (opcional)",
+      "filas": [
+        [
+          "Rango de medición y alarma",
+          "1 a 100 %"
+        ],
+        [
+          "Resolución",
+          "1 %"
+        ],
+        [
+          "Exactitud",
+          "±2 % entre 70 y 100 % en adulto y pediátrico · ±3 % en recién nacido"
+        ],
+        [
+          "Rango de frecuencia de pulso",
+          "20 a 300 lpm"
+        ],
+        [
+          "Frecuencia de actualización",
+          "1 segundo"
+        ],
+        [
+          "Ventaja",
+          "Mantiene la medición con interferencia de señal, en pacientes en movimiento o con baja perfusión"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación y batería",
+      "filas": [
+        [
+          "Red",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Tipo de batería",
+          "Litio-ion de 14,8 V"
+        ],
+        [
+          "Capacidad",
+          "2200 mAh o 4400 mAh"
+        ],
+        [
+          "Autonomía",
+          "240 minutos o 480 minutos, según la batería"
+        ],
+        [
+          "Tiempo de recarga",
+          "150 o 300 minutos, según la batería"
+        ]
+      ]
+    },
+    {
+      "titulo": "Impresora térmica (opcional)",
+      "filas": [
+        [
+          "Ancho de papel",
+          "48 mm"
+        ],
+        [
+          "Velocidad de impresión",
+          "25 mm/s"
+        ]
+      ]
+    },
+    {
+      "titulo": "Montaje",
+      "filas": [
+        [
+          "Opciones",
+          "Carro rodable o montaje en pared"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Hospitalización",
+    "Emergencia",
+    "Consultorio",
+    "Recuperación"
+  ],
+  "revisar": [
+    "La tecnología Nellcor OxiMax y la impresora térmica son OPCIONALES. Confirmar con el proveedor qué configuración entra en el precio: cambian bastante el total.",
+    "El catálogo da dos baterías, de 2200 y 4400 mAh, con 4 y 8 horas de autonomía. Confirmar cuál viene.",
+    "El carro rodable y el soporte de pared se cotizan aparte."
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "kls-martin-095440",
+  "titulo": "Lámpara quirúrgica LED de techo KLS Martin marLED E3",
+  "resumen": "Lámpara de quirófano LED de techo de cúpula única, con 100 000 lux a un metro, índice de reproducción cromática 95 y vida útil esperable de 40 000 horas.",
+  "fuente": "hoja de características técnicas del fabricante KLS Martin «Lámpara de quirófano marLED E3 techo», edición 2017-02, revisión 5, artículo 89-700-02-04",
+  "secciones": [
+    {
+      "titulo": "Luz",
+      "filas": [
+        [
+          "Intensidad de iluminación central a 1 m",
+          "100 000 lux"
+        ],
+        [
+          "Atenuación",
+          "Del 30 al 100 %, electrónica"
+        ],
+        [
+          "Temperatura de color",
+          "4300 K"
+        ],
+        [
+          "Índice de reproducción cromática (Ra 1-8)",
+          "95"
+        ],
+        [
+          "Diámetro del campo de luz d10 a 1 m",
+          "170 mm"
+        ],
+        [
+          "Diámetro del campo de luz d50 a 1 m",
+          "85 mm"
+        ],
+        [
+          "Profundidad de iluminación L1+L2",
+          "825 / 820 mm al 20 % de Ec · 600 / 320 mm al 60 % de Ec"
+        ],
+        [
+          "Rango operativo sin reenfoque",
+          "175 a 1820 mm al 20 % de Ec · 400 a 1320 mm al 60 % de Ec"
+        ],
+        [
+          "Irradiancia total a iluminancia máxima",
+          "364 W/m²"
+        ],
+        [
+          "Radiación UV por debajo de 400 nm",
+          "3 W/m²"
+        ],
+        [
+          "Foco",
+          "Fijo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Electricidad y vida útil",
+      "filas": [
+        [
+          "Vida útil esperable de los LED",
+          "40 000 horas"
+        ],
+        [
+          "Tensión de alimentación",
+          "100 a 240 V~, 50 a 60 Hz"
+        ],
+        [
+          "Consumo a 220-240 V",
+          "39 VA"
+        ],
+        [
+          "Consumo a 100-130 V",
+          "32 VA"
+        ],
+        [
+          "Potencia de los medios de iluminación",
+          "3 × 5 W"
+        ],
+        [
+          "Módulo de alimentación",
+          "Integrado en la cúpula"
+        ],
+        [
+          "Estabilización electrónica de tensión",
+          "Sí"
+        ],
+        [
+          "Al encender",
+          "Recupera el último ajuste"
+        ],
+        [
+          "Iluminación de reserva",
+          "No hace falta conmutación: tiene 3 medios de iluminación"
+        ]
+      ]
+    },
+    {
+      "titulo": "Mecánica y montaje",
+      "filas": [
+        [
+          "Montaje",
+          "En techo, mediante tubo de techo de 42 mm de diámetro, que se pide aparte según la altura del techo"
+        ],
+        [
+          "Brazo",
+          "Sistema de brazo extensible sin mantenimiento, con articulaciones giratorias sin topes y suspensión cardánica"
+        ],
+        [
+          "Cúpula",
+          "Hermética al polvo, de plástico PC/ABS resistente a impactos"
+        ],
+        [
+          "Radio de acción",
+          "1772 mm"
+        ],
+        [
+          "Ajuste en altura del brazo de resorte",
+          "1312 mm"
+        ],
+        [
+          "Altura mínima de la estancia",
+          "2452 mm, con altura de paso de 2,00 m"
+        ],
+        [
+          "Posición superior máxima de la cúpula",
+          "2665 mm, con altura de paso de 2,00 m"
+        ],
+        [
+          "Placa de anclaje al techo",
+          "140 × 140 mm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Mando y manejo",
+      "filas": [
+        [
+          "Mando",
+          "Teclado laminar integrado a ras en la cúpula, para encendido, apagado y regulación de luminosidad"
+        ],
+        [
+          "Limpieza",
+          "Superficie lisa de la cúpula, para limpieza y desinfección rápidas"
+        ],
+        [
+          "Mango",
+          "Elemento de mango integrado, intercambiable"
+        ],
+        [
+          "Mango esterilizable (opción)",
+          "N.° 89-700-05-04"
+        ],
+        [
+          "Mango para cubierta de un solo uso (opción)",
+          "N.° 89-940-02-04 · mango 89-940-20-04 y cubiertas estériles aparte"
+        ]
+      ]
+    },
+    {
+      "titulo": "Clasificación y protección",
+      "filas": [
+        [
+          "Clase según la directiva de productos sanitarios",
+          "I"
+        ],
+        [
+          "Clase de protección según IEC 60601",
+          "I"
+        ],
+        [
+          "Protección del sistema de suspensión",
+          "IP30"
+        ],
+        [
+          "Protección de la cúpula",
+          "IP42"
+        ],
+        [
+          "Conformidad",
+          "CE"
+        ],
+        [
+          "Tolerancia de los datos de iluminación",
+          "±5 %, según declara el fabricante"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Sala de operaciones",
+    "Sala de procedimientos",
+    "Emergencia"
+  ],
+  "revisar": [
+    "El tubo de techo NO entra en el precio de la lámpara: se pide aparte según la altura del techo del quirófano. Hay que medirla antes de cotizar.",
+    "La instalación necesita punto estructural en la losa. Si el expediente no lo contempla, la lámpara llega y no se puede montar.",
+    "El mango esterilizable y el mango para cubiertas de un solo uso son opcionales, con sus propias referencias. Definir cuál antes de cotizar.",
+    "El fabricante declara una tolerancia de ±5 % en todos los datos de iluminación."
+  ]
+}

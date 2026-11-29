@@ -1,0 +1,194 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-f3",
+  "titulo": "Monitor fetal gemelar Edan F3",
+  "resumen": "Monitor fetal con pantalla LCD a color de 5,6 pulgadas, monitoreo gemelar por ultrasonido, dinámica uterina, movimiento fetal e impresora térmica incorporada, con batería recargable.",
+  "fuente": "catálogo del fabricante Edan «F3», versión en español del portal, con tabla de especificaciones",
+  "secciones": [
+    {
+      "titulo": "Equipo",
+      "filas": [
+        [
+          "Pantalla",
+          "LCD TFT a color de 5,6 pulgadas"
+        ],
+        [
+          "Resolución",
+          "640 × 480 (RGB)"
+        ],
+        [
+          "Medidas",
+          "350 × 300 × 104 mm"
+        ],
+        [
+          "Peso",
+          "3,0 kg aproximadamente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Ultrasonido (frecuencia cardiaca fetal)",
+      "filas": [
+        [
+          "Técnica",
+          "Detector de pulso de ultrasonido con autocorrelación"
+        ],
+        [
+          "Frecuencia de ultrasonido",
+          "1,0 MHz ±10 %"
+        ],
+        [
+          "Tasa de repetición del pulso",
+          "2 kHz"
+        ],
+        [
+          "Duración del pulso",
+          "92 µs"
+        ],
+        [
+          "Rango de medida de frecuencia cardiaca",
+          "50 a 240 lpm"
+        ],
+        [
+          "Resolución",
+          "1 lpm"
+        ],
+        [
+          "Exactitud",
+          "±2 lpm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Dinámica uterina (TOCO) y presión intrauterina",
+      "filas": [
+        [
+          "Rango de medida TOCO",
+          "0 a 100 %"
+        ],
+        [
+          "Resolución",
+          "1 %"
+        ],
+        [
+          "Error no lineal",
+          "10 %"
+        ],
+        [
+          "Puesta a cero",
+          "Automática o manual"
+        ],
+        [
+          "Rango de presión intrauterina",
+          "0 a 100 mmHg"
+        ],
+        [
+          "Error no lineal IUP",
+          "±3 mmHg"
+        ]
+      ]
+    },
+    {
+      "titulo": "ECG fetal directo",
+      "filas": [
+        [
+          "Técnica",
+          "Detección pico a pico"
+        ],
+        [
+          "Rango de frecuencia cardiaca directa",
+          "30 a 240 lpm"
+        ],
+        [
+          "Resolución",
+          "1 lpm"
+        ],
+        [
+          "Exactitud",
+          "±1 lpm"
+        ],
+        [
+          "Impedancia de entrada",
+          "Mayor a 10 MΩ diferencial (50/60 Hz) · mayor a 20 MΩ en modo común"
+        ],
+        [
+          "Rechazo de modo común (CMRR)",
+          "Mayor a 110 dB"
+        ],
+        [
+          "Ruido",
+          "Menor a 4 µVp"
+        ]
+      ]
+    },
+    {
+      "titulo": "Movimiento fetal",
+      "filas": [
+        [
+          "Automático",
+          "Detector de ultrasonido pulsado, rango de 0 a 100 %, resolución 1 %"
+        ],
+        [
+          "Manual",
+          "Por marcador remoto"
+        ]
+      ]
+    },
+    {
+      "titulo": "Impresora",
+      "filas": [
+        [
+          "Tipo",
+          "Térmica"
+        ],
+        [
+          "Papel",
+          "Termosensible tipo Z, de 150 mm"
+        ],
+        [
+          "Velocidad en tiempo real",
+          "1, 2 o 3 cm/min"
+        ],
+        [
+          "Velocidad de trazos almacenados",
+          "Hasta 15 min por segundo"
+        ],
+        [
+          "Resolución",
+          "8 puntos por mm"
+        ],
+        [
+          "Qué imprime",
+          "Trazo de frecuencia fetal 1 y 2, TOCO, movimiento fetal automático, marca de movimiento fetal, marca de evento, símbolo de auto-cero, fecha, hora, velocidad de impresión, ID y nombre"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación",
+      "filas": [
+        [
+          "Red",
+          "100 a 240 V, 50/60 Hz"
+        ],
+        [
+          "Batería",
+          "Recargable de ion-litio de 14,8 V"
+        ],
+        [
+          "Capacidad de batería",
+          "4200 mAh o 2100 mAh"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Monitoreo prenatal",
+    "Sala de dilatación",
+    "Consultorio de obstetricia"
+  ],
+  "revisar": [
+    "La página publica la versión con presión intrauterina como opción. Confirmar con el proveedor si el equipo cotizado la trae.",
+    "El catálogo da dos capacidades de batería, 4200 y 2100 mAh. Confirmar cuál viene.",
+    "El papel térmico tipo Z de 150 mm es consumible: verificar que se consiga en el país antes de comprar varios equipos."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "heine-083007",
+  "titulo": "Lámpara de exploración LED con mordaza para mesa Heine EL 3 LED",
+  "resumen": "Lámpara de exploración LED con más de 42 000 lux, luz blanca de 5000 K con reproducción cromática superior a 90, con fijación por mordaza para montaje sobre mesa.",
+  "fuente": "catálogo del fabricante Heine «Lámparas de exploración · EL 3 LED», versión en español del portal",
+  "secciones": [
+    {
+      "titulo": "Luz",
+      "filas": [
+        [
+          "Iluminancia",
+          "Más de 42 000 lux a 30 cm de distancia de trabajo"
+        ],
+        [
+          "Flujo luminoso",
+          "Más de 350 lúmenes"
+        ],
+        [
+          "Tecnología",
+          "LED HQ de Heine"
+        ],
+        [
+          "Temperatura de color",
+          "5000 K, luz blanca"
+        ],
+        [
+          "Índice de reproducción cromática (IRC)",
+          "Mayor a 90, y mayor a 90 también en el rojo, sobre una escala máxima de 100"
+        ],
+        [
+          "Cabezal",
+          "Compacto, de unos 60 mm de diámetro"
+        ],
+        [
+          "Sombras",
+          "Iluminación sin sombras: el cabezal compacto se posiciona con precisión y elimina las sombras del campo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuerpo y manejo",
+      "filas": [
+        [
+          "Carcasa",
+          "Totalmente cerrada, tipo «Cool-Touch», para limpieza y desinfección fáciles"
+        ],
+        [
+          "Mantenimiento",
+          "Sin mantenimiento"
+        ],
+        [
+          "Brazo",
+          "Cuello de cisne firme, que mantiene la posición"
+        ],
+        [
+          "Posicionamiento",
+          "Cabezal ligero, de ajuste fácil e intuitivo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Montaje",
+      "filas": [
+        [
+          "Versión",
+          "Con fijación por mordaza para montaje sobre mesa"
+        ],
+        [
+          "Referencia del conjunto",
+          "J-008.27.013"
+        ],
+        [
+          "Mordaza suelta",
+          "J-000.27.013, fijación por mordaza para montaje sobre mesa para EL 3 LED"
+        ],
+        [
+          "Otras versiones del mismo cabezal",
+          "Con soporte mural (J-008.27.011) y con trípode sobre ruedas de metal (J-008.27.014)"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Consultorio",
+    "Tópico",
+    "Sala de procedimientos"
+  ],
+  "revisar": [
+    "Los 42 000 lux son a 30 cm de distancia de trabajo, que es como lo mide el fabricante. Si un expediente pide lux a un metro, el número no es comparable.",
+    "La mordaza necesita un borde de mesa donde sujetarse. Verificar el grosor del tablero antes de ofrecerla.",
+    "El catálogo no da medidas, peso ni consumo eléctrico. Pedírselos a Heine si el expediente los exige.",
+    "Es una lámpara de EXPLORACIÓN, no quirúrgica."
+  ]
+}

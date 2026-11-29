@@ -1,0 +1,183 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "esterilizacion-tiva2-h",
+  "titulo": "Lavadora desinfectadora de 65 litros Tuttnauer TIVA2-H",
+  "resumen": "Lavadora desinfectadora automática de 65 litros con carga inferior, cámara de acero inoxidable 316 L, secador con filtro HEPA y puerta de cristal para ver el proceso.",
+  "fuente": "catálogo del fabricante Tuttnauer «Línea TIVA · TIVA2 | TIVA2-H», referencia LTR330-0100WAS/TIVA2/01.21, versión en español",
+  "secciones": [
+    {
+      "titulo": "Cámara y medidas",
+      "filas": [
+        [
+          "Capacidad de la cámara",
+          "65 litros"
+        ],
+        [
+          "Medidas (ancho × largo × alto)",
+          "595 × 520 × 818 mm"
+        ],
+        [
+          "Material de la cámara",
+          "Acero inoxidable AISI 316 L"
+        ],
+        [
+          "Puertas",
+          "De cristal transparente, para ver el proceso de lavado y desinfección"
+        ],
+        [
+          "Tipo de carga",
+          "Inferior (la TIVA2 es de carga superior)"
+        ],
+        [
+          "Cierre",
+          "Puerta manual con dispositivo de bloqueo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Lavado y secado",
+      "filas": [
+        [
+          "Caudal de la bomba de lavado",
+          "100 litros por minuto"
+        ],
+        [
+          "Secador",
+          "30 W con filtro HEPA H14 · caudal de 18 m³ por hora"
+        ],
+        [
+          "Calentadores de secado",
+          "0,9 kW"
+        ],
+        [
+          "Brazos rociadores",
+          "Fáciles de quitar y lavar"
+        ],
+        [
+          "Vaciado de agua",
+          "Sistema completo de vaciado (ETS)"
+        ],
+        [
+          "Condensador de vapor",
+          "Integrado"
+        ],
+        [
+          "Ablandamiento de agua",
+          "Sistema avanzado incorporado"
+        ]
+      ]
+    },
+    {
+      "titulo": "Programas y mando",
+      "filas": [
+        [
+          "Programas predefinidos",
+          "3"
+        ],
+        [
+          "Programas personalizables",
+          "37"
+        ],
+        [
+          "Mando",
+          "Teclado táctil con pantalla gráfica LCD a color de 3,5 pulgadas"
+        ],
+        [
+          "Sensores de temperatura",
+          "Dos PT100"
+        ],
+        [
+          "Indicadores en tiempo real",
+          "Nivel y calidad del agua"
+        ]
+      ]
+    },
+    {
+      "titulo": "Detergente",
+      "filas": [
+        [
+          "Bombas dosificadoras",
+          "1 de serie; hasta 3 como opción en la TIVA2-H"
+        ],
+        [
+          "Control de dosificación",
+          "Caudalímetros y sensores de nivel"
+        ],
+        [
+          "Contenedor interno de detergente",
+          "5 litros"
+        ]
+      ]
+    },
+    {
+      "titulo": "Conexiones y documentación del ciclo",
+      "filas": [
+        [
+          "USB",
+          "Interfaz USB SLAVE para PC y USB HOST para memoria"
+        ],
+        [
+          "Serie",
+          "RS232 para documentación externa de ciclos"
+        ],
+        [
+          "Impresora",
+          "Interfaz paralela; impresora externa opcional"
+        ],
+        [
+          "Conexión eléctrica",
+          "Estándar"
+        ],
+        [
+          "Agua",
+          "Conexión de agua caliente y desmineralizada"
+        ]
+      ]
+    },
+    {
+      "titulo": "Consumo y normas",
+      "filas": [
+        [
+          "Potencia absorbida",
+          "2,9 kW"
+        ],
+        [
+          "Validación de ensayo tipo",
+          "Certificado de laboratorio externo conforme a EN ISO 15883-1/2"
+        ],
+        [
+          "Fontanería",
+          "Sistema certificado DVGW, que aísla la tubería de agua potable según la norma europea EN 1717"
+        ]
+      ]
+    },
+    {
+      "titulo": "Capacidad por ciclo",
+      "filas": [
+        [
+          "Con piezas de mano",
+          "Hasta 8 cajas pequeñas o medianas, o hasta 3 cajas grandes"
+        ],
+        [
+          "Sin piezas de mano",
+          "Hasta 16 cajas pequeñas o medianas, o hasta 6 cajas grandes"
+        ],
+        [
+          "Configuraciones de cestas",
+          "4 configuraciones de fábrica, con cesta de lavado, cesta vertical para espejos e instrumentos, recipiente para 8 piezas de mano y cesta con red para artículos pequeños"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Central de esterilización",
+    "Clínica dental",
+    "Laboratorio"
+  ],
+  "revisar": [
+    "El catálogo compara la TIVA2 (carga superior) con la TIVA2-H (carga inferior). Lo que está aquí es la columna de la TIVA2-H. La medida de alto, 818 mm, es la que la diferencia: la TIVA2 mide 600 mm.",
+    "La configuración de cestas que entra en el precio hay que definirla: el catálogo ofrece cuatro y cambian la capacidad por ciclo.",
+    "La impresora externa, el medidor de conductividad del agua, la luz LED de cámara y las bombas dosificadoras adicionales son opcionales.",
+    "Una lavadora desinfectadora no reemplaza al autoclave: lava y desinfecta, no esteriliza. Si el cliente necesita esterilizar, va además un autoclave."
+  ]
+}

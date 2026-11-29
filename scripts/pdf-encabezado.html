@@ -11,6 +11,12 @@
          pagina. Por eso la Chakra Petch va incrustada aqui mismo en base64:
          {{FUENTE600}} y {{FUENTE700}} los rellena el generador del PDF leyendo
          fonts/ChakraPetch-600.woff2 y fonts/ChakraPetch-700.woff2.
+       - CUIDADO: Chrome mete el encabezado y el pie en el MISMO documento, asi
+         que el CSS de uno le llega al otro. Las dos plantillas usaban la clase
+         «fila» y el pie heredaba la linea dorada del encabezado y el
+         encabezado la linea gris del pie: salia una raya de mas arriba y otra
+         abajo en cada hoja. Por eso aqui todas las clases llevan el prefijo
+         «enc-» y en el pie «pie-». No reutilizar nombres entre las dos.
        - Hay que poner el tamano de letra a mano: por defecto sale minusculo.
        - Ocupa TODO el ancho del papel, margenes incluidos, asi que el relleno
          lateral de 14 mm lo pone esta plantilla y tiene que coincidir con el
@@ -24,22 +30,24 @@
              src:url(data:font/woff2;base64,{{FUENTE600}}) format('woff2')}
   @font-face{font-family:'Chakra Petch';font-weight:700;font-style:normal;
              src:url(data:font/woff2;base64,{{FUENTE700}}) format('woff2')}
-  *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .enc,.enc *{box-sizing:border-box;margin:0;padding:0;
+              -webkit-print-color-adjust:exact;print-color-adjust:exact}
   .enc{width:100%;padding:0 14mm;font-family:'Chakra Petch',sans-serif}
-  .fila{display:flex;justify-content:space-between;align-items:flex-end;
-        border-bottom:2px solid #9A7F4E;padding-bottom:3mm}
-  .logo{height:11mm;display:block}
-  .tag{font-weight:600;letter-spacing:3px;font-size:8pt;color:#9A7F4E;text-align:right;line-height:1.3}
-  .tag b{display:block;font-weight:700;font-size:13pt;letter-spacing:1px;color:#17191D}
+  .enc-fila{display:flex;justify-content:space-between;align-items:flex-end;
+            border-bottom:2px solid #9A7F4E;padding-bottom:3mm}
+  .enc-logo{height:11mm;display:block}
+  .enc-tag{font-weight:600;letter-spacing:3px;font-size:8pt;color:#9A7F4E;
+           text-align:right;line-height:1.3}
+  .enc-tag b{display:block;font-weight:700;font-size:13pt;letter-spacing:1px;color:#17191D}
 </style>
 <div class="enc">
-  <div class="fila">
-    <svg class="logo" viewBox="0 0 880 240" role="img" aria-label="Sinergia Biomédica">
+  <div class="enc-fila">
+    <svg class="enc-logo" viewBox="0 0 880 240" role="img" aria-label="Sinergia Biomédica">
       <text x="40" y="208" font-family="Chakra Petch" font-weight="700" font-size="212" textLength="252" lengthAdjust="spacingAndGlyphs"><tspan fill="#9A7F4E">S</tspan><tspan fill="#2A2D33">B</tspan></text>
       <text x="342" y="158" font-family="Chakra Petch" font-weight="700" font-size="100" fill="#17191D" textLength="498" lengthAdjust="spacingAndGlyphs">SINERGIA</text>
       <text x="342" y="212" font-family="Chakra Petch" font-weight="600" font-size="52" fill="#2A2D33" textLength="498" lengthAdjust="spacingAndGlyphs">BIOMÉDICA</text>
       <rect x="342" y="228" width="498" height="3" fill="#9A7F4E"/>
     </svg>
-    <div class="tag">FICHA TÉCNICA<b>Venta de equipamiento</b></div>
+    <div class="enc-tag">FICHA TÉCNICA<b>Venta de equipamiento</b></div>
   </div>
 </div>

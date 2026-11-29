@@ -1,0 +1,213 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "david-yp-2000",
+  "titulo": "Incubadora neonatal Ningbo David YP-2000",
+  "resumen": "Incubadora neonatal con doble modo de control, servocontrol por microcomputadora de temperatura, humedad y oxígeno, pantalla LCD a color, balanza incorporada y cuna inclinable.",
+  "fuente": "catálogo del fabricante Ningbo David Medical Device «YP-2000 Incubadora infantil», código 300314, versión en español, abril de 2018",
+  "secciones": [
+    {
+      "titulo": "Control de temperatura",
+      "filas": [
+        [
+          "Modos de control",
+          "Modo transporte y modo bebé, servocontrolados por microcomputadora"
+        ],
+        [
+          "Temperatura de aire",
+          "25 a 37 °C (modo de anulación: 37 a 39 °C)"
+        ],
+        [
+          "Temperatura del bebé",
+          "34 a 37 °C (modo de anulación: 37 a 38 °C)"
+        ],
+        [
+          "Exactitud del sensor de piel",
+          "±0,2 °C"
+        ],
+        [
+          "Fluctuación de temperatura",
+          "Menor o igual a 0,5 °C en condiciones estables"
+        ],
+        [
+          "Uniformidad de temperatura",
+          "Menor o igual a 0,8 °C, con el colchón en posición horizontal"
+        ],
+        [
+          "Función «>37 °C»",
+          "Ajuste de temperatura por encima de 37 °C"
+        ]
+      ]
+    },
+    {
+      "titulo": "Humedad",
+      "filas": [
+        [
+          "Rango mostrado",
+          "0 a 99 % HR"
+        ],
+        [
+          "Rango controlado",
+          "0 a 90 % HR"
+        ],
+        [
+          "Exactitud de la indicación",
+          "±5 % HR, a 25 °C y 45 ±5 % HR de ambiente"
+        ],
+        [
+          "Exactitud del control",
+          "±5 % HR"
+        ],
+        [
+          "Depósito de agua",
+          "Reserva integrada en gaveta"
+        ]
+      ]
+    },
+    {
+      "titulo": "Oxígeno",
+      "filas": [
+        [
+          "Rango indicado",
+          "0 a 99 %"
+        ],
+        [
+          "Rango controlado",
+          "20 a 60 %"
+        ],
+        [
+          "Exactitud de la indicación",
+          "±2 % hasta 25 % de concentración · ±3 % por encima de 25 %"
+        ],
+        [
+          "Exactitud del control",
+          "±4 %"
+        ]
+      ]
+    },
+    {
+      "titulo": "Balanza incorporada",
+      "filas": [
+        [
+          "Rango de pesaje",
+          "100 a 8000 g"
+        ],
+        [
+          "Resolución",
+          "1 g"
+        ],
+        [
+          "Exactitud",
+          "±1 %"
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuna y cubierta",
+      "filas": [
+        [
+          "Inclinación de la cuna",
+          "±8°"
+        ],
+        [
+          "Altura de la unidad",
+          "Ajustable"
+        ],
+        [
+          "Puertas",
+          "Operativas en tres lados"
+        ],
+        [
+          "Circulación de aire",
+          "Entradas delante y detrás de la cubierta"
+        ],
+        [
+          "Ruido dentro de la cubierta",
+          "Menor o igual a 45 dB(A)"
+        ],
+        [
+          "Velocidad del aire",
+          "Menor o igual a 0,3 m/s"
+        ],
+        [
+          "Cartucho de rayos X",
+          "Debajo de la cuna"
+        ],
+        [
+          "Motor",
+          "De corriente continua, de bajo ruido"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alarmas y datos",
+      "filas": [
+        [
+          "Alarmas",
+          "Sobretemperatura, desviación de temperatura, falla de sensor, falla del motor del ventilador, falla de energía y posición del tanque de agua, entre otras"
+        ],
+        [
+          "Pantalla",
+          "LCD a color, con almacenamiento y consulta de la información"
+        ],
+        [
+          "Salida de datos",
+          "Conector RS-232"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación y ambiente",
+      "filas": [
+        [
+          "Alimentación",
+          "220 a 230 V~ 50 Hz, o 110 a 120 V~ 50/60 Hz · 1300 VA"
+        ],
+        [
+          "Temperatura ambiente de uso",
+          "20 a 30 °C; la temperatura ajustada debe estar al menos 3 °C por encima de la ambiental"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso de embalaje",
+      "filas": [
+        [
+          "Cuerpo principal",
+          "1110 × 710 × 880 mm · 70 kg bruto"
+        ],
+        [
+          "Cuna",
+          "1029 × 697 × 826 mm · 80 kg bruto"
+        ],
+        [
+          "Embalaje",
+          "Cuerpo principal y cuna en dos cajas de cartón"
+        ]
+      ]
+    },
+    {
+      "titulo": "Configuración",
+      "filas": [
+        [
+          "Estándar",
+          "Cubierta, cuerpo principal, ajuste de altura, control y soporte de suero"
+        ],
+        [
+          "Opcional",
+          "Sistema de balanza, automonitoreo y sensor de temperatura de piel"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Neonatología",
+    "UCI neonatal",
+    "Sala de partos"
+  ],
+  "revisar": [
+    "El catálogo pone la balanza y el sensor de temperatura de piel como configuración OPCIONAL. La página publica el equipo con balanza incorporada: confirmar con el proveedor que la balanza y el sensor entren en el precio.",
+    "Confirmar la versión eléctrica. Para el Perú corresponde la de 220 a 230 V.",
+    "Las medidas y el peso del catálogo son de embalaje, no del equipo armado. Pedirlas al proveedor si el expediente las exige.",
+    "El fabricante advierte que las especificaciones cambian sin previo aviso para mejorar el rendimiento; este catálogo es de abril de 2018."
+  ]
+}

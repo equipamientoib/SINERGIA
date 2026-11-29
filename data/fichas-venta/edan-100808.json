@@ -1,0 +1,191 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-100808",
+  "titulo": "Monitor de signos vitales de 15,6 pulgadas Edan iX15",
+  "resumen": "Monitor de paciente con pantalla táctil HD antirreflejo de 15,6 pulgadas, diseño sin ventilador con protección IP22, medición rápida de presión en 15 segundos y herramientas de apoyo clínico.",
+  "fuente": "catálogo del fabricante Edan «Monitor de paciente Serie iX», referencia ENG-PM-iX Series-V1.2-20221020, versión en español",
+  "secciones": [
+    {
+      "titulo": "Pantalla y carcasa",
+      "filas": [
+        [
+          "Pantalla",
+          "Táctil HD antirreflejo de 15,6 pulgadas"
+        ],
+        [
+          "Resolución",
+          "1920 × 1080 píxeles"
+        ],
+        [
+          "Ángulo de observación",
+          "170°"
+        ],
+        [
+          "Brillo",
+          "Ajuste automático"
+        ],
+        [
+          "Refrigeración",
+          "Diseño sin ventilador"
+        ],
+        [
+          "Protección",
+          "IP22, impermeable y a prueba de polvo, de fácil desinfección"
+        ],
+        [
+          "Manejo",
+          "Operación por gestos, panel desplegable y teclas de acceso directo personalizables"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros estándar",
+      "filas": [
+        [
+          "ECG",
+          "De 3, 5 o 6 derivaciones"
+        ],
+        [
+          "Saturación de oxígeno",
+          "Edan SpO2"
+        ],
+        [
+          "Presión no invasiva",
+          "Sí"
+        ],
+        [
+          "Temperatura",
+          "2 canales"
+        ],
+        [
+          "Respiración",
+          "Sí"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros opcionales",
+      "filas": [
+        [
+          "ECG",
+          "De 12 derivaciones"
+        ],
+        [
+          "Saturación de oxígeno",
+          "Nellcor SpO2"
+        ],
+        [
+          "Presión invasiva",
+          "Hasta 4 canales (4-IBP) en el iX15"
+        ],
+        [
+          "Gasto cardiaco",
+          "CO"
+        ],
+        [
+          "Capnografía",
+          "Edan G2 CO2, Masimo CO2 o Respironics CO2"
+        ],
+        [
+          "Gases anestésicos",
+          "Edan G7 AG o Masimo AG"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medición de presión",
+      "filas": [
+        [
+          "iFAST",
+          "Termina la medición de presión no invasiva en 15 segundos"
+        ],
+        [
+          "Inflado",
+          "Algoritmo de inflado automático del manguito, que evita presurizar de más"
+        ],
+        [
+          "CNBP",
+          "Presión arterial continua no invasiva, sin presurización y sin accesorios adicionales"
+        ],
+        [
+          "Resumen de PNI",
+          "Gráfico de tendencia de 24 horas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Apoyo clínico",
+      "filas": [
+        [
+          "Puntuación de alerta temprana (EWS)",
+          "Evalúa el deterioro del paciente a partir de los signos vitales"
+        ],
+        [
+          "Escala de coma de Glasgow (GCS)",
+          "Para evaluar el estado de conciencia"
+        ],
+        [
+          "Tamizaje de cardiopatía congénita crítica (CCHD)",
+          "Examen temprano en recién nacidos"
+        ],
+        [
+          "Resumen de ECG",
+          "Resumen de arritmias de todo el día, en gráfico circular por gravedad"
+        ],
+        [
+          "iSEAP",
+          "Detección de arritmias y latidos, análisis de ST y diferenciación de ondas T gigantes"
+        ],
+        [
+          "SEMIP",
+          "Diagnóstico de ECG validado con las bases de datos CSE, MIT y AHA"
+        ],
+        [
+          "iMAT",
+          "Estabilidad de SpO2 con movimiento y baja perfusión"
+        ],
+        [
+          "iCUFS",
+          "Exactitud de presión en pacientes cardiacos, hipertensos y neonatales"
+        ]
+      ]
+    },
+    {
+      "titulo": "Conectividad y montaje",
+      "filas": [
+        [
+          "Red",
+          "Con cable o inalámbrica"
+        ],
+        [
+          "Central de monitoreo",
+          "Estación central MFM-CMS de Edan"
+        ],
+        [
+          "Historia clínica electrónica",
+          "Por protocolo HL7"
+        ],
+        [
+          "Acceso a datos",
+          "Desde estación móvil, Web Observer y central de monitoreo"
+        ],
+        [
+          "Montaje",
+          "En pared con soporte MT-300, o en soporte rodante con liberación rápida"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Hospitalización",
+    "Emergencia",
+    "Recuperación",
+    "Unidades de agudeza media"
+  ],
+  "revisar": [
+    "Esta ficha sale del catálogo comercial de la serie iX, que no trae tabla de medidas, peso, consumo ni autonomía de batería. Para una licitación que los exija hay que pedirle a Edan la hoja de especificaciones del iX15.",
+    "Los parámetros opcionales —12 derivaciones, Nellcor, presión invasiva, gasto cardiaco, capnografía y gases anestésicos— se cotizan aparte y suben bastante el precio. Definir la configuración antes de cotizar.",
+    "Edan advierte que no todos los productos o características están disponibles en todos los países. Confirmar con el proveedor qué se puede traer al Perú.",
+    "Si se van a comprar varios monitores para una misma área, decidir desde ahora si habrá central de monitoreo."
+  ]
+}

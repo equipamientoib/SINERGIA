@@ -9,8 +9,13 @@
      la pagina, por eso esto tiene que ser plantilla de Chrome y no un bloque
      con position:fixed.
 
+     CUIDADO: Chrome mete el encabezado y el pie en el MISMO documento, asi que
+     el CSS de uno le llega al otro. Por eso aqui todas las clases llevan el
+     prefijo «pie-» y en el encabezado «enc-», y hasta la regla de <b> va
+     acotada a «.pie b». No reutilizar nombres entre las dos plantillas.
+
      {{EQUIPO}} lo rellena el generador del PDF con el nombre del equipo, ya
-     escapado. {{EMAIL}} y {{TELEFONO}} salen de la configuracion del sitio.
+     escapado. {{EMAIL}} y {{TELEFONO}} salen de la pagina.
 
      Las mismas reglas raras que el encabezado: documento aparte sin estilos ni
      fuentes de la pagina, tamano de letra a mano, relleno lateral de 14 mm que
@@ -18,24 +23,33 @@
      inferior de @page (16 mm).
 -->
 <style>
-  *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pie,.pie *{box-sizing:border-box;margin:0;padding:0;
+              -webkit-print-color-adjust:exact;print-color-adjust:exact}
   .pie{width:100%;padding:0 14mm;font-family:system-ui,'Segoe UI',Arial,sans-serif;
        font-size:7pt;line-height:1.45;color:#6E727A}
-  .fila{display:flex;justify-content:space-between;align-items:flex-start;gap:6mm;
-        border-top:1px solid #e3e0d8;padding-top:2.5mm}
-  .der{text-align:right;white-space:nowrap}
-  b{color:#17191D;font-weight:700}
-  .num{color:#17191D;font-weight:700}
+  /* El bloque de la izquierda manda: lleva la razon social y el RUC, que no se
+     pueden partir en tres renglones. El de la derecha cede. Antes llevaba
+     white-space:nowrap y, con un nombre de equipo largo —«Lampara quirurgica
+     LED de techo 100 000 lux · KLS Martin · marLED E3»— empujaba al de la
+     izquierda hasta dejarle el telefono solo en una tercera linea. */
+  .pie-fila{display:flex;justify-content:space-between;align-items:flex-start;
+            gap:6mm;border-top:1px solid #e3e0d8;padding-top:2.5mm}
+  .pie-izq{flex:0 0 auto;white-space:nowrap}
+  .pie-der{text-align:right;min-width:0;flex:1 1 auto}
+  .pie-equipo{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pie b{color:#17191D;font-weight:700}
+  .pie-num{color:#17191D;font-weight:700;white-space:nowrap}
 </style>
 <div class="pie">
-  <div class="fila">
-    <div>
+  <div class="pie-fila">
+    <div class="pie-izq">
       <b>Sinergia Biomédica</b> · Servicios Integrales Sinergia S.A.C. · RUC 20615862682<br>
       Pueblo Libre, Lima — Perú · {{EMAIL}} · {{TELEFONO}}
     </div>
-    <div class="der">
-      sinergiabiomedica.pe · Precio y disponibilidad: consultar<br>
-      {{EQUIPO}} · Página <span class="pageNumber num"></span> de <span class="totalPages num"></span>
+    <div class="pie-der">
+      <span class="pie-equipo">{{EQUIPO}}</span>
+      sinergiabiomedica.pe · Precio y disponibilidad: consultar ·
+      <span class="pie-num">Página <span class="pageNumber"></span> de <span class="totalPages"></span></span>
     </div>
   </div>
 </div>

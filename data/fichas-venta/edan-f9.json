@@ -1,0 +1,198 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-f9",
+  "titulo": "Monitor fetal-materno de 12 pulgadas Edan F9",
+  "resumen": "Monitor fetal y materno con pantalla a color de 12 pulgadas, monitoreo gemelar por ultrasonido, TOCO, movimiento fetal, ECG fetal directo y presión intrauterina, con impresora térmica.",
+  "fuente": "manual del usuario del monitor fetal y maternal Edan F9 y F9 Express, apéndice A1 «Especificaciones del producto»",
+  "secciones": [
+    {
+      "titulo": "Ultrasonido (frecuencia cardiaca fetal)",
+      "filas": [
+        [
+          "Técnica",
+          "Doppler de pulso ultrasónico con autocorrelación"
+        ],
+        [
+          "Frecuencia de ultrasonido",
+          "1,0 MHz ±10 %"
+        ],
+        [
+          "Tasa de repetición del pulso",
+          "2 kHz"
+        ],
+        [
+          "Duración del pulso",
+          "92 µs"
+        ],
+        [
+          "Presión acústica p-",
+          "Menor a 1 MPa"
+        ],
+        [
+          "Intensidad Iob",
+          "Menor a 10 mW/cm²"
+        ],
+        [
+          "Subida de temperatura del transductor en uso",
+          "Menos de 5 °C"
+        ]
+      ]
+    },
+    {
+      "titulo": "ECG fetal directo (DECG)",
+      "filas": [
+        [
+          "Técnica",
+          "Detección pico a pico"
+        ],
+        [
+          "Rango de frecuencia cardiaca directa",
+          "30 a 240 lpm"
+        ],
+        [
+          "Resolución",
+          "1 lpm"
+        ],
+        [
+          "Exactitud",
+          "±1 lpm"
+        ],
+        [
+          "Impedancia de entrada",
+          "Mayor a 10 MΩ en modo diferencial · mayor a 20 MΩ en modo común"
+        ],
+        [
+          "Rechazo de modo común (CMRR)",
+          "Mayor a 110 dB"
+        ],
+        [
+          "Ruido",
+          "Menor a 4 µVp"
+        ],
+        [
+          "Tolerancia de voltaje de piel",
+          "±500 mV"
+        ],
+        [
+          "Señal fetal de entrada",
+          "20 µVp a 3 mVp"
+        ]
+      ]
+    },
+    {
+      "titulo": "Dinámica uterina (TOCO) y presión intrauterina (IUP)",
+      "filas": [
+        [
+          "Rango TOCO",
+          "0 a 100 %"
+        ],
+        [
+          "Resolución TOCO",
+          "1 %"
+        ],
+        [
+          "Error no lineal TOCO",
+          "±10 %"
+        ],
+        [
+          "Puesta a cero",
+          "Automática o manual"
+        ],
+        [
+          "Fuerza dieléctrica",
+          "Mayor a 4000 Vrms"
+        ],
+        [
+          "Rango de presión intrauterina",
+          "0 a 100 mmHg"
+        ],
+        [
+          "Sensibilidad IUP",
+          "5 µV/V/mmHg"
+        ],
+        [
+          "Error no lineal IUP",
+          "±3 mmHg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Movimiento fetal y ECG materno",
+      "filas": [
+        [
+          "Movimiento fetal automático (AFM)",
+          "Ultrasonido pulsado Doppler, rango de 0 a 100 %"
+        ],
+        [
+          "Movimiento fetal manual",
+          "Marca por marcador de eventos remoto"
+        ],
+        [
+          "ECG materno: rango de frecuencia",
+          "30 a 240 lpm"
+        ],
+        [
+          "ECG materno: exactitud",
+          "±2 lpm"
+        ],
+        [
+          "ECG desconectado",
+          "Detección automática"
+        ]
+      ]
+    },
+    {
+      "titulo": "Transductores y accesorios (peso y cable)",
+      "filas": [
+        [
+          "Transductor de ultrasonido",
+          "190 g · cable de 2,5 m · 88 × 35 mm"
+        ],
+        [
+          "Transductor TOCO",
+          "180 g · cable de 2,5 m · 88 × 35 mm"
+        ],
+        [
+          "Marcador de eventos remoto",
+          "56 g · cable de 2,5 m"
+        ],
+        [
+          "Cable de ECG",
+          "213 g · 3 m"
+        ],
+        [
+          "Cable de SpO2",
+          "68 g · 2,4 m"
+        ],
+        [
+          "Cable de presión no invasiva",
+          "194 g · 3,3 m"
+        ],
+        [
+          "Cable de temperatura",
+          "55 g · 3 m"
+        ]
+      ]
+    },
+    {
+      "titulo": "Conexiones",
+      "filas": [
+        [
+          "Interfaz de señal",
+          "RS232 (DB9 o D-Sub) e interfaz RJ45"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Monitoreo prenatal",
+    "Sala de dilatación",
+    "Alto riesgo obstétrico"
+  ],
+  "revisar": [
+    "El manual cubre el F9 y el F9 Express juntos. Las diferencias entre los dos modelos hay que confirmarlas con el proveedor: la página publica el F9 Express como un equipo aparte y más caro.",
+    "Los parámetros maternos —ECG, presión no invasiva, SpO2 y temperatura— pueden ser opcionales según la configuración. Confirmar cuáles entran en el precio.",
+    "La presión intrauterina usa un catéter que es consumible y se cotiza aparte.",
+    "El papel térmico del registro es consumible: verificar que el formato se consiga en el país."
+  ]
+}

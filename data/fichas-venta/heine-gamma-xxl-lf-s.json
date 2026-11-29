@@ -1,0 +1,100 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "heine-gamma-xxl-lf-s",
+  "titulo": "Tensiómetro aneroide rodable Heine GAMMA XXL LF-S",
+  "resumen": "Esfigmomanómetro aneroide de pedestal con escala giratoria de 130 mm, materiales sin látex, válvula de precisión de metal y 10 años de garantía del fabricante.",
+  "fuente": "catálogo del fabricante Heine «Esfigmomanómetros sin látex · GAMMA XXL LF», versión en español del portal",
+  "secciones": [
+    {
+      "titulo": "Medición",
+      "filas": [
+        [
+          "Escala",
+          "Giratoria, grande, de 130 mm de diámetro, legible a gran distancia"
+        ],
+        [
+          "Aguja",
+          "Equilibrada para indicaciones exactas, ajustada de forma estable"
+        ],
+        [
+          "Manómetro",
+          "De larga duración, preciso y libre de mantenimiento"
+        ],
+        [
+          "Materiales",
+          "Sin látex"
+        ],
+        [
+          "Para qué sirve",
+          "El fabricante lo presenta como el sustituto del aparato de mercurio, sin daño ambiental"
+        ]
+      ]
+    },
+    {
+      "titulo": "Inflado y purga",
+      "filas": [
+        [
+          "Válvula",
+          "De precisión, de metal, con desinflado fácil de dosificar"
+        ],
+        [
+          "Tubo",
+          "Espiralado, con alcance de 3 m"
+        ]
+      ]
+    },
+    {
+      "titulo": "Montaje y versiones",
+      "filas": [
+        [
+          "Versión rodable",
+          "Modelo S con trípode · M-000.09.326"
+        ],
+        [
+          "Trípode",
+          "Ajustable en altura · M-000.09.145"
+        ],
+        [
+          "Versión mural",
+          "Modelo W · M-000.09.323"
+        ],
+        [
+          "Versión de riel",
+          "Modelo R · M-000.09.325"
+        ],
+        [
+          "Versión de sobremesa",
+          "Modelo T, sin tubo espiralado · M-000.09.322"
+        ],
+        [
+          "Soporte universal para R, S y W",
+          "M-000.09.306"
+        ]
+      ]
+    },
+    {
+      "titulo": "Garantía",
+      "filas": [
+        [
+          "Garantía del fabricante",
+          "10 años sobre el estado de los materiales, la elaboración y la fabricación"
+        ],
+        [
+          "Uso previsto",
+          "Modelo de estabilidad especial, para hospital y consultorio"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Hospitalización",
+    "Consultorio",
+    "Tópico",
+    "Emergencia"
+  ],
+  "revisar": [
+    "El catálogo no dice qué brazalete entra en el precio del modelo S. Confirmarlo con el proveedor, y pedir el pediátrico aparte si el servicio atiende niños.",
+    "El catálogo no da el rango de la escala en mmHg ni la tolerancia de error. Pedírselos a Heine si el expediente los exige.",
+    "Un aneroide se descalibra con el uso y con los golpes: hay que verificarlo periódicamente contra un patrón. La garantía de 10 años cubre materiales y fabricación, no la calibración en servicio."
+  ]
+}

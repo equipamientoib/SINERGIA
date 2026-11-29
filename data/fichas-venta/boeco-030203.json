@@ -1,0 +1,107 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "boeco-030203",
+  "titulo": "Agitador orbital universal Boeco OS-20",
+  "resumen": "Agitador orbital de laboratorio de perfil bajo, con órbita de 20 mm, velocidad regulable de 50 a 250 rpm y temporizador digital, para biotecnología, microbiología y diagnóstico.",
+  "fuente": "catálogo del fabricante Boeco «Shaker and stirrer», página 30, referencia BOE 8059000",
+  "secciones": [
+    {
+      "titulo": "Movimiento y velocidad",
+      "filas": [
+        [
+          "Tipo de movimiento",
+          "Orbital"
+        ],
+        [
+          "Órbita",
+          "20 mm"
+        ],
+        [
+          "Regulación de velocidad",
+          "50 a 250 rpm"
+        ],
+        [
+          "Indicación de velocidad",
+          "Digital (LED)"
+        ],
+        [
+          "Mezcla",
+          "Rotacional suave y circulación precisa en cada punto de la plataforma"
+        ]
+      ]
+    },
+    {
+      "titulo": "Tiempo",
+      "filas": [
+        [
+          "Temporizador",
+          "De 1 a 999 minutos, con marcha continua"
+        ],
+        [
+          "Indicación de tiempo",
+          "Digital (LED)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Carga, medidas y alimentación",
+      "filas": [
+        [
+          "Carga máxima",
+          "2,5 kg sin contar la plataforma"
+        ],
+        [
+          "Medidas",
+          "265 × 270 × 70 mm, sin plataforma"
+        ],
+        [
+          "Peso",
+          "3,9 kg"
+        ],
+        [
+          "Alimentación",
+          "12 V CC, 500 mA, con adaptador externo de 100 a 240 V y enchufe múltiple (EU, US, UK, AU)"
+        ],
+        [
+          "Referencia",
+          "BOE 8059000"
+        ]
+      ]
+    },
+    {
+      "titulo": "Plataformas que admite (se cotizan aparte)",
+      "filas": [
+        [
+          "BOE 8059001 · PP-4",
+          "Plataforma de 235 × 235 mm con alfombra de goma, para placas Petri y frascos de cultivo"
+        ],
+        [
+          "BOE 8059002 · UP-12",
+          "Plataforma universal de 285 × 215 mm, de acero inoxidable, con rodillos de sujeción variables y alfombra de goma"
+        ],
+        [
+          "Capacidad de la UP-12",
+          "12 a 9 frascos de 100-150 mL · 6 a 4 de 200-250 mL · 4 a 2 de 500-1000 mL"
+        ],
+        [
+          "BOE 8059003 · P-6/250",
+          "Plataforma de 250 × 190 mm con pinzas fijas para 6 frascos de 250 o 300 mL"
+        ],
+        [
+          "BOE 8059004 · P-12/100",
+          "Plataforma de 250 × 190 mm con pinzas fijas para 12 frascos de 100 o 150 mL"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Laboratorio clínico",
+    "Biotecnología",
+    "Microbiología"
+  ],
+  "revisar": [
+    "La plataforma NO entra en el equipo: el catálogo la lista como accesorio con referencia propia. Definir con el cliente cuál necesita y cotizarla aparte; es lo que decide qué se puede agitar.",
+    "La carga máxima de 2,5 kg es sin contar la plataforma.",
+    "El catálogo también ofrece el modelo PSU-10i, de órbita de 10 mm y 50 a 450 rpm, que comparte los mismos accesorios. Si el cliente necesita más velocidad, es la alternativa."
+  ]
+}

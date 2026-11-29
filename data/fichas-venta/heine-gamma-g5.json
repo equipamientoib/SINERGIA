@@ -1,0 +1,125 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "heine-gamma-g5",
+  "titulo": "Tensiómetro aneroide de mano Heine GAMMA G5",
+  "resumen": "Esfigmomanómetro aneroide de mano a prueba de golpes, con escala de 56 mm, válvula giratoria de precisión, materiales sin látex y 5 años de garantía del fabricante.",
+  "fuente": "catálogo del fabricante Heine «Esfigmomanómetros sin látex · GAMMA G5 / G7 / GP», versión en español",
+  "secciones": [
+    {
+      "titulo": "Medición",
+      "filas": [
+        [
+          "Escala",
+          "De diseño grande Heine, de 56 mm de diámetro"
+        ],
+        [
+          "Aguja",
+          "De alta calidad, calibrada con exactitud, durable y resistente a los golpes"
+        ],
+        [
+          "Manómetro",
+          "Con seguridad de sobrepresión"
+        ],
+        [
+          "Microfiltro",
+          "Protege la válvula y el sistema de medida"
+        ],
+        [
+          "Materiales",
+          "Sin látex"
+        ]
+      ]
+    },
+    {
+      "titulo": "Resistencia a golpes",
+      "filas": [
+        [
+          "Construcción",
+          "Carcasa de doble pared con fijación del sistema de medida en tres puntos"
+        ],
+        [
+          "Normas",
+          "Supera ampliamente la norma europea EN 1060 y la americana SP9, según declara el fabricante"
+        ],
+        [
+          "Carcasa",
+          "Poliamida con TP elastómero de dos componentes y cubierta antideslizante para absorber golpes"
+        ]
+      ]
+    },
+    {
+      "titulo": "Inflado y purga",
+      "filas": [
+        [
+          "Pera",
+          "Grande, con 50 % más de volumen, para inflar rápido"
+        ],
+        [
+          "Válvula",
+          "Giratoria de precisión, con dosificación fina y tope de goma en ambos sentidos de giro para que no se trabe"
+        ],
+        [
+          "Amortiguación",
+          "La válvula de ventilación amortigua los golpes de aire al inflar y da un flujo continuo a la entrada del sistema de medición"
+        ],
+        [
+          "Brazalete",
+          "De un tubo, con cierre de velcro lavable"
+        ],
+        [
+          "Cuchara",
+          "De poliamida, apta para diestros y zurdos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Versiones y referencias",
+      "filas": [
+        [
+          "Con brazalete de adultos, en estuche",
+          "M-000.09.230"
+        ],
+        [
+          "Con brazalete de niños, en estuche",
+          "M-000.09.231"
+        ],
+        [
+          "Juego médico con brazalete de niños, adulto pequeño y adulto, en estuche",
+          "M-000.09.555"
+        ],
+        [
+          "Con brazalete de adultos, sin estuche, caja de 10",
+          "M-000.09.561"
+        ],
+        [
+          "Diferencia con el GAMMA G7",
+          "Mismo equipo y diseño, pero el G7 tiene carcasa de aleación de metal ligero y cuchara de zinc, y 10 años de garantía"
+        ],
+        [
+          "Diferencia con el GAMMA GP",
+          "Mismo equipo que el G5 pero con válvula de botón en vez de giratoria"
+        ]
+      ]
+    },
+    {
+      "titulo": "Garantía",
+      "filas": [
+        [
+          "Garantía del fabricante",
+          "5 años sobre el estado de los materiales, la elaboración y la fabricación"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Consultorio",
+    "Visita domiciliaria",
+    "Campaña",
+    "Emergencia"
+  ],
+  "revisar": [
+    "El catálogo no da el rango de la escala en mmHg ni la tolerancia de error. Pedírselos a Heine si el expediente los exige.",
+    "Definir con el cliente qué brazalete necesita: la referencia cambia según sea de adultos, de niños o el juego de tres. Un brazalete pequeño en un brazo grande sobreestima la presión.",
+    "Si el cliente valora la carcasa metálica y los 10 años de garantía, el modelo de arriba es el GAMMA G7."
+  ]
+}
