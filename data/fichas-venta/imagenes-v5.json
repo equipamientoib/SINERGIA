@@ -1,0 +1,45 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "imagenes-v5",
+  "titulo": "Ecógrafo rodable Samsung V5",
+  "resumen": "Ecógrafo de carro de gama alta para imagen general, salud de la mujer, cardiovascular y musculoesquelético, con monitor de hasta 23,8 pulgadas y pantalla táctil de 14 pulgadas.",
+  "fuente": "catálogo oficial del fabricante Samsung Medison «V5 ultrasound system product catalog» y ficha del producto en samsunghealthcare.com",
+  "secciones": [
+    {
+      "titulo": "Pantallas",
+      "filas": [
+        [
+          "Monitor",
+          "21,5 pulgadas de serie; 23,8 pulgadas como opción"
+        ],
+        [
+          "Pantalla táctil",
+          "14 pulgadas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Aplicaciones",
+      "filas": [
+        [
+          "Áreas",
+          "Imagen general, salud de la mujer, cardiovascular y musculoesquelético"
+        ],
+        [
+          "Fertilidad",
+          "El fabricante publica un catálogo específico para fertilización in vitro: seguimiento de la actividad ovárica y del endometrio"
+        ],
+        [
+          "Herramientas de diagnóstico",
+          "Funciones asistidas por inteligencia artificial, según el catálogo del fabricante"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este equipo: su catálogo es de prestaciones y transductores. Faltan los datos duros —canales, rango de frecuencias, profundidad, medidas, peso y consumo—. Para una licitación hay que pedirlos al fabricante o al asesor de A. Jaime Rojas.",
+    "De los tres Samsung que vendemos, este es del que menos publica el fabricante. Hace falta su hoja de especificaciones para poder presentarlo en una licitación.",
+    "Confirmar con el proveedor si el monitor que se entrega es el de 21,5 o el de 23,8 pulgadas, porque uno es opcional.",
+    "Los transductores se cotizan aparte."
+  ]
+}

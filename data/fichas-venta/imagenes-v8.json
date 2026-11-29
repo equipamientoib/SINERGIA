@@ -1,0 +1,78 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "imagenes-v8",
+  "titulo": "Ecógrafo rodable premium Samsung V8",
+  "resumen": "Ecógrafo de carro de gama premium con monitor LED de 23,8 pulgadas, pantalla táctil inclinable de 14 pulgadas y disco de estado sólido.",
+  "fuente": "catálogo oficial del fabricante Samsung Medison «V8» (CT-V8 V1.0-GI-ftw-210929-EN) y ficha del producto en samsunghealthcare.com",
+  "secciones": [
+    {
+      "titulo": "Pantallas y almacenamiento",
+      "filas": [
+        [
+          "Monitor",
+          "LCD LED de 23,8 pulgadas"
+        ],
+        [
+          "Pantalla táctil",
+          "14 pulgadas, inclinable"
+        ],
+        [
+          "Almacenamiento",
+          "Disco de estado sólido (SSD)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Tecnologías y flujo de trabajo",
+      "filas": [
+        [
+          "ElastoScan+",
+          "Elastografía"
+        ],
+        [
+          "S-Detect",
+          "Apoyo a la caracterización de lesiones"
+        ],
+        [
+          "EzCompare",
+          "Comparación de estudios"
+        ],
+        [
+          "EzExam",
+          "Protocolos de examen"
+        ],
+        [
+          "SonoSync",
+          "Sincronización de estudios"
+        ],
+        [
+          "BatteryAssist",
+          "Respaldo de batería para el traslado"
+        ],
+        [
+          "S-Vue Transducer",
+          "Tecnología avanzada de transductores de Samsung"
+        ]
+      ]
+    },
+    {
+      "titulo": "Transductores del catálogo",
+      "filas": [
+        [
+          "Convexos",
+          "CA3-10A y CA1-7S, para abdomen, obstetricia, ginecología, pediatría, musculoesquelético, vascular, urología y tórax"
+        ],
+        [
+          "Lineales",
+          "LA2-14A, LA4-18A y LA2-9A, para partes pequeñas, vascular, musculoesquelético, abdomen y pediatría"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este equipo: su catálogo es de prestaciones y transductores. Faltan los datos duros —canales, rango de frecuencias, profundidad, medidas, peso y consumo—. Para una licitación hay que pedirlos al fabricante o al asesor de A. Jaime Rojas.",
+    "Samsung advierte que el producto, sus funciones, opciones y transductores no están disponibles en todos los países, y que las ventas dependen de la aprobación regulatoria. Confirmar con el proveedor antes de ofrecer una configuración.",
+    "El valor de deformación de ElastoScan+ no aplica en Estados Unidos y Canadá; en el Perú sí, pero conviene confirmarlo.",
+    "Los transductores se cotizan aparte y definen las aplicaciones."
+  ]
+}

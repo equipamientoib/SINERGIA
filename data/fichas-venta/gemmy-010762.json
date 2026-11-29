@@ -1,0 +1,158 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "gemmy-010762",
+  "titulo": "Centrífuga universal de 12 tubos Gemmy PLC-012H",
+  "resumen": "Centrífuga clínica de mesa con rotores intercambiables, control de velocidad, freno y temporizador de 99 minutos, para separación de muestras en laboratorio.",
+  "fuente": "manual de usuario Gemmy de la serie PLC-012 (cubre PLC-012, 012E, 012H, 012BP y PLC-024), edición 2013-03-10, y catálogo del fabricante en español",
+  "secciones": [
+    {
+      "titulo": "Rotor estándar y capacidad",
+      "filas": [
+        [
+          "Rotor A-1215",
+          "12 tubos de 15 mL · 5700 rpm · 4180 × g"
+        ],
+        [
+          "Tubo recomendado",
+          "16 × 100 mm o 17 × 120 mm"
+        ],
+        [
+          "Clase",
+          "Centrífuga de mesa clase 1, con temporizador, control de velocidad y freno"
+        ]
+      ]
+    },
+    {
+      "titulo": "Otros rotores que acepta",
+      "filas": [
+        [
+          "A-0815",
+          "8 tubos de 15 o 10 mL · 6400 rpm · 4900 × g"
+        ],
+        [
+          "A-2405",
+          "24 tubos de 5 mL"
+        ],
+        [
+          "H-0450",
+          "4 tubos de 50 mL"
+        ],
+        [
+          "S-0815",
+          "Exclusivo del PLC-012H"
+        ],
+        [
+          "Cambio de rotor",
+          "Con llave hexagonal; la rosca gira al revés del motor, así que el rotor no se afloja girando"
+        ]
+      ]
+    },
+    {
+      "titulo": "Operación",
+      "filas": [
+        [
+          "Temporizador",
+          "99 minutos"
+        ],
+        [
+          "Aceleración",
+          "A la velocidad máxima en 15 a 20 segundos, tanto en 110 V 60 Hz como en 220 V 50 Hz"
+        ],
+        [
+          "Frenado",
+          "Hasta la parada completa en 15 a 20 segundos, con interruptor de freno"
+        ],
+        [
+          "Apagado al terminar",
+          "Automático al agotarse el tiempo"
+        ],
+        [
+          "Fórmula de la fuerza centrífuga",
+          "RCF = 11,18 × r × (N/1000)², con r en cm y N en rpm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad",
+      "filas": [
+        [
+          "Microinterruptor",
+          "Corta la energía al abrirse la tapa"
+        ],
+        [
+          "Cierre",
+          "Tapa con seguro"
+        ],
+        [
+          "Fusible",
+          "6,3 A en la entrada"
+        ],
+        [
+          "Advertencia del fabricante",
+          "Abrir la tapa solo con el motor completamente detenido y mantener el rotor equilibrado a velocidad máxima"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura",
+          "10 a 40 °C"
+        ],
+        [
+          "Humedad",
+          "40 a 90 %"
+        ],
+        [
+          "Altitud",
+          "Hasta 4000 m sobre el nivel del mar"
+        ],
+        [
+          "Ubicación",
+          "Lejos de corrientes de aire, del sol y de equipos que emitan calor o interferencia electromagnética, porque el motor de corriente alterna varía su velocidad"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y calidad",
+      "filas": [
+        [
+          "Compatibilidad electromagnética",
+          "EN 60601-1-2, con filtro EMI conforme a la directiva 89/336/CEE"
+        ],
+        [
+          "Sistema de calidad",
+          "ISO 9001, ISO 13485 y buenas prácticas de manufactura (GMP)"
+        ],
+        [
+          "Otras",
+          "Cumple la serie IEC 801; fabricante reconocido por la USFDA"
+        ],
+        [
+          "Garantía del fabricante",
+          "1 año limitada, sin cubrir consumibles"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y motor (del catálogo de la serie)",
+      "filas": [
+        [
+          "Medidas",
+          "305 mm (ancho) × 355 mm (prof.) × 320 mm (alto)"
+        ],
+        [
+          "Motor",
+          "80 W"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Las medidas y la potencia del motor salen del catálogo de la serie, en la columna del PLC-012/012E. Confirmar con el proveedor que el PLC-012H comparte el mismo cuerpo.",
+    "El rotor define la capacidad y la velocidad. La página publica «12 tubos de 15 mL», que corresponde al rotor A-1215 a 5700 rpm. Confirmar con el proveedor qué rotor entra en el precio.",
+    "El rotor S-0815 es el único exclusivo de la variante H. Preguntar al proveedor si viene con el equipo.",
+    "El manual recomienda verificar la velocidad con un tacómetro digital y recalibrar el indicador cuando haga falta. Vale la pena mencionarlo en el servicio posventa."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "sonoscape-096501",
+  "titulo": "Ecógrafo Doppler color rodable SonoScape P20",
+  "resumen": "Ecógrafo Doppler color de carro con plataforma de amplio rango de frecuencia, imagen compuesta espacial, elastografía y aplicaciones 4D para obstetricia y ginecología.",
+  "fuente": "catálogo oficial del fabricante SonoScape «P20 — Valor y Significado» (U-P2020190617), versión en español",
+  "secciones": [
+    {
+      "titulo": "Tecnologías de imagen",
+      "filas": [
+        [
+          "Plataforma",
+          "De amplio rango de frecuencia, con sondas avanzadas, para mayor resolución en profundidad"
+        ],
+        [
+          "Imagen compuesta espacial",
+          "Varias líneas de visión: mejor contraste, menos manchas y mejor detección de bordes"
+        ],
+        [
+          "µ-Scan+",
+          "Reduce el ruido, mejora la intensidad de la señal y la visualización"
+        ],
+        [
+          "Color dinámico",
+          "Captura más clara del flujo y visualización de venas pequeñas a baja velocidad"
+        ],
+        [
+          "Color panorámico en tiempo real",
+          "Flujo de color y panorama a la vez, en una vena o arteria completa"
+        ]
+      ]
+    },
+    {
+      "titulo": "Aplicaciones clínicas",
+      "filas": [
+        [
+          "C-xlasto",
+          "Elastografía cuantitativa, compatible con varias sondas"
+        ],
+        [
+          "Imagen C-xlasto para ginecología",
+          "Análisis de la rigidez del tejido, para detección y visualización de tumores"
+        ],
+        [
+          "S-Live",
+          "Visualización 3D en tiempo real de características anatómicas sutiles"
+        ],
+        [
+          "S-Depth",
+          "Codificación de color que muestra la relación de cercanía y lejanía desde el transductor"
+        ],
+        [
+          "Suelo pélvico 4D",
+          "Ecografía transperineal para evaluar el impacto del parto vaginal"
+        ],
+        [
+          "Modo M anatómico",
+          "Movimiento del miocardio en distintas fases, con líneas de muestra libres"
+        ],
+        [
+          "Doppler tisular",
+          "Velocidades e información clínica de la función del miocardio"
+        ],
+        [
+          "Diagnóstico 4D",
+          "Con rendimiento destacado en obstetricia y ginecología"
+        ]
+      ]
+    },
+    {
+      "titulo": "Automatización",
+      "filas": [
+        [
+          "Auto EF",
+          "Reconoce la íntima miocárdica y calcula la fracción de eyección"
+        ],
+        [
+          "Auto IMT",
+          "Mide el grosor íntima-media de los vasos"
+        ],
+        [
+          "Auto NT",
+          "Calcula el grosor de la translucencia nucal"
+        ],
+        [
+          "Auto Face",
+          "Elimina los tejidos que cubren la cara del feto"
+        ],
+        [
+          "AVC Follicle",
+          "Mide el volumen de hasta 20 folículos a la vez"
+        ],
+        [
+          "Auto Color",
+          "Ajusta la posición y el ángulo de la región de interés"
+        ]
+      ]
+    },
+    {
+      "titulo": "Calidad del fabricante",
+      "filas": [
+        [
+          "Sistema de calidad",
+          "ISO 13485"
+        ],
+        [
+          "Marcado",
+          "CE 0197"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este equipo: su catálogo es de prestaciones y transductores. Faltan los datos duros —canales, rango de frecuencias, profundidad, medidas, peso y consumo—. Para una licitación hay que pedirlos al fabricante o al asesor de A. Jaime Rojas.",
+    "Los transductores se cotizan aparte y definen las aplicaciones. Pedir al proveedor la lista de los disponibles para el P20 y precisar con el cliente cuáles necesita."
+  ]
+}

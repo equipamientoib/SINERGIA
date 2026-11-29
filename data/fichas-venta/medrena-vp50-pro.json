@@ -1,0 +1,205 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "medrena-vp50-pro",
+  "titulo": "Bomba de infusión volumétrica Medrena UniFusion VP50 Pro",
+  "resumen": "Bomba de infusión volumétrica con pantalla táctil a color de 4,3 pulgadas, ocho modos de infusión, biblioteca de más de 2000 fármacos, doble detección de aire y de presión, y batería de respaldo.",
+  "fuente": "catálogo del fabricante Shenzhen MedRena Biotech «UniFusion VP50 Pro», hoja de especificaciones y funciones",
+  "secciones": [
+    {
+      "titulo": "Infusión",
+      "filas": [
+        [
+          "Exactitud del flujo",
+          "±5 %"
+        ],
+        [
+          "Rango de flujo",
+          "0,1 a 1500 mL/h, en pasos de 0,01 mL/h"
+        ],
+        [
+          "Volumen a infundir (VTBI)",
+          "0 a 9999,99 mL"
+        ],
+        [
+          "Velocidad KVO",
+          "0,1 a 5,0 mL/h"
+        ],
+        [
+          "Unidades de dosis",
+          "Más de 15 tipos"
+        ],
+        [
+          "Cálculo de concentración",
+          "Automático"
+        ],
+        [
+          "Bolo",
+          "Manual y programable"
+        ],
+        [
+          "Antibolo",
+          "Automático"
+        ],
+        [
+          "Purga y titulación",
+          "Sí"
+        ],
+        [
+          "Modo micro",
+          "Sí"
+        ]
+      ]
+    },
+    {
+      "titulo": "Modos de infusión",
+      "filas": [
+        [
+          "Cantidad",
+          "8 modos"
+        ],
+        [
+          "Modos",
+          "Por velocidad, por tiempo, por peso corporal, por goteo, por biblioteca de fármacos, rampa ascendente y descendente, dosis de carga y secuencia"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad y alarmas",
+      "filas": [
+        [
+          "Detección de aire",
+          "Doble"
+        ],
+        [
+          "Detección de presión",
+          "Doble"
+        ],
+        [
+          "Niveles de oclusión",
+          "12"
+        ],
+        [
+          "Sistema de reducción de errores de medicación (DERS)",
+          "Sí"
+        ],
+        [
+          "Biblioteca de fármacos",
+          "Más de 2000"
+        ],
+        [
+          "Bloqueo de pantalla",
+          "Sí"
+        ],
+        [
+          "Registros",
+          "Más de 5000 eventos"
+        ],
+        [
+          "Alarmas",
+          "VTBI por terminar, VTBI infundido, presión alta, batería casi vacía, batería vacía, sin alimentación, recordatorio, KVO terminado, revisar línea, error de goteo, burbuja de aire, puerta abierta, tiempo de espera vencido y error del sistema"
+        ]
+      ]
+    },
+    {
+      "titulo": "Pantalla, medidas y peso",
+      "filas": [
+        [
+          "Pantalla",
+          "Táctil a color de 4,3 pulgadas"
+        ],
+        [
+          "Medidas",
+          "199 × 126 × 111 mm"
+        ],
+        [
+          "Peso",
+          "1,4 kg aproximadamente"
+        ],
+        [
+          "Asa",
+          "Incluida"
+        ],
+        [
+          "Acoplamiento",
+          "Apilable entre bombas"
+        ],
+        [
+          "Calibración",
+          "Automática"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación y batería",
+      "filas": [
+        [
+          "Red",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Corriente continua",
+          "12 V"
+        ],
+        [
+          "Batería estándar",
+          "4,5 horas"
+        ],
+        [
+          "Batería opcional",
+          "9 horas, midiendo a 25 mL/h"
+        ],
+        [
+          "Tiempo de carga",
+          "Menos de 5 horas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Clasificación y conexiones",
+      "filas": [
+        [
+          "Clasificación",
+          "Clase I, parte aplicada tipo CF"
+        ],
+        [
+          "Protección contra líquidos",
+          "IP34"
+        ],
+        [
+          "Datos",
+          "Puerto USB"
+        ],
+        [
+          "Sensor de goteo",
+          "Admitido"
+        ],
+        [
+          "RS-232",
+          "Admitido"
+        ],
+        [
+          "Llamada a enfermera",
+          "Admitida"
+        ],
+        [
+          "Entrada CC",
+          "Sí"
+        ],
+        [
+          "IrDA",
+          "Opcional"
+        ],
+        [
+          "WiFi",
+          "Opcional"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Los datos salen del catálogo del fabricante MedRena, que publica el equipo como «UniFusion VP50 Pro». La página lo publica como Medrena VP50 Pro: es el mismo equipo.",
+    "La batería de 9 horas es opcional; la estándar da 4,5 horas. Confirmar con el proveedor cuál se entrega, porque cambia el precio y la autonomía que se ofrece.",
+    "El WiFi y el IrDA son opcionales.",
+    "Las EE.TT. del proveedor que hay en la carpeta no se usaron: son de uso interno y no se publican."
+  ]
+}

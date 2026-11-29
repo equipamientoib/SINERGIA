@@ -1,0 +1,101 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "imagenes-hs40",
+  "titulo": "Ecógrafo rodable Samsung HS40",
+  "resumen": "Ecógrafo de carro con motor de imagen CrystalLive, almacenamiento en disco de estado sólido y una línea completa de transductores para uso general, obstetricia y cardiología.",
+  "fuente": "catálogo oficial del fabricante Samsung Medison «HS40 Powered by CrystalLive» y ficha del producto en samsunghealthcare.com",
+  "secciones": [
+    {
+      "titulo": "Motor y pantalla",
+      "filas": [
+        [
+          "Motor de imagen",
+          "CrystalLive"
+        ],
+        [
+          "Monitor",
+          "LCD de 21,5 pulgadas con retroiluminación LED"
+        ],
+        [
+          "Pantalla táctil",
+          "10,1 pulgadas"
+        ],
+        [
+          "Almacenamiento",
+          "Disco de estado sólido (SSD)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Tecnologías de imagen",
+      "filas": [
+        [
+          "S-Harmonic",
+          "Imagen armónica en toda la profundidad"
+        ],
+        [
+          "ClearVision",
+          "Reducción de ruido"
+        ],
+        [
+          "MultiVision",
+          "Imagen compuesta espacial"
+        ],
+        [
+          "S-Flow",
+          "Imagen de flujo direccional"
+        ],
+        [
+          "ElastoScan+",
+          "Elastografía"
+        ],
+        [
+          "NerveTrack",
+          "Identificación de nervios (opcional, con licencia por tiempo)"
+        ],
+        [
+          "Strain+, StressEcho y AutoIMT+",
+          "Aplicaciones cardiacas y vasculares"
+        ]
+      ]
+    },
+    {
+      "titulo": "Transductores del catálogo",
+      "filas": [
+        [
+          "Convexos",
+          "CA4-10M, CA1-7AD, CA2-8AD, C2-8 y C2-5"
+        ],
+        [
+          "Lineales",
+          "LA3-16AD, LN5-12, L5-12/50, L4-7, LS6-15, LA2-9S, L3-22 y LA3-22AI"
+        ],
+        [
+          "Sectoriales (phased array)",
+          "PA1-5A, PA3-9B, PN2-4 y SP3-8"
+        ],
+        [
+          "Endocavitarios",
+          "EV2-10A, EVN4-9 y ER4-9"
+        ],
+        [
+          "Volumétricos",
+          "VN4-8"
+        ],
+        [
+          "Doppler continuo",
+          "DP2B"
+        ],
+        [
+          "Tecnología",
+          "Varios son S-Vue Transducer, la gama avanzada de Samsung"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este equipo: su catálogo es de prestaciones y transductores. Faltan los datos duros —canales, rango de frecuencias, profundidad, medidas, peso y consumo—. Para una licitación hay que pedirlos al fabricante o al asesor de A. Jaime Rojas.",
+    "Samsung advierte que no todos los productos, funciones, opciones y transductores están disponibles en todos los países. Confirmar con el proveedor qué transductores se pueden traer al Perú.",
+    "NerveTrack se vende con licencia que hay que renovar para seguir usándola. No ofrecerla como incluida sin confirmarlo."
+  ]
+}
