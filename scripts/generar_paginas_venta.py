@@ -547,22 +547,10 @@ def producto(p, cat, cfg, fts, promos, prev, sig, mismos, base, fijas, locales):
     fch_d = ficha_venta(p['id'])
     resumen = (fch_d.get('resumen') if fch_d else '') or p.get('resumen') or ''
     desc = '<p>%s</p>' % e(resumen)
-    # «Lo esencial»: las características que ya están en los datos. Estaban
-    # solo en la identificación y en la hoja A4, así que el cliente abría
-    # «Descripción» y leía una línea suelta. Son datos propios, no se
-    # inventa nada.
-    # Con ficha cargada se usan las primeras filas de su PRIMERA sección, que
-    # es la que define el equipo. No es un capricho: las características de
-    # la hoja de cálculo están escritas a ojo y alguna está mal —el CU-HD1
-    # anunciaba 360 J cuando el fabricante declara 200—, así que mientras
-    # no se corrijan manda el dato del catálogo.
-    if fch_d and (fch_d.get('secciones') or []):
-        cars = ['%s: %s' % (a, b) for a, b in fch_d['secciones'][0]['filas'][:5]]
-    else:
-        cars = p.get('caracteristicas') or []
-    if cars and not txt.get('descripcion'):
-        desc += ('<p class="nota-p"><b>Lo esencial:</b></p><ul>%s</ul>'
-                 % ''.join('<li>%s</li>' % e(c) for c in cars))
+    # Aquí NO va un resumen de los parámetros. La descripción y los parámetros
+    # viven en la misma pestaña (ver más abajo), así que repetir arriba las
+    # primeras filas de la tabla sería decir dos veces lo mismo con dos
+    # líneas de separación.
     # Con texto largo, la lista «Se usa en» sobra: el texto ya trae su
     # propia sección de dónde se usa, escrita y no en viñetas.
     if areas and not txt.get('descripcion'):
@@ -572,8 +560,8 @@ def producto(p, cat, cfg, fts, promos, prev, sig, mismos, base, fijas, locales):
         desc += ('<p class="nota-p"><b>Se entrega con:</b></p><ul>%s</ul>'
                  % ''.join('<li>%s</li>' % e(x) for x in fch_d['incluye']))
     desc += txt.get('descripcion') or ''
-    desc += ('<p class="nota-p">Incluye asesoría para elegir el modelo, entrega en Lima y provincias '
-             'y mantenimiento después de la venta.</p>')
+    cierre = ('<p class="nota-p">Incluye asesoría para elegir el modelo, entrega en Lima y provincias '
+              'y mantenimiento después de la venta.</p>')
     # La identificación va SIEMPRE, con o sin parámetros del fabricante.
     # Antes, el equipo que tenía ficha del fabricante perdía este bloque
     # entero y se llevaba con él el código, que es justo el dato que busca
@@ -595,15 +583,28 @@ def producto(p, cat, cfg, fts, promos, prev, sig, mismos, base, fijas, locales):
         # saldrían otra vez dos filas más abajo, y con menos detalle.
         grupos += [(g['titulo'], [(e(a_), e(b_)) for a_, b_ in g['filas']], g.get('nota'))
                    for g in f.get('secciones') or []]
-        pie = ('<p class="nota-p fuente">Fuente: %s. Especificaciones sujetas a cambios del '
-               'fabricante.</p>' % e(f.get('fuente', 'fabricante')))
+        # Sin nombrar el documento del que salieron. Es lo mismo que se quitó
+        # del pie de la hoja A4: al cliente le sirve el dato y el aviso de que
+        # el fabricante puede cambiarlo; de qué manual y de qué páginas salió
+        # es información de la casa, y sigue guardada en data/fichas-venta.
+        pie = '<p class="nota-p fuente">Especificaciones sujetas a cambios del fabricante.</p>'
     else:
         car = p.get('caracteristicas') or []
         if car:
             grupos.append(('Características principales', [('', e(c)) for c in car], None))
         pie = ('<p class="nota-p fuente">Los parámetros completos del fabricante van en la ficha técnica, '
                'que te enviamos con la cotización.</p>')
-    pest = [('Descripción', desc)]
+    # Descripción y parámetros, en UNA sola pestaña.
+    #
+    # Eran dos y hablaban del mismo equipo: el cliente leía cuatro líneas en
+    # «Descripción» y tenía que acordarse de que los datos estaban en otra
+    # pestaña, a un clic que casi nadie da. Las otras dos sí son de otra
+    # cosa —las condiciones comerciales y el código del expediente— y se
+    # quedan aparte.
+    #
+    # El orden es el de una ficha de papel: qué es, dónde se usa, qué trae,
+    # la tabla de datos, y al final la línea de la casa.
+    pest = [('Descripción', desc + parametros(p, grupos, ce) + pie + cierre)]
     # Garantía y entrega: si el texto largo trae su propia sección, esa
     # manda y la tabla de tres filas no se pinta. Decían lo mismo, y la
     # tabla decía menos: dos versiones del mismo dato en la misma página
@@ -611,7 +612,6 @@ def producto(p, cat, cfg, fts, promos, prev, sig, mismos, base, fijas, locales):
     cond = txt.get('garantia') or condiciones(p)
     if cond:
         pest.append(('Garantía y entrega', cond))
-    pest.append(('Parámetros técnicos', parametros(p, grupos, ce) + pie))
     if p.get('expediente') or p.get('clave'):
         exp = '<table>'
         if p.get('clave'):
