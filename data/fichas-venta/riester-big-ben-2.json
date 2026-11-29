@@ -1,0 +1,122 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "riester-big-ben-2",
+  "titulo": "Tensiómetro aneroide de sobremesa Riester big ben",
+  "resumen": "Esfigmomanómetro aneroide de sobremesa con escala grande, mecanismo de precisión sin fijación del punto cero y calibración declarada para toda la vida útil.",
+  "fuente": "catálogo del fabricante Riester «big ben», versión en español, sección «diseño de sobremesa»",
+  "secciones": [
+    {
+      "titulo": "Medición",
+      "filas": [
+        [
+          "Escala",
+          "Hasta 300 mmHg, de 147,2 mm o 145,5 mm de diámetro, de alto contraste"
+        ],
+        [
+          "Resistencia a la presión",
+          "Hasta 600 mmHg"
+        ],
+        [
+          "Tolerancia máxima de error",
+          "±3 mmHg"
+        ],
+        [
+          "Membrana",
+          "Cobre-berilio especialmente endurecido, muy resistente al envejecimiento, soporta hasta 600 mmHg"
+        ],
+        [
+          "Mecanismo",
+          "De precisión, montado sobre puente especial para estabilidad del sistema y del punto cero"
+        ],
+        [
+          "Punto cero",
+          "Sin fijación del punto cero"
+        ],
+        [
+          "Calibración",
+          "Declarada por el fabricante para toda la vida útil del equipo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Inflado y purga",
+      "filas": [
+        [
+          "Pera",
+          "De látex, con válvula de purga de precisión"
+        ],
+        [
+          "Válvula de purga",
+          "Sin desgaste, con regulación fina"
+        ],
+        [
+          "Microfiltro",
+          "Protege la válvula de purga y el sistema de medición"
+        ],
+        [
+          "Tubo",
+          "En espiral, extensible hasta 3 m"
+        ],
+        [
+          "Unión del tubo",
+          "Atornillada y cromada, para cambiar el brazalete rápidamente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Diseño de sobremesa",
+      "filas": [
+        [
+          "Montaje",
+          "Base de sobremesa"
+        ],
+        [
+          "Cestillo",
+          "Amplio, en la parte posterior del aparato, para tubos y brazaletes"
+        ],
+        [
+          "Conversión",
+          "El mismo manómetro existe en diseño de pared y de barra (anestesia), con sus propias referencias"
+        ]
+      ]
+    },
+    {
+      "titulo": "Brazaletes del diseño de sobremesa",
+      "filas": [
+        [
+          "Velcro, adultos",
+          "N.° 1453 (redondo) · N.° 1456 (cuadrado)"
+        ],
+        [
+          "Velcro, brazos gruesos",
+          "N.° 1453-123 (redondo) · N.° 1456-123 (cuadrado)"
+        ],
+        [
+          "Velcro, niños",
+          "N.° 1453-130 (redondo) · N.° 1456-130 (cuadrado)"
+        ],
+        [
+          "Arrollable, adultos",
+          "N.° 1451 (redondo) · N.° 1454 (cuadrado)"
+        ],
+        [
+          "Con gancho, adultos",
+          "N.° 1452 (redondo) · N.° 1455 (cuadrado)"
+        ],
+        [
+          "Solo manómetro con base de sobremesa",
+          "N.° 1453-100 (redondo) · N.° 1456-100 (cuadrado)"
+        ],
+        [
+          "Tipos",
+          "De bolsa o desinfectables de una sola pieza; versión libre de látex con la indicación LF"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Las referencias de brazalete del diseño de sobremesa son distintas de las del diseño de pared y de las del de pie, aunque el manómetro sea el mismo. Al cotizar hay que usar la referencia de la serie 145x, no la de pared.",
+    "Confirmar si la escala que se despacha es la redonda o la cuadrada: el catálogo ofrece las dos y la referencia del brazalete cambia con ella.",
+    "La página publica este equipo con brazalete de adulto con velcro, que es el N.° 1453 o 1456. Confirmar con el proveedor qué brazalete entra en el precio."
+  ]
+}

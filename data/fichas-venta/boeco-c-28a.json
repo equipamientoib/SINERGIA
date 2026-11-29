@@ -1,0 +1,145 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "boeco-c-28a",
+  "titulo": "Centrífuga de laboratorio de 12 y 16 tubos Boeco C-28A",
+  "resumen": "Centrífuga no refrigerada controlada por microprocesador, con motor sin escobillas, reconocimiento automático de rotor y apagado por desbalance, en la configuración con rotor angular de 12 tubos y rotor oscilante de 16 tubos.",
+  "fuente": "catálogo Boeco «Equipo de laboratorio — Centrífugas», páginas 61 a 63, versión en español",
+  "secciones": [
+    {
+      "titulo": "Desempeño",
+      "filas": [
+        [
+          "Velocidad máxima",
+          "6000 rpm"
+        ],
+        [
+          "Fuerza centrífuga máxima",
+          "4226 × g"
+        ],
+        [
+          "Motor",
+          "Variador de frecuencia sin escobillas"
+        ],
+        [
+          "Tiempo",
+          "1 a 99 minutos, con opción de marcha continua"
+        ],
+        [
+          "Tecla de impulso",
+          "Para centrifugaciones cortas"
+        ],
+        [
+          "Nivel de ruido",
+          "Menor a 58 dB(A), según el rotor"
+        ]
+      ]
+    },
+    {
+      "titulo": "Mando y pantalla",
+      "filas": [
+        [
+          "Ingreso de parámetros",
+          "Teclado de membrana"
+        ],
+        [
+          "Pantalla",
+          "Muestra los valores reales durante la centrifugación"
+        ],
+        [
+          "Velocidad",
+          "Se visualiza en rpm × 100 y se ingresa de 100 en 100"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad",
+      "filas": [
+        [
+          "Carcasa y tapa",
+          "Metal con revestimiento resistente a químicos e impactos"
+        ],
+        [
+          "Cámara",
+          "Acero inoxidable"
+        ],
+        [
+          "Tapa",
+          "Mecanismo de sujeción y bloqueo, con vidrio transparente y liberación de emergencia"
+        ],
+        [
+          "Desbalance",
+          "Apagado automático"
+        ],
+        [
+          "Rotores",
+          "Fácilmente intercambiables, con reconocimiento automático"
+        ],
+        [
+          "Normas",
+          "IEC 61010, marcado CE y normas DIN · fabricada bajo ISO 9001:2008"
+        ],
+        [
+          "Emisión e inmunidad",
+          "EN/IEC 61326-1 clase B y FCC clase B"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "366 mm (ancho) × 430 mm (prof.) × 257 mm (alto)"
+        ],
+        [
+          "Peso neto",
+          "23 kg aproximadamente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Versiones",
+      "filas": [
+        [
+          "Código 01206-13",
+          "C-28A de 208 a 240 V, 50/60 Hz, sin rotor"
+        ],
+        [
+          "Código 01206-12",
+          "C-28A de 100 a 127 V, 50/60 Hz, sin rotor"
+        ]
+      ]
+    },
+    {
+      "titulo": "Rotores de esta configuración",
+      "filas": [
+        [
+          "Rotor angular",
+          "12 tubos"
+        ],
+        [
+          "Rotor oscilante",
+          "16 tubos"
+        ],
+        [
+          "Tubos",
+          "De 15 mL"
+        ],
+        [
+          "Cambio de rotor",
+          "Intercambiables, con reconocimiento automático del rotor"
+        ],
+        [
+          "Dato del catálogo, rotor oscilante de 12 lugares",
+          "4000 rpm · hasta 2680 × g · para 12 tubos de 15 mL, acero inoxidable"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Es la misma centrífuga Boeco C-28A que vendemos suelta, y los datos de la máquina salen del mismo catálogo del fabricante. Lo que cambia es que esta versión se ofrece con rotores incluidos.",
+    "El catálogo lista la C-28A SIN rotor en sus dos versiones eléctricas, y los rotores como referencia aparte. Confirmar con el proveedor las referencias exactas del angular de 12 y del oscilante de 16, y que los dos entren en el precio.",
+    "La velocidad y la fuerza centrífuga REALES dependen del rotor que se monte, no de la máquina: los 6000 rpm y 4226 × g son el máximo del equipo. Pedir al proveedor el dato de cada uno de los dos rotores antes de presentarlo en una licitación.",
+    "Confirmar con el proveedor la versión eléctrica: para el Perú corresponde la de 208 a 240 V (código 01206-13)."
+  ]
+}

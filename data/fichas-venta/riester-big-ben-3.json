@@ -1,0 +1,130 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "riester-big-ben-3",
+  "titulo": "Tensiómetro aneroide de pared Riester big ben",
+  "resumen": "Esfigmomanómetro aneroide de pared, giratorio a los lados, con escala grande, mecanismo de precisión sin fijación del punto cero y calibración declarada para toda la vida útil.",
+  "fuente": "catálogo del fabricante Riester «big ben», versión en español, sección «diseño de pared/anestesia»",
+  "secciones": [
+    {
+      "titulo": "Medición",
+      "filas": [
+        [
+          "Escala",
+          "Hasta 300 mmHg, de 147,2 mm o 145,5 mm de diámetro, de alto contraste"
+        ],
+        [
+          "Resistencia a la presión",
+          "Hasta 600 mmHg"
+        ],
+        [
+          "Tolerancia máxima de error",
+          "±3 mmHg"
+        ],
+        [
+          "Membrana",
+          "Cobre-berilio especialmente endurecido, muy resistente al envejecimiento, soporta hasta 600 mmHg"
+        ],
+        [
+          "Mecanismo",
+          "De precisión, montado sobre puente especial para estabilidad del sistema y del punto cero"
+        ],
+        [
+          "Punto cero",
+          "Sin fijación del punto cero"
+        ],
+        [
+          "Calibración",
+          "Declarada por el fabricante para toda la vida útil del equipo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Inflado y purga",
+      "filas": [
+        [
+          "Pera",
+          "De látex, con válvula de purga de precisión"
+        ],
+        [
+          "Válvula de purga",
+          "Sin desgaste, con regulación fina"
+        ],
+        [
+          "Microfiltro",
+          "Protege la válvula de purga y el sistema de medición"
+        ],
+        [
+          "Tubo",
+          "En espiral, extensible hasta 3 m"
+        ],
+        [
+          "Unión del tubo",
+          "Atornillada y cromada, para cambiar el brazalete rápidamente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Diseño de pared",
+      "filas": [
+        [
+          "Montaje",
+          "Soporte de pared"
+        ],
+        [
+          "Giro",
+          "Equipado para girar a los lados"
+        ],
+        [
+          "Canasta",
+          "Espaciosa, en la parte trasera, para el cable en espiral y los brazaletes"
+        ],
+        [
+          "Conversión a anestesia",
+          "Con la abrazadera universal N.° 10384 se fija a cualquier barra del tipo habitual"
+        ],
+        [
+          "Soporte de pared suelto",
+          "N.° 54663, de 3 agujeros, incluye 3 tornillos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Brazaletes del diseño de pared",
+      "filas": [
+        [
+          "Velcro, adultos",
+          "N.° 1459 (redondo) · N.° 1465 (cuadrado)"
+        ],
+        [
+          "Velcro, brazos gruesos",
+          "N.° 1459-123 (redondo) · N.° 1465-123 (cuadrado)"
+        ],
+        [
+          "Velcro, niños",
+          "N.° 1459-130 (redondo) · N.° 1465-130 (cuadrado)"
+        ],
+        [
+          "Arrollable, adultos",
+          "N.° 1457 (redondo) · N.° 1463 (cuadrado)"
+        ],
+        [
+          "Con gancho, adultos",
+          "N.° 1458 (redondo) · N.° 1464 (cuadrado)"
+        ],
+        [
+          "Solo manómetro con soporte para pared",
+          "N.° 1459-100 (redondo) · N.° 1465-100 (cuadrado)"
+        ],
+        [
+          "Tipos",
+          "De bolsa o desinfectables de una sola pieza; versión libre de látex con la indicación LF"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Las referencias de brazalete del diseño de pared son la serie 145x/146x y no sirven las del diseño de sobremesa ni las del de pie, aunque el manómetro sea el mismo.",
+    "Confirmar si la escala que se despacha es la redonda o la cuadrada: el catálogo ofrece las dos y la referencia del brazalete cambia con ella.",
+    "El catálogo no da las medidas ni el peso del conjunto con el soporte de pared. Pedírselos al proveedor si el expediente los exige."
+  ]
+}
