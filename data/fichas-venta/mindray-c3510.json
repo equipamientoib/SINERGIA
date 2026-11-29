@@ -1,0 +1,102 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "mindray-c3510",
+  "titulo": "Analizador de coagulación automatizado Mindray C3510",
+  "resumen": "Analizador de coagulación totalmente automático con cuatro canales magnéticos y seis canales ópticos independientes, carga de muestras en cajón y lectura de código de barras.",
+  "fuente": "catálogo del fabricante Mindray «Analizador de Coagulación Automático C3510», versión en español, y ficha del producto en mindray.com",
+  "secciones": [
+    {
+      "titulo": "Canales y rendimiento",
+      "filas": [
+        [
+          "Canales de coagulación",
+          "4 independientes, por esfera magnética"
+        ],
+        [
+          "Rendimiento de los canales magnéticos",
+          "Hasta 300 pruebas por hora"
+        ],
+        [
+          "Canales ópticos",
+          "6 independientes"
+        ],
+        [
+          "Rendimiento de los canales ópticos",
+          "Hasta 100 pruebas por hora"
+        ],
+        [
+          "Panel de 4 parámetros (PT, APTT, Fib, TT)",
+          "60 muestras por hora"
+        ],
+        [
+          "Panel de 5 parámetros (PT, APTT, Fib, TT y dímero D)",
+          "40 muestras por hora"
+        ]
+      ]
+    },
+    {
+      "titulo": "Principio de medición",
+      "filas": [
+        [
+          "Método",
+          "Esfera magnética de canales duales"
+        ],
+        [
+          "Detección del punto final",
+          "Por amplitud de movimiento de la esfera libre magnética"
+        ],
+        [
+          "Muestras difíciles",
+          "El fabricante declara resultados fiables en hemólisis, ictericia y quilemia"
+        ],
+        [
+          "Pacientes",
+          "Adultos mayores, embarazadas, recién nacidos y pacientes medicados"
+        ]
+      ]
+    },
+    {
+      "titulo": "Carga de muestras",
+      "filas": [
+        [
+          "Modo de carga",
+          "En cajón, con racks de tubos"
+        ],
+        [
+          "Capacidad en continuo",
+          "80 muestras, con escaneo de código de barras"
+        ],
+        [
+          "Racks",
+          "Para tubos únicos, simplifican la carga"
+        ]
+      ]
+    },
+    {
+      "titulo": "Sistema de aspiración",
+      "filas": [
+        [
+          "Jeringa",
+          "Modular, de 0,03 µL, con vida útil de 5 millones de usos y libre de mantenimiento"
+        ],
+        [
+          "Sondas",
+          "Independientes para muestra y para reactivo"
+        ],
+        [
+          "Detección",
+          "De nivel de líquido y protección contra colisión en dirección vertical"
+        ],
+        [
+          "Sonda de reactivo",
+          "Con autocalentamiento"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "ESTA FICHA ESTÁ INCOMPLETA. Ni el catálogo del proveedor ni la página pública de Mindray traen medidas, peso ni datos eléctricos. Para una licitación hay que pedir a Mindray la hoja de especificaciones o el manual del C3510.",
+    "El menú de pruebas depende de los reactivos de Mindray, que se compran aparte. Conviene cotizarlos con el equipo.",
+    "La página pública de Mindray declara 6 canales ópticos y hasta 100 pruebas por hora, igual que el catálogo. Los 300 T/H son de los canales magnéticos, no del equipo completo: no mezclar las dos cifras en una oferta."
+  ]
+}

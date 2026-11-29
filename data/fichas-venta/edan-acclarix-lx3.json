@@ -1,0 +1,98 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-acclarix-lx3",
+  "titulo": "Ecógrafo Doppler color rodable Edan Acclarix LX3",
+  "resumen": "Ecógrafo Doppler color de carro con monitor médico LCD de 21,5 pulgadas, pantalla táctil de 14 pulgadas, cinco conectores de transductor y baterías internas de respaldo.",
+  "fuente": "ficha del producto Acclarix LX3 en edan.com y catálogo del fabricante en español",
+  "secciones": [
+    {
+      "titulo": "Pantallas y consola",
+      "filas": [
+        [
+          "Monitor",
+          "LCD médico de 21,5 pulgadas de alta resolución, con ángulo de visión amplio"
+        ],
+        [
+          "Pantalla táctil",
+          "14 pulgadas, de alta sensibilidad"
+        ],
+        [
+          "Consola",
+          "Interfaz integrada con ajuste ergonómico de altura"
+        ],
+        [
+          "Calentador de gel",
+          "Desmontable"
+        ]
+      ]
+    },
+    {
+      "titulo": "Transductores",
+      "filas": [
+        [
+          "Conectores",
+          "5 sockets de transductor"
+        ],
+        [
+          "Lineales",
+          "L12-5Q y L17-7HQ / L17-7SQ"
+        ],
+        [
+          "Convexos",
+          "C5-1Q, C5-2Q y C6-2MQ"
+        ],
+        [
+          "Sectoriales",
+          "P5-1Q y P7-3Q"
+        ],
+        [
+          "Microconvexos",
+          "MC8-4Q y MC9-3TQ"
+        ],
+        [
+          "Endocavitarios",
+          "E10-3BQ, E10-3HQ y E8-4Q"
+        ]
+      ]
+    },
+    {
+      "titulo": "Autonomía",
+      "filas": [
+        [
+          "Baterías",
+          "Internas, de respaldo, para escaneo continuo prolongado"
+        ]
+      ]
+    },
+    {
+      "titulo": "Funciones de trabajo",
+      "filas": [
+        [
+          "eOptimized",
+          "Optimización de B, Color y PW con una tecla"
+        ],
+        [
+          "PW auto trace",
+          "Medición automática del Doppler pulsado con una tecla"
+        ],
+        [
+          "eTouch",
+          "Control por gestos de deslizamiento"
+        ],
+        [
+          "eLearn",
+          "Software de tutoriales incorporado"
+        ],
+        [
+          "Almacenamiento",
+          "De alta capacidad, con transferencia por USB"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este modelo: lo que hay son prestaciones. Para una licitación hay que pedir a Edan el manual de usuario o la hoja de especificaciones.",
+    "Los transductores se cotizan aparte y definen las aplicaciones. Precisar con el cliente cuáles necesita y confirmar disponibilidad con el proveedor.",
+    "Faltan los datos duros: profundidad de exploración, rango de frecuencias, modos de imagen, medidas, peso y consumo."
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-h30-pro",
+  "titulo": "Analizador hematológico de 3 diferenciales Edan H30 Pro",
+  "resumen": "Contador hematológico automático de 21 parámetros reportables y 3 histogramas, con pantalla táctil de 10,4 pulgadas, 60 muestras por hora y conexión bidireccional al LIS.",
+  "fuente": "folleto oficial del fabricante Edan «H30 Pro» (ENG-IVD-H30 Pro V1.2-20241119), apartado Specification, descargado de edan.com",
+  "secciones": [
+    {
+      "titulo": "Parámetros",
+      "filas": [
+        [
+          "Parámetros reportables",
+          "21: WBC, LYM%, MXD%, NEUT%, LYM#, MXD#, NEUT#, RBC, HGB, HCT, MCV, MCH, MCHC, RDW-CV, RDW-SD, PLT, MPV, PDW, PCT, PLCC y PLCR"
+        ],
+        [
+          "Parámetros de investigación",
+          "2: NLR y PLR"
+        ],
+        [
+          "Histogramas",
+          "3: leucocitos, eritrocitos y plaquetas"
+        ],
+        [
+          "Umbral adaptativo",
+          "Diferencia leucocitos, eritrocitos y plaquetas con mayor exactitud"
+        ]
+      ]
+    },
+    {
+      "titulo": "Principio de medición",
+      "filas": [
+        [
+          "Recuento de leucocitos, eritrocitos y plaquetas",
+          "Método de impedancia directa"
+        ],
+        [
+          "Hemoglobina",
+          "Reactivo lisante libre de cianuro"
+        ],
+        [
+          "Rendimiento",
+          "60 muestras por hora"
+        ]
+      ]
+    },
+    {
+      "titulo": "Linealidad y precisión",
+      "filas": [
+        [
+          "Leucocitos",
+          "0,0 a 300 × 10⁹/L · CV 2,5 % o menos (3,50-15,00)"
+        ],
+        [
+          "Eritrocitos",
+          "0,0 a 8,5 × 10¹²/L · CV 1,5 % o menos (3,5-6,5)"
+        ],
+        [
+          "Hemoglobina",
+          "0 a 250 g/L · CV 1,5 % o menos (100-180)"
+        ],
+        [
+          "Plaquetas",
+          "0 a 4000 × 10⁹/L · CV 5,0 % o menos (125-500)"
+        ],
+        [
+          "MCV",
+          "CV 1,0 % o menos (70,0-120,0 fL)"
+        ],
+        [
+          "Hematocrito",
+          "CV 2,0 % o menos (30-50 %)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Muestra y reactivos",
+      "filas": [
+        [
+          "Sangre entera",
+          "10 µL"
+        ],
+        [
+          "Sangre entera capilar",
+          "10 µL"
+        ],
+        [
+          "Modo prediluido",
+          "20 µL"
+        ],
+        [
+          "Diluyente",
+          "HD310, de 10 y 20 L"
+        ],
+        [
+          "Lisante",
+          "HL310, de 200 y 500 mL"
+        ],
+        [
+          "Limpiador",
+          "HC310, de 50 mL"
+        ],
+        [
+          "Control y calibrador",
+          "ED-30D y ED-CAL PLUS"
+        ],
+        [
+          "Estabilidad a bordo",
+          "Hasta 180 días"
+        ],
+        [
+          "Gestión de reactivos",
+          "Transductor RFID y detección del reactivo restante por sensores"
+        ]
+      ]
+    },
+    {
+      "titulo": "Operación y datos",
+      "filas": [
+        [
+          "Pantalla",
+          "Táctil TFT a color de 10,4 pulgadas"
+        ],
+        [
+          "Memoria",
+          "100 000 resultados con histogramas"
+        ],
+        [
+          "Control de calidad",
+          "60 archivos de QC con 100 datos cada uno"
+        ],
+        [
+          "Lector de código de barras",
+          "De mano, para el ID del paciente"
+        ],
+        [
+          "Impresora",
+          "Térmica incorporada; admite impresora externa"
+        ],
+        [
+          "Puertos",
+          "5 USB (impresora externa, actualización, lector, teclado y ratón) y 1 LAN"
+        ],
+        [
+          "Conexión al LIS",
+          "Bidireccional por HL7"
+        ]
+      ]
+    },
+    {
+      "titulo": "Ambiente de trabajo",
+      "filas": [
+        [
+          "Temperatura",
+          "15 a 35 °C"
+        ],
+        [
+          "Humedad",
+          "20 a 85 %"
+        ],
+        [
+          "Presión del aire",
+          "70 a 106 kPa"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "415 mm (largo) × 275 mm (ancho) × 406 mm (alto)"
+        ],
+        [
+          "Peso",
+          "18 kg"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Los datos salen del folleto oficial de Edan descargado de edan.com el 29/11/2026, que es público. El catálogo del portal no traía tabla.",
+    "Los reactivos HD310, HL310 y HC310, y el control y calibrador ED-30D y ED-CAL PLUS, son del fabricante y se consumen aparte. Conviene cotizarlos con el equipo.",
+    "NLR y PLR están declarados como parámetros de investigación (RUO), no de diagnóstico. No ofrecerlos como diagnósticos.",
+    "La página publica «23 parámetros»: son 21 reportables más los 2 de investigación. Vale la pena precisarlo en la hoja de cálculo."
+  ]
+}

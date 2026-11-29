@@ -1,0 +1,297 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "mindray-epm-15",
+  "titulo": "Monitor de signos vitales Mindray ePM 15",
+  "resumen": "Monitor multiparámetro con pantalla táctil capacitiva de 15,6 pulgadas y hasta 12 ondas, con ECG de hasta 12 derivaciones, análisis de arritmias, ST y QT, SpO2, presión no invasiva, temperatura y batería recargable.",
+  "fuente": "hoja de especificaciones oficial del fabricante «ePM 10/12/15 Patient Monitor Data Sheet», columna del ePM 15, descargada de mindray.com",
+  "secciones": [
+    {
+      "titulo": "Pantalla, medidas y peso",
+      "filas": [
+        [
+          "Pantalla",
+          "Capacitiva de 15,6 pulgadas, multitáctil"
+        ],
+        [
+          "Resolución",
+          "1366 × 768 píxeles"
+        ],
+        [
+          "Ondas en pantalla",
+          "Hasta 12 canales"
+        ],
+        [
+          "Medidas",
+          "397 × 293 × 181 mm"
+        ],
+        [
+          "Peso",
+          "4,9 kg en configuración estándar, sin registrador, batería ni accesorios"
+        ]
+      ]
+    },
+    {
+      "titulo": "ECG",
+      "filas": [
+        [
+          "Normas",
+          "IEC 60601-2-27 e IEC 60601-2-25"
+        ],
+        [
+          "Derivaciones",
+          "3, 5, 6 y 12, con reconocimiento automático del cable"
+        ],
+        [
+          "Rango de la señal de entrada",
+          "±10 mV (pico a pico)"
+        ],
+        [
+          "Tolerancia de potencial de electrodo",
+          "±800 mV"
+        ],
+        [
+          "Velocidad de barrido",
+          "6,25 · 12,5 · 25 · 50 mm/s"
+        ],
+        [
+          "Frecuencia cardiaca, adulto",
+          "15 a 300 lpm"
+        ],
+        [
+          "Frecuencia cardiaca, pediátrico y neonato",
+          "15 a 350 lpm"
+        ],
+        [
+          "Exactitud",
+          "±1 lpm o ±1 %, el mayor · resolución 1 lpm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Arritmias, ST y QT",
+      "filas": [
+        [
+          "Arritmias",
+          "Multiderivación, 25 clasificaciones: asistolia, fibrilación y taquicardia ventricular, bradicardia ventricular, bigeminismo, trigeminismo, R sobre T, pausas, fibrilación auricular (solo adulto) y otras"
+        ],
+        [
+          "Pacientes",
+          "Adulto, pediátrico y neonato"
+        ],
+        [
+          "Segmento ST",
+          "-2,5 a +2,5 mV · exactitud ±0,02 mV o ±10 % · resolución 0,01 mV"
+        ],
+        [
+          "QT",
+          "QT, QTc y ΔQTc · 200 a 800 ms · exactitud ±30 ms"
+        ],
+        [
+          "Fórmulas de QTc",
+          "Bazett, Fridericia, Framingham y Hodges"
+        ]
+      ]
+    },
+    {
+      "titulo": "Respiración",
+      "filas": [
+        [
+          "Derivación",
+          "I o II, automática"
+        ],
+        [
+          "Rango",
+          "0 a 200 rpm"
+        ],
+        [
+          "Exactitud",
+          "±1 rpm de 0 a 120 rpm · ±2 rpm de 121 a 200 rpm"
+        ],
+        [
+          "Alarma de apnea",
+          "De 10 a 40 segundos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Oximetría de pulso (SpO2)",
+      "filas": [
+        [
+          "Norma",
+          "ISO 80601-2-61"
+        ],
+        [
+          "Módulos",
+          "Mindray SpO2 y Nellcor SpO2"
+        ],
+        [
+          "Rango",
+          "0 a 100 %"
+        ],
+        [
+          "Exactitud, adulto y pediátrico",
+          "±2 % entre 70 y 100 %"
+        ],
+        [
+          "Exactitud, neonato",
+          "±3 % entre 70 y 100 %"
+        ],
+        [
+          "Índice de perfusión",
+          "Sí, con el módulo Mindray"
+        ],
+        [
+          "Actualización",
+          "1 segundo o menos"
+        ],
+        [
+          "Frecuencia de pulso",
+          "20 a 300 lpm desde SpO2 · exactitud ±3 lpm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Presión no invasiva (NIBP)",
+      "filas": [
+        [
+          "Norma",
+          "ISO 80601-2-30"
+        ],
+        [
+          "Técnica",
+          "Oscilometría"
+        ],
+        [
+          "Modos",
+          "Manual, automático, STAT y secuencia"
+        ],
+        [
+          "Sistólica",
+          "Adulto 25 a 290 · pediátrico 25 a 240 · neonato 25 a 140 mmHg"
+        ],
+        [
+          "Diastólica",
+          "Adulto 10 a 250 · pediátrico 10 a 200 · neonato 10 a 115 mmHg"
+        ],
+        [
+          "Media",
+          "Adulto 15 a 260 · pediátrico 15 a 215 · neonato 15 a 125 mmHg"
+        ],
+        [
+          "Exactitud",
+          "Error medio máximo ±5 mmHg · desviación típica máxima 8 mmHg"
+        ],
+        [
+          "Tiempo máximo de medición",
+          "180 s en adulto y pediátrico · 90 s en neonato"
+        ],
+        [
+          "Punción venosa asistida",
+          "Sí"
+        ]
+      ]
+    },
+    {
+      "titulo": "Temperatura",
+      "filas": [
+        [
+          "Norma",
+          "ISO 80601-2-56"
+        ],
+        [
+          "Técnica",
+          "Resistencia térmica"
+        ],
+        [
+          "Canales",
+          "2"
+        ],
+        [
+          "Rango",
+          "0 a 50 °C"
+        ],
+        [
+          "Exactitud",
+          "±0,1 °C sin la sonda · resolución 0,1 °C"
+        ]
+      ]
+    },
+    {
+      "titulo": "Opcionales del fabricante",
+      "filas": [
+        [
+          "Presión invasiva",
+          "2 canales · -50 a 360 mmHg · exactitud ±1 mmHg o ±2 %"
+        ],
+        [
+          "Gasto cardiaco",
+          "Por termodilución · 0,1 a 20 L/min · exactitud ±0,1 L/min o ±5 %"
+        ],
+        [
+          "CO₂ sidestream Artema",
+          "0 a 150 mmHg · flujo de 120 mL/min en adulto y pediátrico, 90 o 70 mL/min en neonato"
+        ]
+      ]
+    },
+    {
+      "titulo": "Batería",
+      "filas": [
+        [
+          "Tipo",
+          "Litio-ion recargable de 2600, 4500 o 5600 mAh"
+        ],
+        [
+          "Autonomía",
+          "2 h o más con 2600 mAh · 4 h o más con 4500 mAh · 4,5 h con una de 5600 mAh · 9 h con dos de 5600 mAh"
+        ],
+        [
+          "Tiempo de carga al 90 %",
+          "2,5 h (2600) · 5 h (4500 y 5600) · 10 h con dos de 5600"
+        ]
+      ]
+    },
+    {
+      "titulo": "Conexiones",
+      "filas": [
+        [
+          "Puertos",
+          "Alimentación CA, VGA, red RJ45, 2 USB 2.0 y puerto de salida analógica con llamada a enfermera y sincronización de desfibrilación"
+        ],
+        [
+          "Puesta a tierra",
+          "Terminal equipotencial"
+        ],
+        [
+          "Lector de código de barras",
+          "Admitido"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de trabajo",
+          "0 a 40 °C"
+        ],
+        [
+          "Temperatura de almacenamiento",
+          "-20 a 60 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "15 a 95 %, sin condensación"
+        ],
+        [
+          "Presión barométrica de trabajo",
+          "57 a 107,4 kPa"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Los datos salen de la hoja de especificaciones pública de Mindray (serie ePM 10/12/15), descargada de mindray.com el 29/11/2026. Es la línea «compacta»; no confundir con la serie ePM 15M, que es modular y tiene otras cifras.",
+    "La presión invasiva, el gasto cardiaco y el módulo de CO₂ son opcionales. Confirmar con el proveedor cuáles entran en la configuración que se vende.",
+    "La batería que se entrega define la autonomía. Confirmar la capacidad y si van una o dos."
+  ]
+}

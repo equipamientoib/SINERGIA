@@ -1,0 +1,98 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-se301",
+  "titulo": "Electrocardiógrafo de 3 canales Edan SE-301",
+  "resumen": "Electrocardiógrafo portátil de 3 canales y 12 derivaciones, de menos de 1 kg, con pantalla táctil de 5 pulgadas, operación de un botón y hasta 8,5 horas de batería.",
+  "fuente": "folleto oficial del fabricante Edan «SE-301 Electrocardiograph» (ENG-ECG-SE-301 V1.4-20240614) y ficha del producto en edan.com",
+  "secciones": [
+    {
+      "titulo": "Adquisición de la señal",
+      "filas": [
+        [
+          "Canales",
+          "3"
+        ],
+        [
+          "Frecuencia de muestreo",
+          "16 000 Hz"
+        ],
+        [
+          "Ancho de banda",
+          "0,01 a 300 Hz"
+        ],
+        [
+          "Rechazo de modo común (CMRR)",
+          "Hasta 140 dB"
+        ],
+        [
+          "Detección de calidad de señal",
+          "Indica por colores si la señal es normal, pobre o falta"
+        ]
+      ]
+    },
+    {
+      "titulo": "Interpretación",
+      "filas": [
+        [
+          "Algoritmo",
+          "SEMIP de Edan"
+        ],
+        [
+          "Algoritmo opcional",
+          "Glasgow, con interpretación pediátrica"
+        ],
+        [
+          "Operación",
+          "Un solo botón integra tomar, analizar, imprimir, guardar y transmitir"
+        ]
+      ]
+    },
+    {
+      "titulo": "Pantalla, medidas y batería",
+      "filas": [
+        [
+          "Pantalla",
+          "Táctil de 5 pulgadas"
+        ],
+        [
+          "Peso",
+          "Menos de 1 kg"
+        ],
+        [
+          "Autonomía",
+          "Hasta 8,5 horas con la batería cargada"
+        ]
+      ]
+    },
+    {
+      "titulo": "Conexiones y formatos",
+      "filas": [
+        [
+          "Puertos",
+          "2 USB y una ranura para tarjeta microSD"
+        ],
+        [
+          "Dispositivos admitidos",
+          "Lector de código de barras, impresora externa y memoria USB"
+        ],
+        [
+          "Red",
+          "LAN, WiFi incorporado o módem celular GSM/GPRS incorporado"
+        ],
+        [
+          "Sistema de gestión",
+          "Comunicación bidireccional con el SE-1515 de Edan"
+        ],
+        [
+          "Formatos de informe",
+          "PDF estándar; opcionales SCP, XML y DICOM"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "ESTA FICHA ESTÁ INCOMPLETA. El folleto oficial de Edan no trae tabla de especificaciones: faltan las medidas, el ancho del papel, la impedancia de entrada y los rangos de medición. Para una licitación hay que pedir a Edan el manual de usuario o la hoja de especificaciones del SE-301.",
+    "La página publica «papel de 80 mm» y «pantalla táctil a color de 5 pulgadas»: la pantalla la confirma el fabricante, el ancho del papel no aparece en el folleto. Confirmarlo con el proveedor.",
+    "El algoritmo Glasgow y los formatos SCP, XML y DICOM son opcionales. No ofrecerlos sin confirmar que entran en el precio."
+  ]
+}

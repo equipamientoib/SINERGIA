@@ -1,0 +1,140 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-elite-v5",
+  "titulo": "Monitor de paciente modular Edan elite V5",
+  "resumen": "Monitor modular de 12 pulgadas con módulos de conexión en caliente, bastidor de 8 ranuras y algoritmos propios de ECG, SpO2, presión no invasiva y capnografía.",
+  "fuente": "ficha del producto de la serie elite V en edan.com y catálogo del fabricante «elite V5» (SPA-PM-elite V5 V2.3)",
+  "secciones": [
+    {
+      "titulo": "Arquitectura",
+      "filas": [
+        [
+          "Diseño",
+          "Modular, con módulos de conexión en caliente y combinación a medida"
+        ],
+        [
+          "Bastidor de módulos",
+          "8 ranuras"
+        ],
+        [
+          "Uso previsto",
+          "Desde cuidados críticos hasta monitoreo de anestesia"
+        ],
+        [
+          "Traslado del paciente",
+          "El monitor de transporte iM20 se acopla como módulo multiparámetro y mantiene el monitoreo sin cortes"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros estándar",
+      "filas": [
+        [
+          "ECG",
+          "3 y 5 derivaciones"
+        ],
+        [
+          "Respiración",
+          "Incluida"
+        ],
+        [
+          "Presión no invasiva",
+          "Módulo EDAN"
+        ],
+        [
+          "SpO2",
+          "Módulo EDAN"
+        ],
+        [
+          "Temperatura",
+          "2 canales"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros opcionales",
+      "filas": [
+        [
+          "ECG",
+          "12 derivaciones"
+        ],
+        [
+          "SpO2",
+          "Nellcor"
+        ],
+        [
+          "Presión no invasiva",
+          "Suntech"
+        ],
+        [
+          "Presión invasiva",
+          "2 canales (V-IBP)"
+        ],
+        [
+          "Gasto cardiaco",
+          "Por termodilución (V-C.O.)"
+        ],
+        [
+          "Cardiografía de impedancia",
+          "V-ICG, gasto cardiaco no invasivo"
+        ],
+        [
+          "Capnografía",
+          "Respironics mainstream y sidestream, y EDAN G2 sidestream"
+        ],
+        [
+          "Mecánica respiratoria",
+          "V-RM"
+        ],
+        [
+          "Gases anestésicos",
+          "Masimo mainstream y sidestream, y Dräger sidestream"
+        ],
+        [
+          "Índice biespectral",
+          "V-BIS, para monitoreo de la actividad cerebral"
+        ]
+      ]
+    },
+    {
+      "titulo": "Algoritmos del fabricante",
+      "filas": [
+        [
+          "Arritmias",
+          "iSEAP, con 33 tipos de detección"
+        ],
+        [
+          "Interpretación de ECG",
+          "SEMIP, con 208 hallazgos"
+        ],
+        [
+          "SpO2",
+          "iMAT"
+        ],
+        [
+          "Presión no invasiva",
+          "iCUFS"
+        ],
+        [
+          "Capnografía",
+          "Tecnología G2, con trampa de agua y bajo muestreo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Montaje",
+      "filas": [
+        [
+          "Opciones",
+          "Soporte de pared completo, soporte de pared simple, pedestal rodable ajustable y pedestal rodable fijo"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este modelo: lo que hay son prestaciones. Para una licitación hay que pedir a Edan el manual de usuario o la hoja de especificaciones.",
+    "Los módulos son opcionales y cada uno se cotiza aparte. Confirmar con el proveedor qué módulos entran en el precio: el equipo base solo trae los cinco parámetros estándar.",
+    "Faltan los datos duros: resolución de pantalla, rangos de medición de cada parámetro, batería, medidas y peso.",
+    "El soporte de montaje tampoco entra: hay que elegirlo y cotizarlo."
+  ]
+}
