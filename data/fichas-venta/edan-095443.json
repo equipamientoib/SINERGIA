@@ -1,0 +1,158 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-095443",
+  "titulo": "Monitor de signos vitales Edan X12",
+  "resumen": "Monitor multiparámetro de 12,1 pulgadas con pantalla táctil, siete parámetros, dos canales de temperatura y WiFi incorporado.",
+  "fuente": "catálogo del fabricante Edan «serie X — Monitor de Paciente» (SPA-PM-X Series-V0.1-20190313), versión en español",
+  "secciones": [
+    {
+      "titulo": "Pantalla y uso previsto",
+      "filas": [
+        [
+          "Pantalla",
+          "Táctil de 12,1 pulgadas, de diseño ultradelgado"
+        ],
+        [
+          "Pacientes",
+          "De neonato a adulto"
+        ],
+        [
+          "Áreas",
+          "Emergencia, hospitalización, rehabilitación, unidades cardiacas y traslado interno"
+        ],
+        [
+          "Ventilación",
+          "Diseño sin ventilador"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros estándar",
+      "filas": [
+        [
+          "ECG",
+          "3 y 5 derivaciones"
+        ],
+        [
+          "Respiración",
+          "Incluida"
+        ],
+        [
+          "SpO2",
+          "Módulo EDAN"
+        ],
+        [
+          "Presión no invasiva",
+          "Módulo EDAN"
+        ],
+        [
+          "Temperatura",
+          "2 canales"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros opcionales",
+      "filas": [
+        [
+          "ECG",
+          "6 y 12 derivaciones"
+        ],
+        [
+          "Presión invasiva",
+          "2 canales"
+        ],
+        [
+          "Gasto cardiaco",
+          "Disponible en el X12"
+        ],
+        [
+          "CO₂",
+          "EDAN G2 sidestream"
+        ]
+      ]
+    },
+    {
+      "titulo": "Algoritmos del fabricante",
+      "filas": [
+        [
+          "ECG",
+          "Colocación personalizable de 6 derivaciones · detección automática del tipo de cable"
+        ],
+        [
+          "Arritmias",
+          "Algoritmo iSEAP, con autodetección de 33 tipos"
+        ],
+        [
+          "Interpretación",
+          "Algoritmo SEMIP con 208 tipos de resultado de ECG, por edad y género"
+        ],
+        [
+          "Presión no invasiva",
+          "Algoritmo iCUFS con deflación inteligente y doble filtro de polvo"
+        ],
+        [
+          "SpO2",
+          "Algoritmo iMAT, resistente al movimiento y a la baja perfusión, con índice de perfusión de 0 a 10"
+        ],
+        [
+          "Medición simultánea",
+          "SpO2 y presión no invasiva en la misma extremidad"
+        ],
+        [
+          "CO₂ (opcional)",
+          "EDAN G2 sidestream, con algoritmo iCARB y muestreo bajo, hasta 50 mL/min"
+        ]
+      ]
+    },
+    {
+      "titulo": "Almacenamiento y conectividad",
+      "filas": [
+        [
+          "Mediciones de presión no invasiva",
+          "1200"
+        ],
+        [
+          "Tendencias",
+          "240 horas"
+        ],
+        [
+          "Alarmas",
+          "200"
+        ],
+        [
+          "Ondas",
+          "48 horas"
+        ],
+        [
+          "WiFi",
+          "Incorporado"
+        ],
+        [
+          "Conexión a central",
+          "MFM-CMS"
+        ],
+        [
+          "Almacenamiento externo",
+          "Sí, con 8 horas de registro"
+        ],
+        [
+          "Impresora",
+          "Por Ethernet"
+        ],
+        [
+          "Otras salidas",
+          "Llamada a enfermera, salida VGA y sincronización aprobada para desfibrilación"
+        ],
+        [
+          "Otras funciones",
+          "Lector de código de barras, luces de alarma duales, modo privado y modo nocturno"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El catálogo de la serie X es de prestaciones: no trae la tabla con los rangos de medición de cada parámetro. Para una ficha de licitación hay que pedir a Edan el manual o la hoja de especificaciones del modelo.",
+    "La página publica esta unidad como «de 7 parámetros»: confirmar con el proveedor cuáles son los siete que vienen configurados."
+  ]
+}

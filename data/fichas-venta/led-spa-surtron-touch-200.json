@@ -1,0 +1,123 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "led-spa-surtron-touch-200",
+  "titulo": "Electrobisturí de radiofrecuencia LED SpA Surtron Touch 200",
+  "resumen": "Electrobisturí de alta frecuencia con pantalla táctil, para cirugía monopolar, bipolar y microcirugía, con tiempos de emisión programables en milisegundos.",
+  "fuente": "catálogo del fabricante LED SpA «Surtron Touch 200», versión en español",
+  "secciones": [
+    {
+      "titulo": "Potencia de salida por modo",
+      "filas": [
+        [
+          "Monopolar, corte",
+          "200 W a 300 Ω"
+        ],
+        [
+          "Monopolar, coagulación",
+          "200 W a 50 Ω · 120 W a 50 Ω"
+        ],
+        [
+          "Monopolar, modos intermedios",
+          "150 W a 200 Ω"
+        ],
+        [
+          "Bipolar, corte",
+          "150 W a 300 Ω"
+        ],
+        [
+          "Bipolar, coagulación",
+          "100 W a 200 Ω · 100 W a 1000 Ω"
+        ],
+        [
+          "Frecuencia de trabajo",
+          "360 kHz"
+        ],
+        [
+          "Tiempo de emisión de potencia",
+          "10 ms a 30 s, programable"
+        ],
+        [
+          "Intervalo entre impulsos",
+          "1 a 30"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación",
+          "100 a 240 V~"
+        ],
+        [
+          "Frecuencia de red",
+          "50 a 60 Hz"
+        ],
+        [
+          "Potencia máxima absorbida",
+          "750 VA"
+        ],
+        [
+          "Electrodo neutro",
+          "Tipo F"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas (largo × ancho × prof.)",
+          "370 × 145 × 300 mm"
+        ],
+        [
+          "Peso",
+          "5,8 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Prestaciones",
+      "filas": [
+        [
+          "Microcirugía",
+          "Sin alteración del tejido"
+        ],
+        [
+          "Programación",
+          "Tiempos operatorios en milisegundos o trabajo continuo"
+        ],
+        [
+          "Mando",
+          "Pantalla táctil"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y clasificación",
+      "filas": [
+        [
+          "Normas",
+          "EN 60601-1, EN 60601-1-2 y EN 60601-2-2"
+        ],
+        [
+          "Clasificación eléctrica",
+          "Clase I, parte aplicada tipo CF"
+        ],
+        [
+          "Directiva de dispositivos médicos",
+          "93/42/CE, clase II b"
+        ],
+        [
+          "Controles del equipo",
+          "Control del circuito placa-paciente (OC), control de la potencia emitida y autochequeo"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El catálogo publica las potencias por modo sin nombrarlos todos uno a uno; para una ficha de licitación conviene pedir al fabricante la tabla con el nombre de cada modo.",
+    "Accesorios estándar según el catálogo: mango reutilizable con pulsadores, portaelectrodos, kit de 10 electrodos, electrodos de cuchillo, aguja y bola de 7 y 6 cm, cable para placa neutra, placa neutra de acero, dos placas desechables de campo doble, pedal impermeable y cable de alimentación de 5 m. Confirmar la dotación con el proveedor.",
+    "El código de referencia — es el del fabricante; confirmarlo en la orden de compra."
+  ]
+}

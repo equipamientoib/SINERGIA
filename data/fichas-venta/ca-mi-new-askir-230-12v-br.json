@@ -1,0 +1,142 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "ca-mi-new-askir-230-12v-br",
+  "titulo": "Aspirador de secreciones portátil CA-MI New Askir 230 12V BR",
+  "resumen": "Unidad de succión eléctrica de sobremesa con batería interna recargable, bomba de pistón libre de mantenimiento, vacuómetro y alarma de batería baja.",
+  "fuente": "catálogo del fabricante CA-MI, página 10, «New Askir 230 12V BR», versión en español",
+  "secciones": [
+    {
+      "titulo": "Aspiración",
+      "filas": [
+        [
+          "Motor",
+          "Bomba de pistón, libre de mantenimiento y de lubricación"
+        ],
+        [
+          "Clasificación ISO 10079-1",
+          "Alto vacío / bajo flujo"
+        ],
+        [
+          "Vacío máximo (ajustable)",
+          "-0,75 bar · -75 kPa · -563 mmHg"
+        ],
+        [
+          "Flujo de aire libre",
+          "16 L/min"
+        ],
+        [
+          "Ciclo de trabajo",
+          "Continuo"
+        ],
+        [
+          "Regulación",
+          "Vacuómetro en bar y kPa, con regulador de vacío"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación y batería",
+      "filas": [
+        [
+          "Tensión de alimentación",
+          "14 V CC / 4 A, con adaptador universal CA/CC (100 a 240 V~, 50/60 Hz, 100 VA)"
+        ],
+        [
+          "Batería interna",
+          "Plomo recargable, 12 V / 4 A"
+        ],
+        [
+          "Autonomía",
+          "80 minutos"
+        ],
+        [
+          "Tiempo de recarga",
+          "240 minutos"
+        ],
+        [
+          "Alarma",
+          "Visual y acústica de batería baja"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas, peso y ruido",
+      "filas": [
+        [
+          "Medidas",
+          "35 × 21 × 18 cm"
+        ],
+        [
+          "Peso",
+          "3,50 kg"
+        ],
+        [
+          "Nivel de ruido",
+          "63,0 dB"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y protección",
+      "filas": [
+        [
+          "Grado de protección",
+          "IP21"
+        ],
+        [
+          "Norma",
+          "Configurado según EN 60601-1-11, para uso en atención domiciliaria"
+        ],
+        [
+          "Marcado",
+          "CE 0123"
+        ]
+      ]
+    },
+    {
+      "titulo": "Uso y garantía",
+      "filas": [
+        [
+          "Indicado para",
+          "Ambulancia, atención domiciliaria, transporte de pacientes, pabellón quirúrgico, traqueotomía y veterinaria"
+        ],
+        [
+          "Aspiración",
+          "Fluidos corporales, orales, nasales y traqueal, en adultos y niños"
+        ],
+        [
+          "Garantía del fabricante",
+          "2 años"
+        ],
+        [
+          "Fabricación",
+          "Italia"
+        ]
+      ]
+    },
+    {
+      "titulo": "Configuraciones del catálogo",
+      "filas": [
+        [
+          "RE 310211",
+          "Con frasco de 1000 mL autoclavable, de policarbonato"
+        ],
+        [
+          "RE 310211/01",
+          "Con frasco de 2000 mL autoclavable, de policarbonato"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Frasco de recolección con válvula de desagüe",
+    "Tubos de silicona autoclavables de 6 × 10 mm con conector cónico de 8-9-10 mm",
+    "Filtro antibacterial e hidrófugo, de un solo paciente",
+    "Sonda de aspiración CH20",
+    "Cable de conexión con enchufe tipo Shuko y adaptador de auto de 12 V"
+  ],
+  "revisar": [
+    "La página publica frasco de 1 L: corresponde a la configuración RE 310211. Confirmarla en la orden de compra.",
+    "Opcionales del catálogo, no incluidos: carrito de transporte (REF 27730) y bolsa de transporte (REF SP 0207). También hay bolsa desechable Flovac con contenedor reutilizable y frasco APEC autoclavable hasta 143 °C, bajo pedido."
+  ]
+}

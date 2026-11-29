@@ -1,0 +1,138 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "led-spa-surtron-200",
+  "titulo": "Electrobisturí de radiofrecuencia LED SpA Surtron 200",
+  "resumen": "Electrobisturí de radiofrecuencia de 200 W con doble generador, salidas monopolar y bipolar independientes y arranque automático de la coagulación bipolar.",
+  "fuente": "catálogo del fabricante LED SpA «Surtron 200», versión en español",
+  "secciones": [
+    {
+      "titulo": "Potencia de salida por modo",
+      "filas": [
+        [
+          "Corte puro (CUT)",
+          "200 W a 250 Ω"
+        ],
+        [
+          "Corte mejorado (ENHANCED)",
+          "120 W a 250 Ω"
+        ],
+        [
+          "Corte-coagulado (BLEND)",
+          "120 W a 200 Ω"
+        ],
+        [
+          "Coagulación forzada (FORCED COAG)",
+          "150 W a 150 Ω"
+        ],
+        [
+          "Coagulación suave (SOFT COAG)",
+          "90 W a 100 Ω"
+        ],
+        [
+          "Coagulación bipolar",
+          "80 W a 100 Ω"
+        ],
+        [
+          "Frecuencia de trabajo",
+          "600 kHz"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación seleccionable",
+          "115 a 230 V~"
+        ],
+        [
+          "Frecuencia de red",
+          "50 a 60 Hz"
+        ],
+        [
+          "Potencia máxima absorbida",
+          "350 VA"
+        ],
+        [
+          "Circuito del paciente",
+          "Tipo F"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas (ancho × alto × prof.)",
+          "370 × 144 × 319 mm"
+        ],
+        [
+          "Peso",
+          "6 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Prestaciones",
+      "filas": [
+        [
+          "Salidas",
+          "Monopolar y bipolar independientes"
+        ],
+        [
+          "Coagulación bipolar",
+          "Arranque y parada automáticos"
+        ],
+        [
+          "Placa de paciente",
+          "Control del contacto placa-paciente y electrodo de retorno de doble placa"
+        ],
+        [
+          "Cirugía mínimamente invasiva",
+          "Admitida"
+        ],
+        [
+          "Memoria",
+          "Guarda la condición de trabajo"
+        ],
+        [
+          "Activación",
+          "Por pedal o por mango"
+        ],
+        [
+          "Lectura de potencia",
+          "Digital, con regulación digital y ajuste del incremento de energía"
+        ],
+        [
+          "Aviso sonoro",
+          "Nivel regulable"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y clasificación",
+      "filas": [
+        [
+          "Normas",
+          "EN 60601-1, EN 60601-1-2 y EN 60601-2-2"
+        ],
+        [
+          "Clasificación eléctrica",
+          "Clase I, parte aplicada tipo CF"
+        ],
+        [
+          "Directiva de dispositivos médicos",
+          "93/42/CE, clase II b"
+        ],
+        [
+          "Controles del equipo",
+          "Control del circuito placa-paciente (OC), control de la potencia emitida y autochequeo"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El equipo acepta 115 y 230 V. Confirmar que se configura en 230 V, que es la red del Perú.",
+    "El código de referencia 10400.401 es el del fabricante; confirmarlo en la orden de compra."
+  ]
+}

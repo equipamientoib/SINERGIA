@@ -1,0 +1,124 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "cardioline-touchecg-tab7",
+  "titulo": "Electrocardiógrafo con tablet Cardioline TouchECG",
+  "resumen": "Electrocardiógrafo de 12 derivaciones sobre tablet con pantalla táctil, unidad de adquisición inalámbrica clickecgbt y software de interpretación.",
+  "fuente": "catálogo del fabricante Cardioline «touchecg package», versión en español",
+  "secciones": [
+    {
+      "titulo": "Tablet y sistema",
+      "filas": [
+        [
+          "Tablet",
+          "Con pantalla táctil de 11,6 pulgadas"
+        ],
+        [
+          "Procesador",
+          "Intel Atom multinúcleo o superior"
+        ],
+        [
+          "Memoria",
+          "64 GB eMMC integrados y 2 GB de RAM"
+        ],
+        [
+          "Comunicación",
+          "Bluetooth 4.0 y WiFi 802.11 a/b/g/n"
+        ],
+        [
+          "Sistema operativo",
+          "Windows 8 de 32 bits"
+        ],
+        [
+          "Alimentación",
+          "Adaptador de 40 W · batería de 2 celdas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Adquisición de ECG",
+      "filas": [
+        [
+          "Modos",
+          "Automático de 10 s, manual y dividido en fragmentos seleccionables de 10 s"
+        ],
+        [
+          "Visualización",
+          "6 o 12 derivaciones a elección, con velocidad y amplitud regulables"
+        ],
+        [
+          "Frecuencia de muestreo",
+          "500 Hz por canal, a 16 bits"
+        ],
+        [
+          "Rango de entrada",
+          "CA ±80 mV a 2,5 µV/bit · CA ±160 mV a 5 µV/bit · CC ±850 mV"
+        ],
+        [
+          "Respuesta de frecuencia",
+          "0,05 a 150 Hz"
+        ],
+        [
+          "Impedancia de entrada",
+          "40 MΩ o más"
+        ],
+        [
+          "Rechazo de modo común",
+          "95 dB o más"
+        ],
+        [
+          "Constante de tiempo",
+          "3,3 s"
+        ],
+        [
+          "Detección de saturación",
+          "Independiente en cada canal"
+        ],
+        [
+          "Detección de marcapasos",
+          "Por hardware, en las derivaciones II y V4"
+        ]
+      ]
+    },
+    {
+      "titulo": "Informe y datos",
+      "filas": [
+        [
+          "Análisis",
+          "Interpretación y mediciones de ECG propuestas por el programa"
+        ],
+        [
+          "Archivo",
+          "Automático, en la base de datos del programa"
+        ],
+        [
+          "Formatos de exportación",
+          "SCP, PDF, XML estándar, GDT y DICOM (opcional)"
+        ],
+        [
+          "Impresión",
+          "Formato A4, con varios diseños personalizables"
+        ],
+        [
+          "Agenda",
+          "Permite organizar la agenda de trabajo"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Adquisidor clickecgbt",
+    "2 pilas AA",
+    "Cable de paciente de 10 hilos con terminal banana",
+    "Juego de 4 electrodos de pinza IEC",
+    "10 adaptadores de tabs",
+    "100 electrodos desechables TAB",
+    "Regla contadora de frecuencia Cardioline",
+    "Bolsa para el clickecg",
+    "Manuales de uso del clickecgbt y del touchecg"
+  ],
+  "revisar": [
+    "La página lo publica como «Tab7» y el catálogo describe la tablet de 11,6 pulgadas. Confirmar con el proveedor qué tablet se despacha y corregir el nombre si hace falta.",
+    "El catálogo declara Windows 8 de 32 bits: pedir al fabricante la versión actual del equipo antes de ofrecerlo, sobre todo si la entidad exige sistema operativo vigente.",
+    "La exportación DICOM es opcional."
+  ]
+}

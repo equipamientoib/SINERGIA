@@ -1,0 +1,131 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "keewell-ft2800",
+  "titulo": "Calentador de sangre y fluidos Keewell FT2800",
+  "resumen": "Calentador seco de doble canal con control por microprocesador, para infusión, transfusión, diálisis y nutrición, compatible con tubo IV estándar.",
+  "fuente": "catálogo del fabricante Keewell Medical Technology «Calentador de sangre e infusión FT2800», versión en español",
+  "secciones": [
+    {
+      "titulo": "Calentamiento",
+      "filas": [
+        [
+          "Ajuste de temperatura",
+          "33 a 41 °C"
+        ],
+        [
+          "Precisión de temperatura",
+          "±1,0 °C"
+        ],
+        [
+          "Tiempo de calentamiento",
+          "De 20 °C a 36 °C en unos 2 minutos"
+        ],
+        [
+          "Modo de operación",
+          "Continuo"
+        ],
+        [
+          "Canales",
+          "Dos, cada uno con su propio ajuste y control; se pueden combinar para más capacidad"
+        ],
+        [
+          "Perfil calefactor",
+          "Eléctrico, controlado por sensores, de 1400 mm de longitud"
+        ],
+        [
+          "Compatibilidad",
+          "Tubo IV estándar de 3,5 a 5,0 mm de diámetro exterior, sin descartables especiales"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad",
+      "filas": [
+        [
+          "Autopruebas",
+          "Permanentes en funcionamiento, con operación continua de 24 horas"
+        ],
+        [
+          "Sobrecalentamiento",
+          "Doble protección independiente con corte automático, a 42/43 °C"
+        ],
+        [
+          "Alarma de baja temperatura",
+          "32 °C"
+        ],
+        [
+          "Alarmas",
+          "Visual y acústica por alta o baja temperatura y por falla de sensor"
+        ],
+        [
+          "Protección eléctrica",
+          "Clase I"
+        ],
+        [
+          "Parte aplicada",
+          "Tipo BF, protegida contra desfibrilación"
+        ],
+        [
+          "Protección contra líquidos",
+          "IPX2"
+        ]
+      ]
+    },
+    {
+      "titulo": "Pantalla y mando",
+      "filas": [
+        [
+          "Control",
+          "Microprocesador con sensores de temperatura"
+        ],
+        [
+          "Pantalla",
+          "LED grande, con temperatura programada, temperatura actual, tiempo de calentamiento y fallas, por cada canal"
+        ],
+        [
+          "Verificación del flujo",
+          "Visual, desde la abertura del equipo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Consumo máximo",
+          "180 VA"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "200 × 130 × 250 mm"
+        ],
+        [
+          "Peso neto",
+          "2,3 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Uso previsto",
+      "filas": [
+        [
+          "Indicado para",
+          "Soluciones de infusión, transfusión de sangre y hemoderivados, retorno sanguíneo y fluidos de diálisis, nutrición enteral y parenteral y soluciones de lavado"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El catálogo advierte que el soporte de infusión (pedestal) NO entra en la entrega. Cotizarlo aparte si el cliente lo necesita.",
+    "El perfil calefactor es compatible con tubo IV de 3,5 a 5,0 mm; confirmar con el proveedor otras opciones si el cliente usa otro calibre."
+  ]
+}

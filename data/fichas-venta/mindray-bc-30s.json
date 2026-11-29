@@ -1,0 +1,160 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "mindray-bc-30s",
+  "titulo": "Analizador hematológico de 3 diferenciales Mindray BC-30s",
+  "resumen": "Contador hematológico automático de 21 parámetros y 3 histogramas, con pantalla táctil de 10,4 pulgadas y 70 muestras por hora.",
+  "fuente": "catálogo del fabricante Mindray «BC-30s Auto analizador hematológico — Especificaciones técnicas», versión en español",
+  "secciones": [
+    {
+      "titulo": "Principio de medición",
+      "filas": [
+        [
+          "Recuento de leucocitos, eritrocitos y plaquetas",
+          "Método de impedancia"
+        ],
+        [
+          "Hemoglobina",
+          "Reactivo libre de cianuro"
+        ],
+        [
+          "Rendimiento",
+          "70 muestras por hora"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros",
+      "filas": [
+        [
+          "Cantidad",
+          "21 parámetros y 3 histogramas (leucocitos, eritrocitos y plaquetas)"
+        ],
+        [
+          "Serie blanca",
+          "WBC, Lymph#, Mid#, Gran#, Lymph%, Mid% y Gran%"
+        ],
+        [
+          "Serie roja",
+          "RBC, HGB, HCT, MCV, MCH, MCHC, RDW-CV y RDW-SD"
+        ],
+        [
+          "Plaquetas",
+          "PLT, MPV, PDW, PCT, P-LCR y P-LCC"
+        ]
+      ]
+    },
+    {
+      "titulo": "Linealidad y precisión",
+      "filas": [
+        [
+          "Leucocitos",
+          "0 a 200 × 10⁹/L · CV 3,5 % o menos (4,0-6,9) y 2,0 % o menos (7,0-15,0)"
+        ],
+        [
+          "Eritrocitos",
+          "0 a 8,00 × 10¹²/L · CV 1,5 % o menos (3,5-6,5)"
+        ],
+        [
+          "Hemoglobina",
+          "0 a 280 g/L · CV 1,5 % o menos (100-180)"
+        ],
+        [
+          "MCV",
+          "CV 1,0 % o menos (70-110 fL)"
+        ],
+        [
+          "Plaquetas",
+          "0 a 4000 × 10⁹/L · CV 5,0 % o menos (100-149) y 4,0 % o menos (150-500)"
+        ],
+        [
+          "Arrastre entre muestras",
+          "0,5 % o menos (1,0 % o menos en plaquetas)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Muestra y reactivos",
+      "filas": [
+        [
+          "Volumen en modo sangre entera",
+          "9 µL"
+        ],
+        [
+          "Volumen en modo prediluido",
+          "20 µL"
+        ],
+        [
+          "Reactivos",
+          "Diluyente M-30D, lisante M-30CFL y limpiador de sonda (probe cleanser)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Operación y datos",
+      "filas": [
+        [
+          "Pantalla",
+          "Táctil TFT de 10,4 pulgadas"
+        ],
+        [
+          "Almacenamiento",
+          "Hasta 500 000 resultados, con información numérica y gráfica"
+        ],
+        [
+          "Comunicación",
+          "Puerto LAN con protocolo HL7 y soporte bidireccional de LIS"
+        ],
+        [
+          "Puertos",
+          "4 USB (impresora externa, actualización, lector de código de barras, adaptador WiFi, teclado y ratón) y 1 LAN"
+        ],
+        [
+          "Impresora",
+          "Térmica incorporada, papel de 50 mm, varios formatos; admite impresora externa"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos y ambiente",
+      "filas": [
+        [
+          "Alimentación",
+          "100 a 240 V, 50/60 Hz"
+        ],
+        [
+          "Consumo",
+          "300 VA o menos"
+        ],
+        [
+          "Temperatura de trabajo",
+          "10 a 40 °C"
+        ],
+        [
+          "Humedad",
+          "10 a 90 %"
+        ],
+        [
+          "Presión del aire",
+          "70 a 106 kPa"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "300 mm (ancho) × 410 mm (prof.) × 400 mm (alto)"
+        ],
+        [
+          "Peso",
+          "20 kg o menos"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Los reactivos M-30D y M-30CFL son del fabricante y se consumen aparte. Conviene cotizarlos junto con el equipo.",
+    "Confirmar con el proveedor si el adaptador WiFi y el lector de código de barras entran en el precio o son opcionales."
+  ]
+}

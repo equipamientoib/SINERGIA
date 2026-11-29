@@ -1,0 +1,294 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "optika-b-290tb",
+  "titulo": "Microscopio binocular digital con tablet Optika B-290TB",
+  "resumen": "Microscopio biológico binocular de 1000x con óptica PLAN, cabezal digital de 5,1 MP integrado y tablet de 10,1 pulgadas con software PROVIEW.",
+  "fuente": "catálogo original del fabricante Optika «B-290TB» (rev. 2025003), en inglés",
+  "secciones": [
+    {
+      "titulo": "Cuerpo y cabezal",
+      "filas": [
+        [
+          "Tipo",
+          "Microscopio vertical de campo claro"
+        ],
+        [
+          "Material",
+          "Aluminio fundido a presión"
+        ],
+        [
+          "Asa de transporte",
+          "Sí"
+        ],
+        [
+          "Cabezal",
+          "Binocular tipo Siedentopf, inclinado 30°, giratorio 360°"
+        ],
+        [
+          "Distancia interpupilar",
+          "48 a 75 mm"
+        ],
+        [
+          "Ajuste dióptrico",
+          "En el tubo izquierdo"
+        ],
+        [
+          "Diámetro interior del tubo",
+          "23 mm"
+        ],
+        [
+          "Opcionales de contraste",
+          "Contraste de fases positivo, campo oscuro y luz polarizada simple"
+        ]
+      ]
+    },
+    {
+      "titulo": "Oculares y objetivos",
+      "filas": [
+        [
+          "Oculares",
+          "10x, de campo 20 mm, de punto alto para quien usa lentes, con copa de goma"
+        ],
+        [
+          "Revólver",
+          "Cuádruple, invertido, bidireccional, sobre rodamientos de bolas"
+        ],
+        [
+          "Rosca de objetivos",
+          "RMS"
+        ],
+        [
+          "Objetivo de mayor aumento",
+          "100x / 1,25 de inmersión en aceite o agua, distancia de trabajo 0,13 mm"
+        ],
+        [
+          "Aumento máximo",
+          "1000x"
+        ]
+      ]
+    },
+    {
+      "titulo": "Platina y condensador",
+      "filas": [
+        [
+          "Platina",
+          "De doble capa, 150 × 139 mm, sin cremallera expuesta, mando a la derecha"
+        ],
+        [
+          "Recorrido",
+          "75 × 33 mm"
+        ],
+        [
+          "Acabado",
+          "Pintura antirrayaduras"
+        ],
+        [
+          "Sujeción",
+          "Pinza para 1 portaobjetos"
+        ],
+        [
+          "Escala Vernier X-Y",
+          "Sí, con precisión de 0,1 mm"
+        ],
+        [
+          "Condensador",
+          "Abbe de 1,25 de apertura numérica, desmontable, centrable y enfocable por piñón"
+        ],
+        [
+          "Diafragma",
+          "De iris"
+        ]
+      ]
+    },
+    {
+      "titulo": "Sistema de enfoque",
+      "filas": [
+        [
+          "Tipo",
+          "Coaxial, macro y micrométrico"
+        ],
+        [
+          "Recorrido macrométrico",
+          "18 mm"
+        ],
+        [
+          "Recorrido micrométrico por vuelta",
+          "0,4 mm, con 100 divisiones"
+        ],
+        [
+          "Resolución del micrométrico",
+          "4 µm"
+        ],
+        [
+          "Tope superior",
+          "Sí, para evitar el contacto con la muestra"
+        ],
+        [
+          "Tensión",
+          "Ajustable"
+        ]
+      ]
+    },
+    {
+      "titulo": "Iluminación",
+      "filas": [
+        [
+          "Tipo",
+          "X-LED3, iluminación Köhler fija"
+        ],
+        [
+          "Potencia de la fuente",
+          "3,6 W"
+        ],
+        [
+          "Control de brillo",
+          "Manual"
+        ],
+        [
+          "Vida útil",
+          "Más de 65 000 horas"
+        ],
+        [
+          "Temperatura de color",
+          "6300 K"
+        ],
+        [
+          "Potencia máxima requerida",
+          "6 W"
+        ],
+        [
+          "Fuente de alimentación",
+          "Externa, 100 a 240 V~ 50/60 Hz, salida 6 V CC 2,5 A, con enchufe múltiple"
+        ]
+      ]
+    },
+    {
+      "titulo": "Cámara integrada",
+      "filas": [
+        [
+          "Resolución",
+          "5,1 MP (2592 × 1944 píxeles), a color"
+        ],
+        [
+          "Sensor",
+          "CMOS APTINA de 1/2,5 pulgadas"
+        ],
+        [
+          "Relación señal-ruido",
+          "40 dB"
+        ],
+        [
+          "Rango dinámico",
+          "73 dB"
+        ],
+        [
+          "Conversión",
+          "12 bits, profundidad de color 8 bits"
+        ],
+        [
+          "Tiempo de exposición",
+          "0,1 ms a 1 s"
+        ],
+        [
+          "Filtro infrarrojo",
+          "380 a 650 nm (IR CUT)"
+        ],
+        [
+          "Velocidad",
+          "30 fps a 2592 × 1944, 1280 × 960 y 640 × 480"
+        ],
+        [
+          "Salida",
+          "USB 2.0 y montura C"
+        ],
+        [
+          "Software",
+          "PROVIEW"
+        ]
+      ]
+    },
+    {
+      "titulo": "Tablet incluida",
+      "filas": [
+        [
+          "Pantalla",
+          "LED IPS multitáctil de 10,1 pulgadas, 1920 × 1200"
+        ],
+        [
+          "Sistema operativo",
+          "Windows 11"
+        ],
+        [
+          "Procesador",
+          "Intel Celeron N3350 de 1,10 GHz, gráficos Intel HD 500"
+        ],
+        [
+          "Memoria",
+          "6 GB DDR3"
+        ],
+        [
+          "Almacenamiento",
+          "128 GB eMMC"
+        ],
+        [
+          "Red",
+          "WiFi 802.11 b/g/n/ac de 2,4 GHz"
+        ],
+        [
+          "Puertos",
+          "USB 3.0, Type C, lector micro SD, micrófono, entrada CC, audífonos y micro HDMI"
+        ],
+        [
+          "Batería",
+          "Litio-ion de 3500 mAh"
+        ],
+        [
+          "Alimentación",
+          "12 V 2 A"
+        ],
+        [
+          "Medidas y peso",
+          "247 × 165 × 9 mm · 0,57 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas, peso y ambiente",
+      "filas": [
+        [
+          "Medidas del microscopio",
+          "260 mm (ancho) × 320 mm (prof.) × 525 mm (alto)"
+        ],
+        [
+          "Peso",
+          "7,4 kg"
+        ],
+        [
+          "Temperatura de trabajo",
+          "-10 a +50 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "30 a 80 %"
+        ],
+        [
+          "Temperatura de almacenamiento",
+          "-20 a +60 °C"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Funda guardapolvo",
+    "Aceite de inmersión de 10 mL",
+    "Herramienta de ajuste de tensión",
+    "Portaobjetos de calibración",
+    "Cable USB de 0,5 m",
+    "Manual del usuario en versión digital"
+  ],
+  "revisar": [
+    "La página publica «cámara de 3.1 MP» y el catálogo declara 5,1 MP (2592 × 1944). Corregir la característica en la hoja de cálculo.",
+    "El catálogo detalla el objetivo de 100x pero no lista el juego completo. Pedir a Optika la lista de los cuatro objetivos PLAN antes de usar la ficha en una licitación.",
+    "Opcionales del catálogo, no incluidos: espejo para luz transmitida y batería recargable externa."
+  ]
+}

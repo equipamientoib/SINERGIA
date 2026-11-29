@@ -1,0 +1,102 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "ca-mi-new-emivac",
+  "titulo": "Aspirador de secreciones manual a pedal CA-MI New Emivac",
+  "resumen": "Unidad de aspiración manual accionada con el pie, sin electricidad ni batería, con frasco autoclavable de 400 mL.",
+  "fuente": "catálogo del fabricante CA-MI, ficha New Emivac (RE 310300), versión en español",
+  "secciones": [
+    {
+      "titulo": "Aspiración",
+      "filas": [
+        [
+          "Accionamiento",
+          "Manual, con pedal, sin electricidad"
+        ],
+        [
+          "Clasificación ISO 10079-2",
+          "Vacío medio, 22 L/min"
+        ],
+        [
+          "Vacío máximo (ajustable)",
+          "-0,40 bar · -40 kPa · -300 mmHg"
+        ],
+        [
+          "Flujo de aire libre",
+          "22 L/min"
+        ],
+        [
+          "Ciclo de trabajo",
+          "Continuo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Frasco de recolección",
+      "filas": [
+        [
+          "Capacidad",
+          "400 mL"
+        ],
+        [
+          "Material",
+          "Policarbonato Makrolon 2858, autoclavable"
+        ],
+        [
+          "Vaciado",
+          "Sistema de válvula de desagüe"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "22 × 16 × 8 cm"
+        ],
+        [
+          "Peso",
+          "1,15 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Garantía y origen",
+      "filas": [
+        [
+          "Garantía del fabricante",
+          "2 años"
+        ],
+        [
+          "Fabricación",
+          "Italia"
+        ]
+      ]
+    },
+    {
+      "titulo": "Uso",
+      "filas": [
+        [
+          "Indicado para",
+          "Ambulancia, atención domiciliaria, obstetricia y hospital de campaña"
+        ],
+        [
+          "Aspiraciones suaves",
+          "Apto para aspiración traqueal en niños pequeños"
+        ],
+        [
+          "Mantenimiento",
+          "No necesita lubricación ni cambio de batería"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Frasco de recolección de 400 mL con válvula de desagüe",
+    "Tubo de silicona autoclavable de 140 cm, 6 × 10 mm, con conector cónico de 8-9-10 mm",
+    "Filtro antibacterial e hidrófugo, de un solo paciente"
+  ],
+  "revisar": [
+    "La garantía de 2 años es la del fabricante; la que ofrece Sinergia al cliente se define en la cotización."
+  ]
+}

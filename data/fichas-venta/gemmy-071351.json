@@ -1,0 +1,110 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "gemmy-071351",
+  "titulo": "Centrífuga clínica de 12 tubos Gemmy PLC-05",
+  "resumen": "Centrífuga de mesa con rotor angular de 45°, velocidad regulable y temporizador, para separación de suero y plasma.",
+  "fuente": "catálogo del fabricante Gemmy, hoja «Centrífuga de Mesa» serie PLC-01 a PLC-05, versión en español",
+  "secciones": [
+    {
+      "titulo": "Capacidad y desempeño",
+      "filas": [
+        [
+          "Capacidad",
+          "12 tubos de 10 mL o 12 tubos de 5 mL"
+        ],
+        [
+          "Rotor",
+          "A-1215 (10 mL) o A-1205 (5 mL), angular de 45°"
+        ],
+        [
+          "Velocidad máxima",
+          "4000 rpm, regulable desde 0 con perilla"
+        ],
+        [
+          "Fuerza centrífuga máxima",
+          "2057 × g"
+        ],
+        [
+          "Temporizador",
+          "60 minutos"
+        ],
+        [
+          "Potencia del motor",
+          "90 W"
+        ]
+      ]
+    },
+    {
+      "titulo": "Tubos recomendados",
+      "filas": [
+        [
+          "5 mL",
+          "12 × 75 mm"
+        ],
+        [
+          "10 mL",
+          "16 × 100 mm"
+        ],
+        [
+          "15 mL",
+          "17 × 117 mm (o 120 mm)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad y construcción",
+      "filas": [
+        [
+          "Apagado de seguridad",
+          "Opcional: corta al abrirse la tapa con el rotor girando"
+        ],
+        [
+          "Balanceo",
+          "Sistema automático para eliminar vibraciones"
+        ],
+        [
+          "Ventilación",
+          "Orificios de entrada de aire en la cámara"
+        ],
+        [
+          "Base",
+          "Pesada, con tres patas de goma antideslizantes"
+        ],
+        [
+          "Compatibilidad electromagnética",
+          "Cumple EN 60601-1-2 y la serie IEC 801"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "270 mm (ancho) × 270 mm (prof.) × 250 mm (alto)"
+        ],
+        [
+          "Peso neto",
+          "8,0 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Garantía del fabricante",
+      "filas": [
+        [
+          "Garantía",
+          "15 meses declarados en el catálogo"
+        ],
+        [
+          "Certificación",
+          "Marcado CE"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El catálogo ofrece el apagado de seguridad como opcional. Confirmar con el proveedor si la unidad que se vende lo trae.",
+    "La garantía de 15 meses es la del fabricante; la que ofrece Sinergia al cliente se define en la cotización."
+  ]
+}

@@ -540,11 +540,37 @@ def producto(p, cat, cfg, fts, promos, prev, sig, mismos, base, fijas, locales):
     # quedaban con un resumen de tres líneas.
     txt = texto_ficha(p)[0]
     areas = ''.join('<li>%s</li>' % e(a) for a in p.get('areas') or [])
-    desc = '<p>%s</p>' % e(p.get('resumen') or '')
+    # El resumen de la ficha del fabricante gana al de la hoja de cálculo:
+    # está escrito desde el catálogo y dice de verdad qué es el equipo,
+    # mientras que el de la hoja cabe en una línea y se queda corto. Si el
+    # equipo no tiene ficha cargada, se usa el de la hoja, como siempre.
+    fch_d = ficha_venta(p['id'])
+    resumen = (fch_d.get('resumen') if fch_d else '') or p.get('resumen') or ''
+    desc = '<p>%s</p>' % e(resumen)
+    # «Lo esencial»: las características que ya están en los datos. Estaban
+    # solo en la identificación y en la hoja A4, así que el cliente abría
+    # «Descripción» y leía una línea suelta. Son datos propios, no se
+    # inventa nada.
+    # Con ficha cargada se usan las primeras filas de su PRIMERA sección, que
+    # es la que define el equipo. No es un capricho: las características de
+    # la hoja de cálculo están escritas a ojo y alguna está mal —el CU-HD1
+    # anunciaba 360 J cuando el fabricante declara 200—, así que mientras
+    # no se corrijan manda el dato del catálogo.
+    if fch_d and (fch_d.get('secciones') or []):
+        cars = ['%s: %s' % (a, b) for a, b in fch_d['secciones'][0]['filas'][:5]]
+    else:
+        cars = p.get('caracteristicas') or []
+    if cars and not txt.get('descripcion'):
+        desc += ('<p class="nota-p"><b>Lo esencial:</b></p><ul>%s</ul>'
+                 % ''.join('<li>%s</li>' % e(c) for c in cars))
     # Con texto largo, la lista «Se usa en» sobra: el texto ya trae su
     # propia sección de dónde se usa, escrita y no en viñetas.
     if areas and not txt.get('descripcion'):
         desc += '<p class="nota-p"><b>Se usa en:</b></p><ul>%s</ul>' % areas
+    # Lo que viene con el equipo, cuando el catálogo del fabricante lo dice.
+    if fch_d and fch_d.get('incluye') and not txt.get('descripcion'):
+        desc += ('<p class="nota-p"><b>Se entrega con:</b></p><ul>%s</ul>'
+                 % ''.join('<li>%s</li>' % e(x) for x in fch_d['incluye']))
     desc += txt.get('descripcion') or ''
     desc += ('<p class="nota-p">Incluye asesoría para elegir el modelo, entrega en Lima y provincias '
              'y mantenimiento después de la venta.</p>')
@@ -1273,8 +1299,18 @@ def ficha_a4_venta(p, cfg, base, fijas, locales):
     # convierte este PDF en un documento que vale la pena descargar. Sin
     # ellos, la hoja se queda con las características del catálogo.
     fch = ficha_venta(p['id'])
-    fuente_pie = ('<br>Fuente: ' + e(fch.get('fuente', 'fabricante'))
-                  + '. Especificaciones sujetas a cambios del fabricante.') if fch else ''
+    # El pie NO lleva la fuente del fabricante ni la fecha de generación.
+    # Esta hoja es comercial, la ve el cliente: decirle de qué manual salió
+    # cada dato es información de la casa, y la fecha solo le envejece la
+    # hoja. La fuente sigue guardada en data/fichas-venta/<id>.json, que es
+    # donde hace falta el día que haya que defender un dato.
+    # El teléfono va como enlace a WhatsApp, con el equipo ya escrito en el
+    # mensaje, y en una sola línea: antes se partía en «+51 908 / 704 131».
+    wa_hoja = 'https://wa.me/%s?text=%s' % (
+        cfg['whatsapp'],
+        urllib.parse.quote('Hola, vi la ficha técnica del %s en su página y quisiera cotizarlo.'
+                           % ' '.join(x for x in (p.get('nom'), p.get('marca'),
+                                                  p.get('modelo')) if x)))
     if fch:
         grupos += ''.join(
             '<div class="g"><h4>%s</h4><table>%s</table>%s</div>'
@@ -1355,14 +1391,14 @@ def ficha_a4_venta(p, cfg, base, fijas, locales):
     <div>
       <h1>{e(p['nom'])}</h1>
       <div class="marca">{e(' · '.join(x for x in (p.get('marca'), p.get('modelo')) if x))}</div>
-      <p class="resumen">{e(p.get('resumen') or '')}</p>
+      <p class="resumen">{e((fch.get('resumen') if fch else '') or p.get('resumen') or '')}</p>
     </div>
   </div>
   <div class="grupos">{grupos}</div>
   {f'<div class="incluye"><b>Se usa en</b><ul>{areas}</ul></div>' if areas else ''}
   <footer>
-    <div><b>Sinergia Biomédica</b> · Servicios Integrales Sinergia S.A.C. · RUC 20615862682<br>Pueblo Libre, Lima — Perú · {e(cfg['email'])} · {e(cfg['telefono'])}</div>
-    <div style="text-align:right">sinergiabiomedica.pe<br>Precio y disponibilidad: consultar{fuente_pie}<br><span class="gen">{{FECHA_HOJA}}</span></div>
+    <div><b>Sinergia Biomédica</b> · Servicios Integrales Sinergia S.A.C. · RUC 20615862682<br>Pueblo Libre, Lima — Perú · {e(cfg['email'])} · <a href="{wa_hoja}" target="_blank" rel="noopener" style="white-space:nowrap">{e(cfg['telefono'])}</a></div>
+    <div style="text-align:right">sinergiabiomedica.pe<br>Precio y disponibilidad: consultar</div>
   </footer>
 </div>
 <button class="boton" onclick="print()">Guardar como PDF</button>

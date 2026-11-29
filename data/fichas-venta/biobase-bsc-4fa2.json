@@ -1,0 +1,165 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "biobase-bsc-4fa2",
+  "titulo": "Cabina de seguridad biológica de 4 pies Biobase BSC-4FA2",
+  "resumen": "Cabina de seguridad biológica con flujo laminar vertical, ventana frontal motorizada, pantalla LCD y filtro de 99,999 % de eficiencia.",
+  "fuente": "catálogo del fabricante Biobase «Cabina de seguridad biológica certificada NSF», columna BSC-4FA2 de 4 pies, versión en español",
+  "secciones": [
+    {
+      "titulo": "Medidas",
+      "filas": [
+        [
+          "Medidas externas",
+          "1383 mm (ancho) × 775 mm (prof.) × 2295 mm (alto)"
+        ],
+        [
+          "Medidas internas",
+          "1210 mm (ancho) × 660 mm (prof.) × 660 mm (alto)"
+        ],
+        [
+          "Altura de la superficie de trabajo",
+          "750 mm"
+        ],
+        [
+          "Apertura máxima de la ventana",
+          "550 mm"
+        ],
+        [
+          "Altura de trabajo segura",
+          "200 mm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Flujo de aire",
+      "filas": [
+        [
+          "Flujo descendente",
+          "465 m³/h (275 cfm)"
+        ],
+        [
+          "Flujo de entrada",
+          "868 m³/h (498 cfm), al 64 %"
+        ],
+        [
+          "Desfogue",
+          "488 m³/h (287 cfm), al 36 %"
+        ]
+      ]
+    },
+    {
+      "titulo": "Filtración y ventana",
+      "filas": [
+        [
+          "Filtro",
+          "EPA, 99,999 % de eficiencia a 0,3 µm, con dos indicadores de vida útil"
+        ],
+        [
+          "Estructura del filtro",
+          "Aleación de aluminio"
+        ],
+        [
+          "Ventana frontal",
+          "Motorizada, dos capas laminadas de vidrio endurecido de 5 mm o más, con protección anti UV"
+        ],
+        [
+          "Inclinación frontal",
+          "10°, para reducir el brillo y la fatiga del operador"
+        ]
+      ]
+    },
+    {
+      "titulo": "Instalación eléctrica",
+      "filas": [
+        [
+          "Alimentación",
+          "220 V~ ±10 %, 50/60 Hz (también 110 V~ ±10 %, 60 Hz)"
+        ],
+        [
+          "Corriente total de carga",
+          "9 A"
+        ],
+        [
+          "Consumo del equipo",
+          "400 W"
+        ],
+        [
+          "Consumo total con accesorios",
+          "500 W o menos"
+        ],
+        [
+          "Resistencia a tierra",
+          "0,10 Ω o menos"
+        ],
+        [
+          "Disipación",
+          "1689 BTU/h"
+        ]
+      ]
+    },
+    {
+      "titulo": "Ambiente de trabajo",
+      "filas": [
+        [
+          "Ruido",
+          "NSF 49: 61 dB o menos · EN 12469: 58 dB o menos"
+        ],
+        [
+          "Iluminación",
+          "1000 lux o más"
+        ],
+        [
+          "Pantalla",
+          "LCD grande, con todos los parámetros de seguridad a la vista"
+        ],
+        [
+          "Lámpara UV germicida",
+          "30 W, emisión de 253,7 nm"
+        ],
+        [
+          "Alarmas",
+          "Velocidad de flujo anormal, cambio de filtro y ventana frontal sobreelevada"
+        ],
+        [
+          "Enclavamientos",
+          "Lámpara UV con ventana frontal, lámpara UV con ventilador y fluorescente, ventilador con ventana frontal"
+        ]
+      ]
+    },
+    {
+      "titulo": "Construcción",
+      "filas": [
+        [
+          "Área de trabajo",
+          "Acero inoxidable 304"
+        ],
+        [
+          "Estructura y placas",
+          "Acero laminado en frío con recubrimiento electrostático antibacterial"
+        ],
+        [
+          "Motor",
+          "EMC, para 110 y 220 V, de velocidad ajustable, alta eficiencia y bajo consumo"
+        ],
+        [
+          "Chasis",
+          "Ruedas universales con freno y patas niveladoras"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Lámpara fluorescente",
+    "Dos lámparas UV",
+    "Soporte de mesa",
+    "Llave de agua y llave de gas de acero inoxidable",
+    "Válvula de drenaje",
+    "Tomas a prueba de agua",
+    "Barras I.V. de acero inoxidable con 10 ganchos"
+  ],
+  "revisar": [
+    "Opcionales del catálogo que no entran en el precio: reposabrazos, analizador de flujo de aire, esterilizador de fumigación con formalina, esterilizador infrarrojo, soporte de base ajustable y control remoto.",
+    "La cabina se despacha en 220 V para el Perú. Confirmarlo en la orden de compra.",
+    "El catálogo declara certificación NSF. Pedir al fabricante el certificado vigente si la convocatoria lo exige."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "memmert-070394",
+  "titulo": "Incubadora de cultivo de 32 litros Memmert INB-200",
+  "resumen": "Incubadora de convección natural de 32 litros para cultivos microbiológicos, con calentamiento suave optimizado para trabajar por debajo de +70 °C.",
+  "fuente": "manual de instrucciones Memmert de la serie BASIC (estufas UNB/UFB, esterilizadores SNB/SFB e incubadores INB 200-500), capítulo 4 «Datos técnicos», columna del modelo 200, versión en español",
+  "secciones": [
+    {
+      "titulo": "Cámara y capacidad",
+      "filas": [
+        [
+          "Volumen interior",
+          "32 litros"
+        ],
+        [
+          "Medidas de la cámara",
+          "400 mm (ancho) × 320 mm (alto) × 250 mm (fondo)"
+        ],
+        [
+          "Bandejas máximas",
+          "3"
+        ],
+        [
+          "Carga máxima por bandeja",
+          "30 kg"
+        ],
+        [
+          "Carga máxima total",
+          "30 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Temperatura",
+      "filas": [
+        [
+          "Rango de ajuste",
+          "Desde 20 °C hasta la temperatura máxima del equipo"
+        ],
+        [
+          "Temperatura máxima de la serie INB",
+          "+70 °C"
+        ],
+        [
+          "Rango de trabajo",
+          "Desde 5 °C por encima de la temperatura ambiente"
+        ],
+        [
+          "Precisión de ajuste",
+          "0,5 °C"
+        ],
+        [
+          "Resolución de la indicación",
+          "0,5 °C"
+        ],
+        [
+          "Ventilación",
+          "Convección natural, sin turbina"
+        ],
+        [
+          "Calentamiento",
+          "Calefacción y regulación optimizadas para material orgánico: la temperatura sube dentro de un rango estrecho para evitar picos de sobretemperatura"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Consumo",
+          "440 W"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas exteriores y peso",
+      "filas": [
+        [
+          "Medidas exteriores",
+          "550 mm (ancho) × 600 mm (alto) × 400 mm (fondo)"
+        ],
+        [
+          "Peso",
+          "28 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de instalación",
+      "filas": [
+        [
+          "Temperatura ambiente",
+          "5 a 40 °C"
+        ],
+        [
+          "Humedad relativa",
+          "80 %, sin condensación"
+        ],
+        [
+          "Categoría de sobretensión",
+          "II"
+        ],
+        [
+          "Grado de contaminación",
+          "2"
+        ],
+        [
+          "Protección contra explosión",
+          "El equipo NO es antideflagrante: no apto para secar disolventes que formen mezclas explosivas con el aire"
+        ]
+      ]
+    },
+    {
+      "titulo": "Carga correcta",
+      "filas": [
+        [
+          "Circulación de aire",
+          "No cargar en exceso; no apoyar material en el piso, las paredes ni bajo el techo de la cámara"
+        ],
+        [
+          "Colocación de bandejas",
+          "Dejar huecos de aire uniformes entre la puerta, la bandeja y la pared posterior"
+        ],
+        [
+          "Puesta en servicio",
+          "En el primer uso hay que verificar la posición de las sondas de temperatura, que el transporte puede desplazar"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El manual es común a la serie BASIC: estufas universales, esterilizadores e incubadores. La columna usada es la del tamaño 200, que es el INB-200 de 32 litros.",
+    "La temperatura máxima real va en la placa de identificación del equipo. Para la serie INB el catálogo declara hasta +70 °C; confirmarlo con el proveedor antes de usarlo en una licitación.",
+    "Según la directiva de productos sanitarios, Memmert recomienda los incubadores INP, no los INB, para calentar soluciones de irrigación e infusión. Tenerlo presente si el cliente los pide para eso."
+  ]
+}

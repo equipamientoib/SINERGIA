@@ -1,0 +1,159 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "memmert-sn55",
+  "titulo": "Esterilizador por calor seco de 53 litros Memmert SN-55",
+  "resumen": "Esterilizador de aire caliente por convección natural, de 53 litros, hasta 250 °C, con control digital de pantalla a color y registro de datos.",
+  "fuente": "manual del usuario Memmert, apartado 2.7 «Datos técnicos», columna del tamaño 55, versión en español",
+  "secciones": [
+    {
+      "titulo": "Cámara y capacidad",
+      "filas": [
+        [
+          "Volumen de la cámara",
+          "53 litros"
+        ],
+        [
+          "Medidas de la cámara",
+          "400 mm (ancho) × 400 mm (alto) × 330 mm (fondo)"
+        ],
+        [
+          "Rejillas insertables",
+          "Hasta 4"
+        ],
+        [
+          "Carga máxima por rejilla",
+          "30 kg"
+        ],
+        [
+          "Interior",
+          "Acero inoxidable, con calefacción perimetral"
+        ]
+      ]
+    },
+    {
+      "titulo": "Temperatura",
+      "filas": [
+        [
+          "Rango ajustable",
+          "+20 a +250 °C"
+        ],
+        [
+          "Precisión de ajuste",
+          "0,1 K hasta 100 °C · 0,5 K por encima de 100 °C"
+        ],
+        [
+          "Ventilación",
+          "Convección natural (la versión SF es de ventilación forzada)"
+        ],
+        [
+          "Vigilancia de temperatura",
+          "Electrónica ajustable y limitador mecánico (TB) clase 1 según DIN 12880"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación",
+          "230 V, 50/60 Hz"
+        ],
+        [
+          "Potencia",
+          "2000 W"
+        ],
+        [
+          "Consumo de corriente",
+          "8,7 A"
+        ],
+        [
+          "Versión de 115 V",
+          "1700 W · 14,8 A"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso del equipo",
+      "filas": [
+        [
+          "Ancho",
+          "585 mm"
+        ],
+        [
+          "Alto",
+          "787 mm"
+        ],
+        [
+          "Fondo (superficie de soporte)",
+          "514 mm"
+        ],
+        [
+          "Fondo con manija de puerta",
+          "570 mm"
+        ],
+        [
+          "Peso",
+          "57 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de instalación",
+      "filas": [
+        [
+          "Temperatura ambiente",
+          "+5 a +40 °C"
+        ],
+        [
+          "Humedad del aire",
+          "80 % como máximo, sin condensación"
+        ],
+        [
+          "Categoría de sobretensión",
+          "II"
+        ],
+        [
+          "Grado de contaminación",
+          "2"
+        ],
+        [
+          "Altura de instalación",
+          "Hasta 2000 m sobre el nivel del mar"
+        ],
+        [
+          "Uso",
+          "Solo en espacios cerrados; no apto para zonas con peligro de explosión"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas",
+      "filas": [
+        [
+          "Compatibilidad electromagnética",
+          "Directiva 2004/108/CE · DIN EN 61326"
+        ],
+        [
+          "Seguridad eléctrica",
+          "Directiva 2006/95/CE · DIN EN 61010-1 y EN 61010-2-010"
+        ],
+        [
+          "Producto médico",
+          "Directiva 93/42/CEE"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Cable de conexión a la red",
+    "Protección antivuelco",
+    "Una o dos rejillas insertables de 30 kg de capacidad",
+    "Instrucciones de manejo",
+    "Certificado de calibración"
+  ],
+  "revisar": [
+    "Accesorios opcionales del fabricante, no incluidos: software AtmoCONTROL y convertidor Ethernet a USB.",
+    "El manual trae una fila de «carga máxima total por equipo» que no se puede asignar sin ambigüedad al tamaño 55. Pedirla al fabricante antes de comprometerla en una oferta.",
+    "Confirmar que se despacha la versión de 230 V, que es la del Perú."
+  ]
+}

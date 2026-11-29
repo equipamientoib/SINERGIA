@@ -1,0 +1,129 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "mindray-mr-96a",
+  "titulo": "Lector de microplacas Mindray MR-96A",
+  "resumen": "Lector de microplacas de 96 y 48 pozos, con sistema óptico bicromático de 8 canales, pantalla táctil a color e impresora térmica.",
+  "fuente": "catálogo original del fabricante Mindray «MR-96A Lector de Microplaca — Especificaciones técnicas», versión en español",
+  "secciones": [
+    {
+      "titulo": "Medición",
+      "filas": [
+        [
+          "Método de detección",
+          "Absorbancia"
+        ],
+        [
+          "Microplacas aceptadas",
+          "De 96 y 48 pozos"
+        ],
+        [
+          "Velocidad de lectura",
+          "5 s a una longitud de onda · 12 s con dos longitudes de onda"
+        ],
+        [
+          "Sistema de medición",
+          "Óptico de 8 canales, bicromático y totalmente automático"
+        ],
+        [
+          "Fuente de luz",
+          "Lámpara de tungsteno-halógeno de alta durabilidad"
+        ]
+      ]
+    },
+    {
+      "titulo": "Desempeño óptico",
+      "filas": [
+        [
+          "Rango de longitud de onda",
+          "400 a 700 nm"
+        ],
+        [
+          "Filtros",
+          "405, 450, 492 y 630 nm"
+        ],
+        [
+          "Rango de lectura",
+          "0,001 a 3,500 Abs"
+        ],
+        [
+          "Rango de medición",
+          "0,001 a 2,500 Abs"
+        ],
+        [
+          "Precisión fotométrica",
+          "0,001 Abs entre 0 y 0,2 A"
+        ],
+        [
+          "Precisión de longitud de onda",
+          "±2 nm"
+        ],
+        [
+          "Repetibilidad",
+          "Menor a 1 %"
+        ],
+        [
+          "Estabilidad",
+          "Menor a 0,005 Abs en 10 minutos"
+        ],
+        [
+          "Linealidad",
+          "Menor a 1,0 % entre 0 y 1,5 A"
+        ]
+      ]
+    },
+    {
+      "titulo": "Operación y datos",
+      "filas": [
+        [
+          "Pantalla",
+          "LCD a color táctil de 7,8 pulgadas"
+        ],
+        [
+          "Ingreso de datos",
+          "Por pantalla táctil"
+        ],
+        [
+          "Almacenamiento",
+          "Más de 20 000 resultados"
+        ],
+        [
+          "Ajuste de curva",
+          "Múltiples opciones"
+        ],
+        [
+          "Agitación",
+          "Modos de velocidad y tiempo variables"
+        ],
+        [
+          "Impresora",
+          "Térmica incorporada, con opción a impresora externa"
+        ],
+        [
+          "Puertos",
+          "1 RS-232 y 2 USB"
+        ],
+        [
+          "Cubierta",
+          "Opaca, para evitar la luz externa"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "437 × 332 × 174 mm"
+        ],
+        [
+          "Peso",
+          "8,5 kg"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El software de gestión de datos es opcional según el catálogo. Confirmar si se cotiza.",
+    "Confirmar con el proveedor si se puede pedir con otros filtros además de los cuatro estándar."
+  ]
+}

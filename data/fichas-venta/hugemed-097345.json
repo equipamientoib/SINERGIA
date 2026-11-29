@@ -1,0 +1,157 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "hugemed-097345",
+  "titulo": "Videolaringoscopio Hugemed VL3R",
+  "resumen": "Videolaringoscopio con pantalla LCD de 3,5 pulgadas, cámara de 2 MP en la hoja, batería de litio de larga duración y salida a monitor externo.",
+  "fuente": "catálogo del fabricante HugeMed «Videolaringoscopios», hoja de especificaciones técnicas, versión en español",
+  "secciones": [
+    {
+      "titulo": "Pantalla",
+      "filas": [
+        [
+          "Tamaño",
+          "3,5 pulgadas, de vista completa"
+        ],
+        [
+          "Tipo",
+          "LCD"
+        ],
+        [
+          "Resolución",
+          "640 × 480 RGB"
+        ],
+        [
+          "Relación de aspecto",
+          "4:3"
+        ],
+        [
+          "Frecuencia de actualización",
+          "30 cuadros por segundo"
+        ],
+        [
+          "Iluminación",
+          "LED"
+        ]
+      ]
+    },
+    {
+      "titulo": "Hoja con cámara",
+      "filas": [
+        [
+          "Resolución de la cámara",
+          "2,0 megapíxeles"
+        ],
+        [
+          "Ángulo de campo",
+          "66°"
+        ],
+        [
+          "Iluminancia",
+          "800 lux o más"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos e imagen",
+      "filas": [
+        [
+          "Archivos",
+          "Creación y almacenamiento de fotos y video en el equipo"
+        ],
+        [
+          "Salida de imagen",
+          "Conexión a monitor externo, para capacitación y presentaciones"
+        ]
+      ]
+    },
+    {
+      "titulo": "Batería",
+      "filas": [
+        [
+          "Tipo",
+          "Litio recargable"
+        ],
+        [
+          "Tensión",
+          "3,7 V"
+        ],
+        [
+          "Capacidad",
+          "3200 mAh"
+        ],
+        [
+          "Autonomía",
+          "300 minutos o más"
+        ],
+        [
+          "Vida útil",
+          "Más de 300 ciclos"
+        ],
+        [
+          "Tiempo de carga",
+          "Menos de 8 horas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Mango",
+      "filas": [
+        [
+          "Diseño",
+          "Mango corto, ergonómico"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de trabajo",
+          "-10 a +45 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "30 a 85 %"
+        ],
+        [
+          "Presión atmosférica de trabajo",
+          "700 a 1060 hPa"
+        ],
+        [
+          "Temperatura de transporte y almacenamiento",
+          "-10 a +45 °C"
+        ],
+        [
+          "Humedad de almacenamiento",
+          "93 % o menos"
+        ],
+        [
+          "Presión atmosférica de almacenamiento",
+          "500 a 1060 hPa"
+        ]
+      ]
+    },
+    {
+      "titulo": "Garantía del fabricante",
+      "filas": [
+        [
+          "Equipo",
+          "1 año"
+        ],
+        [
+          "Accesorios principales (cable de carga y batería)",
+          "6 meses"
+        ],
+        [
+          "Consumibles",
+          "Sin garantía"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "La página publica pantalla de 3,4 pulgadas y el catálogo declara 3,5. Corregir la característica en la hoja de cálculo.",
+    "La página ofrece 3 hojas curvas reutilizables. El catálogo no dice cuántas hojas entran en el precio: confirmarlo con el proveedor y precisar los tamaños.",
+    "La garantía declarada es la del fabricante; la que ofrece Sinergia al cliente se define en la cotización."
+  ]
+}

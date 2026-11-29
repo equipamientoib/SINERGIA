@@ -1,0 +1,135 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "boeco-075437",
+  "titulo": "Centrífuga electrónica de mesa Boeco C-28A",
+  "resumen": "Centrífuga no refrigerada controlada por microprocesador, con motor sin escobillas, reconocimiento automático de rotor y apagado por desbalance. Se vende sin rotor.",
+  "fuente": "catálogo Boeco «Equipo de laboratorio — Centrífugas», páginas 61 a 63, versión en español",
+  "secciones": [
+    {
+      "titulo": "Desempeño",
+      "filas": [
+        [
+          "Velocidad máxima",
+          "6000 rpm"
+        ],
+        [
+          "Fuerza centrífuga máxima",
+          "4226 × g"
+        ],
+        [
+          "Motor",
+          "Variador de frecuencia sin escobillas"
+        ],
+        [
+          "Tiempo",
+          "1 a 99 minutos, con opción de marcha continua"
+        ],
+        [
+          "Tecla de impulso",
+          "Para centrifugaciones cortas"
+        ],
+        [
+          "Nivel de ruido",
+          "Menor a 58 dB(A), según el rotor"
+        ]
+      ]
+    },
+    {
+      "titulo": "Mando y pantalla",
+      "filas": [
+        [
+          "Ingreso de parámetros",
+          "Teclado de membrana"
+        ],
+        [
+          "Pantalla",
+          "Muestra los valores reales durante la centrifugación"
+        ],
+        [
+          "Velocidad",
+          "Se visualiza en rpm × 100 y se ingresa de 100 en 100"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad",
+      "filas": [
+        [
+          "Carcasa y tapa",
+          "Metal con revestimiento resistente a químicos e impactos"
+        ],
+        [
+          "Cámara",
+          "Acero inoxidable"
+        ],
+        [
+          "Tapa",
+          "Mecanismo de sujeción y bloqueo, con vidrio transparente y liberación de emergencia"
+        ],
+        [
+          "Desbalance",
+          "Apagado automático"
+        ],
+        [
+          "Rotores",
+          "Fácilmente intercambiables, con reconocimiento automático"
+        ],
+        [
+          "Normas",
+          "IEC 61010, marcado CE y normas DIN · fabricada bajo ISO 9001:2008"
+        ],
+        [
+          "Emisión e inmunidad",
+          "EN/IEC 61326-1 clase B y FCC clase B"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "366 mm (ancho) × 430 mm (prof.) × 257 mm (alto)"
+        ],
+        [
+          "Peso neto",
+          "23 kg aproximadamente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Versiones",
+      "filas": [
+        [
+          "Código 01206-13",
+          "C-28A de 208 a 240 V, 50/60 Hz, sin rotor"
+        ],
+        [
+          "Código 01206-12",
+          "C-28A de 100 a 127 V, 50/60 Hz, sin rotor"
+        ]
+      ]
+    },
+    {
+      "titulo": "Rotores disponibles (ejemplos del catálogo)",
+      "filas": [
+        [
+          "Rotor angular 01418",
+          "32 tubos · 4000 rpm · hasta 2612 × g"
+        ],
+        [
+          "Rotor oscilante 01611",
+          "8 tubos de 15 mL · 4000 rpm · hasta 2415 × g"
+        ],
+        [
+          "Rotor oscilante de 12 lugares",
+          "12 tubos de 15 mL · 4000 rpm · hasta 2680 × g"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El equipo se vende SIN rotor en las dos versiones del catálogo. Hay que definir con el cliente y cotizar el rotor aparte.",
+    "Confirmar con el proveedor la versión eléctrica: para el Perú corresponde la de 208 a 240 V (código 01206-13)."
+  ]
+}

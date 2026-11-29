@@ -1,0 +1,174 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-h100b",
+  "titulo": "Pulsioxímetro de mano Edan H100B",
+  "resumen": "Oxímetro de pulso portátil con pantalla LCD retroiluminada, alimentado por cuatro pilas AA, con medición continua y de sondeo.",
+  "fuente": "manual del usuario del oxímetro de pulso Edan H100B, apéndice 1 «Especificación de producto», versión en español",
+  "secciones": [
+    {
+      "titulo": "Medición",
+      "filas": [
+        [
+          "Rango de SpO2",
+          "0 a 100 %"
+        ],
+        [
+          "Rango de frecuencia de pulso",
+          "25 a 300 lpm"
+        ],
+        [
+          "Exactitud de SpO2, adulto y pediátrico",
+          "±2 dígitos entre 70 y 100 %"
+        ],
+        [
+          "Exactitud de SpO2, neonato",
+          "±3 dígitos entre 70 y 100 %"
+        ],
+        [
+          "Exactitud de SpO2 en movimiento",
+          "±3 dígitos entre 70 y 100 %"
+        ],
+        [
+          "Exactitud de pulso, adulto y pediátrico",
+          "±3 dígitos"
+        ],
+        [
+          "Exactitud de pulso, neonato",
+          "±3 dígitos"
+        ],
+        [
+          "Exactitud de pulso en movimiento",
+          "±5 dígitos"
+        ],
+        [
+          "Resolución",
+          "1 % de SpO2 · 1 lpm"
+        ],
+        [
+          "Modo de funcionamiento",
+          "Medición continua y medición de sondeo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Pantalla",
+      "filas": [
+        [
+          "Tipo",
+          "LCD de matriz de puntos de 128 × 64, con luz posterior de LED"
+        ],
+        [
+          "Modo de números grandes",
+          "Muestra SpO2, pulso y gráfica de barras"
+        ],
+        [
+          "Modo de onda",
+          "Muestra SpO2, pulso, gráfica de barras y pletismograma"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación",
+      "filas": [
+        [
+          "Baterías",
+          "4 pilas alcalinas AA de 1,5 V (IEC LR6)"
+        ],
+        [
+          "Autonomía típica",
+          "48 horas · unas 24 horas con luz de pantalla y alarma encendidas"
+        ],
+        [
+          "Compatible con",
+          "4 baterías recargables Ni-MH de 1,2 V"
+        ],
+        [
+          "Recarga",
+          "El equipo no recarga baterías internamente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Clasificación",
+      "filas": [
+        [
+          "Tipo de protección",
+          "Equipo alimentado internamente"
+        ],
+        [
+          "Compatibilidad electromagnética",
+          "Clase B"
+        ],
+        [
+          "Partes aplicadas",
+          "Tipo BF"
+        ],
+        [
+          "Protección contra penetración",
+          "IPX2"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de trabajo",
+          "5 a 40 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "25 a 80 %, sin condensación"
+        ],
+        [
+          "Presión atmosférica de trabajo",
+          "860 a 1060 hPa"
+        ],
+        [
+          "Temperatura de almacenamiento",
+          "-20 a 55 °C"
+        ],
+        [
+          "Humedad de almacenamiento",
+          "25 a 93 %, sin condensación"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "160 mm (largo) × 70 mm (ancho) × 37,6 mm (alto)"
+        ],
+        [
+          "Peso",
+          "165 g sin baterías"
+        ]
+      ]
+    },
+    {
+      "titulo": "Registro de pacientes",
+      "filas": [
+        [
+          "Identidades de paciente",
+          "Hasta 100"
+        ],
+        [
+          "Alarmas de pulso",
+          "Límites ajustables; por omisión 120 y 50 lpm en adulto, 200 y 100 lpm en neonato"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Cuatro pilas alcalinas AA de 1,5 V",
+    "Sensor reutilizable de SpO2 de adulto SH1",
+    "Manual del usuario y carta de referencia",
+    "Canasta de carga"
+  ],
+  "revisar": [
+    "Opcionales del fabricante que no entran en el precio: cubierta de protección, cuatro baterías recargables Ni-MH con su cargador, sensor Nellcor de adulto (DS-100A OxiMax), sensor Nellcor de neonato (OXI-A/N OxiMax), paquete de administración de información de paciente y cable USB a RS232.",
+    "La página publica «versión con baterías alcalinas o recargables»: el equipo acepta las dos, pero las recargables y el cargador son opcionales. Confirmar qué se cotiza."
+  ]
+}

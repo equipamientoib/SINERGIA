@@ -1,0 +1,283 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "siare-aria-104",
+  "titulo": "Ventilador mecánico Siare Aria 104",
+  "resumen": "Ventilador pulmonar con turbina y pantalla táctil de 10,4 pulgadas, para emergencia, transporte y cuidados intensivos, en pacientes adultos, pediátricos y neonatales.",
+  "fuente": "catálogo del fabricante Siare «Aria 104» (980104 rev. 4), versión en español",
+  "secciones": [
+    {
+      "titulo": "Uso y principio de funcionamiento",
+      "filas": [
+        [
+          "Uso previsto",
+          "Salas de emergencia, transporte y unidades de cuidados intensivos"
+        ],
+        [
+          "Pacientes",
+          "Adulto, pediátrico y neonatal"
+        ],
+        [
+          "Ciclado",
+          "Por tiempo a volumen constante y por presión"
+        ],
+        [
+          "Flujo",
+          "Controlado por microprocesador"
+        ],
+        [
+          "Respiración espontánea",
+          "Con válvula integrada"
+        ],
+        [
+          "Compensación de presión atmosférica",
+          "Automática, hasta 5000 m de altitud"
+        ],
+        [
+          "Compensación de fugas",
+          "Automática, hasta 60 L/min en NIV APCV y NIV PSV, con porcentaje de fuga en pantalla"
+        ],
+        [
+          "Compensación de espacio muerto",
+          "Automática, del circuito mecánico y del paciente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros de ventilación",
+      "filas": [
+        [
+          "Volumen corriente, adulto",
+          "100 a 3000 mL"
+        ],
+        [
+          "Volumen corriente, pediátrico",
+          "50 a 400 mL"
+        ],
+        [
+          "Volumen corriente, neonatal",
+          "2 a 100 mL"
+        ],
+        [
+          "Relación I:E",
+          "De 1:10 a 4:1"
+        ],
+        [
+          "Pausa inspiratoria",
+          "0 a 60 % del tiempo inspiratorio"
+        ],
+        [
+          "Presión inspiratoria",
+          "2 a 80 cmH₂O, según el ajuste de las alarmas de presión"
+        ],
+        [
+          "Presión de soporte (PS)",
+          "2 a 80 cmH₂O, en PSV, V-SIMV+PS y P-SIMV+PS"
+        ],
+        [
+          "PEEP",
+          "Apagada, o de 2 a 50 cmH₂O"
+        ],
+        [
+          "Rampa inspiratoria",
+          "4 pendientes de aceleración, solo en los modos por presión"
+        ],
+        [
+          "Concentración de oxígeno",
+          "21 a 100 %, con mezclador electrónico integrado"
+        ],
+        [
+          "Flujo inspiratorio máximo",
+          "190 L/min"
+        ]
+      ]
+    },
+    {
+      "titulo": "Disparo (trigger)",
+      "filas": [
+        [
+          "Detección",
+          "Por sensor de presión o de flujo"
+        ],
+        [
+          "Trigger de presión",
+          "Apagado, o de -1 a -20 cmH₂O bajo el nivel de PEEP, en pasos de 1 cmH₂O"
+        ],
+        [
+          "Trigger de flujo",
+          "Apagado, o de 0,3 a 15 L/min"
+        ],
+        [
+          "Trigger espiratorio",
+          "5 a 90 % del pico de flujo inspiratorio"
+        ]
+      ]
+    },
+    {
+      "titulo": "Funciones",
+      "filas": [
+        [
+          "Bloqueo inspiratorio y espiratorio",
+          "Hasta 20 segundos"
+        ],
+        [
+          "Oxígeno al 100 %",
+          "Hasta 5 minutos"
+        ],
+        [
+          "Nebulizador",
+          "Seleccionable a 6 L/min, con compensación automática en los modos forzados y salida dedicada"
+        ],
+        [
+          "Ventilación manual",
+          "Control MAN"
+        ],
+        [
+          "Gráficos",
+          "Visualización con autoescala"
+        ],
+        [
+          "Alarmas",
+          "Límites configurables"
+        ],
+        [
+          "Calibraciones",
+          "Autotest, caracterización de la turbina, calibración del sensor de flujo espiratorio, uso en altura y VTEC"
+        ],
+        [
+          "Software",
+          "Actualizable"
+        ]
+      ]
+    },
+    {
+      "titulo": "Interfaz de usuario",
+      "filas": [
+        [
+          "Pantalla",
+          "Táctil TFT LED de 10,4 pulgadas"
+        ],
+        [
+          "Área visible",
+          "262 × 163 mm"
+        ],
+        [
+          "Mando",
+          "Teclado de acceso rápido y rueda codificadora para seleccionar, ajustar y confirmar"
+        ],
+        [
+          "Idiomas y unidades",
+          "Configurables, incluidas las unidades de peso, altura, CO₂ y presión"
+        ]
+      ]
+    },
+    {
+      "titulo": "Oxígeno y conexiones al paciente",
+      "filas": [
+        [
+          "Suministro de baja presión",
+          "Hasta 15 L/min"
+        ],
+        [
+          "Suministro de alta presión",
+          "280 a 600 kPa · 2,8 a 6 bar · 40 a 86 psi"
+        ],
+        [
+          "Caudal máximo de oxígeno solicitado",
+          "80 L/min"
+        ],
+        [
+          "Conectores al paciente",
+          "Cónicos macho de 22 mm y hembra de 15 mm, según EN ISO 5356-1:2015"
+        ],
+        [
+          "Circuito del paciente",
+          "Doble rama de 150 cm, para adulto-pediátrico y para neonatal, con válvula espiratoria en el ventilador"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos y batería",
+      "filas": [
+        [
+          "Alimentación",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Potencia máxima",
+          "60 VA"
+        ],
+        [
+          "Alimentación externa de baja tensión",
+          "12 V CC / 7 A"
+        ],
+        [
+          "Batería interna",
+          "Ni-MH de 12 V CC y 4,2 Ah"
+        ],
+        [
+          "Autonomía con batería",
+          "Hasta 4 horas"
+        ],
+        [
+          "Tiempo de recarga",
+          "Unas 10 horas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Conexiones externas",
+      "filas": [
+        [
+          "Conector RJ",
+          "Para la celda de oxígeno y para el sensor de flujo"
+        ],
+        [
+          "RS-232",
+          "Para el módulo de CO₂ (opcional)"
+        ],
+        [
+          "USB",
+          "1 para programación de la CPU y 2 para transferir datos del paciente, eventos y tendencias"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas, peso y ambiente",
+      "filas": [
+        [
+          "Medidas",
+          "290 × 245 × 215 mm"
+        ],
+        [
+          "Peso",
+          "5,5 kg"
+        ],
+        [
+          "Grado de protección",
+          "IP21"
+        ],
+        [
+          "Temperatura de trabajo",
+          "-10 a +40 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "30 a 95 %, sin condensación"
+        ],
+        [
+          "Temperatura de almacenamiento",
+          "-25 a +70 °C"
+        ],
+        [
+          "Humedad de almacenamiento",
+          "Menor a 95 %"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El catálogo en español del portal es una traducción automática con errores de término (llama «mirar furtivamente» a la PEEP y «Nebraska» al nebulizador). Los valores se tomaron tal cual y los nombres se normalizaron. Si la ficha va a una licitación, pedir al fabricante el catálogo original.",
+    "El módulo de CO₂ es opcional. Confirmar con el proveedor si se cotiza.",
+    "La página publica el equipo como rodable; el catálogo no declara el carro. Confirmar si el pedestal entra en el precio."
+  ]
+}

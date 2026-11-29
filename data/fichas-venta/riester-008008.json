@@ -1,0 +1,73 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "riester-008008",
+  "titulo": "Estetoscopio pediátrico de doble campana Riester Duplex Baby",
+  "resumen": "Fonendoscopio de doble pieza de contacto en aluminio, desarrollado para niños y bebés, con membrana especial Riester y anillo de protección contra el frío.",
+  "fuente": "catálogo del fabricante Riester, hoja «duplex baby», versión en español",
+  "secciones": [
+    {
+      "titulo": "Pieza de contacto",
+      "filas": [
+        [
+          "Tipo",
+          "Doble pieza de contacto, de precisión y especialmente ligera"
+        ],
+        [
+          "Material",
+          "Aluminio"
+        ],
+        [
+          "Membrana",
+          "Membrana especial Riester de 36 mm de diámetro"
+        ],
+        [
+          "Anillo de protección contra el frío",
+          "Especialmente plano y suave, para mejor adaptación a la piel"
+        ],
+        [
+          "Campana",
+          "28 mm de diámetro"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas",
+      "filas": [
+        [
+          "Longitud total",
+          "76,5 cm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Acústica (análisis de frecuencias del fabricante)",
+      "filas": [
+        [
+          "De 20 a 100 Hz",
+          "Máximo 3,85 dB a 100 Hz"
+        ],
+        [
+          "De 100 a 1500 Hz",
+          "Máximo 14,3 dB a 300 Hz"
+        ]
+      ]
+    },
+    {
+      "titulo": "Referencia",
+      "filas": [
+        [
+          "Número de pedido",
+          "4041, color azul"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Un par de olivas de recambio",
+    "Una membrana de recambio"
+  ],
+  "revisar": [
+    "No confundir con el duplex neonatal (N.° 4051), que tiene membrana de 28 mm y campana de 22 mm, ni con el duplex de enseñanza (N.° 4002-02), que es de acero inoxidable y de dos arcos.",
+    "Confirmar el color con el proveedor: el catálogo publica el duplex baby en azul."
+  ]
+}

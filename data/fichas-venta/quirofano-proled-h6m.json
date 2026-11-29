@@ -1,0 +1,104 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "quirofano-proled-h6m",
+  "titulo": "Lámpara quirúrgica LED rodable PROLED H6M",
+  "resumen": "Lámpara quirúrgica móvil de 78 LED con hasta 160 000 lux, temperatura de color y diámetro del campo ajustables, y panel de control táctil.",
+  "fuente": "catálogo del fabricante PROLED, hoja de la serie H6, versión en español",
+  "secciones": [
+    {
+      "titulo": "Iluminación",
+      "filas": [
+        [
+          "Intensidad",
+          "40 000 a 160 000 lux"
+        ],
+        [
+          "Temperatura de color",
+          "3000 a 5000 K, en 5 niveles"
+        ],
+        [
+          "Índice de reproducción cromática (Ra)",
+          "98 o más"
+        ],
+        [
+          "Índice especial R9",
+          "98 o más"
+        ],
+        [
+          "Índices especiales R13 y R15",
+          "99 o más"
+        ],
+        [
+          "Diámetro del punto de luz",
+          "120 a 350 mm, en 10 niveles"
+        ],
+        [
+          "Profundidad de iluminación",
+          "1500 mm o más"
+        ],
+        [
+          "Cantidad de LED",
+          "78"
+        ],
+        [
+          "Potencia LED",
+          "78 W"
+        ],
+        [
+          "Vida útil de los LED",
+          "60 000 horas o más"
+        ]
+      ]
+    },
+    {
+      "titulo": "Mando",
+      "filas": [
+        [
+          "Panel",
+          "De control táctil con pantalla LED/LCD"
+        ],
+        [
+          "Ajuste de intensidad",
+          "10 etapas"
+        ],
+        [
+          "Ajuste de temperatura de color",
+          "5 etapas"
+        ],
+        [
+          "Ajuste del punto de luz",
+          "10 etapas"
+        ],
+        [
+          "Regulación",
+          "Electrónica, precisa, desde el panel"
+        ],
+        [
+          "Modo de luz verde",
+          "Sí"
+        ],
+        [
+          "Modo endoscopia",
+          "Sí"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación",
+          "100 a 240 V, 50/60 Hz"
+        ],
+        [
+          "Potencia del cabezal",
+          "100 VA"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "La página publica el equipo con batería; el catálogo de la serie H6 no declara autonomía ni capacidad de batería. Pedirlas al proveedor antes de ofrecerla como lámpara de emergencia.",
+    "El catálogo da los parámetros de la serie H6; confirmar que la variante H6M (móvil) comparte estos valores y pedir las medidas y el peso del pedestal."
+  ]
+}

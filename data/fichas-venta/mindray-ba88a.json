@@ -1,0 +1,175 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "mindray-ba88a",
+  "titulo": "Analizador bioquímico semiautomático Mindray BA-88A",
+  "resumen": "Analizador de química clínica semiautomático con celda de flujo y cubetas, ocho filtros de 340 a 670 nm, control de temperatura por Peltier y pantalla táctil de 7 pulgadas.",
+  "fuente": "catálogo original del fabricante Mindray «BA-88A Analizador semiautomático de química clínica», versión en español",
+  "secciones": [
+    {
+      "titulo": "Métodos de análisis",
+      "filas": [
+        [
+          "Punto final",
+          "Con o sin blanco de reactivo, y con blanco de muestra y reactivo"
+        ],
+        [
+          "Cinético",
+          "Con o sin blanco de reactivo"
+        ],
+        [
+          "Cinético de dos puntos / tiempo fijo",
+          "Con o sin blanco de reactivo"
+        ],
+        [
+          "Otros",
+          "Absorbancia y turbidimetría"
+        ],
+        [
+          "Calibración",
+          "Lineal y no lineal"
+        ],
+        [
+          "Pruebas programables",
+          "Hasta 200"
+        ],
+        [
+          "Pruebas bicromáticas",
+          "Disponibles"
+        ]
+      ]
+    },
+    {
+      "titulo": "Sistema óptico",
+      "filas": [
+        [
+          "Fuente de luz",
+          "Lámpara de tungsteno-halógeno de 6 V / 10 W"
+        ],
+        [
+          "Rueda de filtros",
+          "Automática, de 8 posiciones"
+        ],
+        [
+          "Filtros estándar",
+          "340, 405, 450, 510, 546, 578, 630 y 670 nm"
+        ],
+        [
+          "Posiciones libres",
+          "2, para longitudes de onda opcionales"
+        ],
+        [
+          "Ancho de banda",
+          "Menor a 8 nm"
+        ],
+        [
+          "Interferencia de luz",
+          "Menor a 0,1 % a 340 nm"
+        ],
+        [
+          "Rango fotométrico",
+          "0 a 3,5 ABS"
+        ],
+        [
+          "Estabilidad",
+          "Menor a 0,005 A en 20 minutos a 340 nm"
+        ]
+      ]
+    },
+    {
+      "titulo": "Celda de flujo",
+      "filas": [
+        [
+          "Material",
+          "Acero inoxidable con ventana de cuarzo"
+        ],
+        [
+          "Volumen de medición",
+          "32 µL"
+        ],
+        [
+          "Paso óptico",
+          "10 mm"
+        ],
+        [
+          "Volumen de aspiración",
+          "Programable de 200 a 9000 µL"
+        ],
+        [
+          "Modos de trabajo",
+          "Celda de flujo y cubetas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Temperatura",
+      "filas": [
+        [
+          "Control",
+          "Por elementos Peltier"
+        ],
+        [
+          "Opciones",
+          "Temperatura ambiente, 25 °C, 30 °C y 37 °C"
+        ],
+        [
+          "Cambio entre opciones",
+          "Rápido, entre las cuatro"
+        ]
+      ]
+    },
+    {
+      "titulo": "Operación y datos",
+      "filas": [
+        [
+          "Pantalla",
+          "Táctil TFT de 7,0 pulgadas con teclado emergente"
+        ],
+        [
+          "Entrada externa",
+          "Teclado o ratón por USB"
+        ],
+        [
+          "Memoria",
+          "Más de 3000 resultados de muestra y más de 1000 de control de calidad"
+        ],
+        [
+          "Impresora",
+          "Térmica interna; admite impresora HP en serie"
+        ],
+        [
+          "Comunicación",
+          "Puerto serie RS-232 y dos puertos USB 2.0"
+        ],
+        [
+          "Protección",
+          "Ante interrupción de energía"
+        ],
+        [
+          "Seguimiento",
+          "Monitoreo en tiempo real de la curva de reacción, los datos y el cambio de temperatura"
+        ]
+      ]
+    },
+    {
+      "titulo": "Ambiente de trabajo",
+      "filas": [
+        [
+          "Temperatura",
+          "15 a 30 °C"
+        ],
+        [
+          "Humedad",
+          "35 a 85 %, sin condensación"
+        ],
+        [
+          "Alimentación",
+          "Fuente de poder universal"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El menú de pruebas del catálogo es la lista completa que admite el equipo; los reactivos se compran aparte y definen qué pruebas se corren.",
+    "Confirmar con el proveedor si las dos posiciones libres de la rueda de filtros vienen ocupadas y con qué longitudes de onda."
+  ]
+}

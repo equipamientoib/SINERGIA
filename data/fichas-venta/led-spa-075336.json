@@ -1,0 +1,143 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "led-spa-075336",
+  "titulo": "Electrobisturí de radiofrecuencia LED SpA Surtron 400 HP",
+  "resumen": "Electrobisturí de alta potencia de 400 W, generador de propósitos múltiples con diez modos monopolares y seis bipolares, incluida coagulación con argón.",
+  "fuente": "catálogo del fabricante LED SpA «Surtron 300 HP / 400 HP», columna del modelo 400 HP, versión en español",
+  "secciones": [
+    {
+      "titulo": "Potencia de salida por modo",
+      "filas": [
+        [
+          "Monopolar, corte puro",
+          "400 W a 300 Ω"
+        ],
+        [
+          "Monopolar, corte-coagulado CUT 80 %",
+          "300 W a 300 Ω"
+        ],
+        [
+          "Monopolar, corte-coagulado CUT 60 %",
+          "250 W a 300 Ω"
+        ],
+        [
+          "Monopolar, corte-coagulado CUT 40 %",
+          "200 W a 300 Ω"
+        ],
+        [
+          "Monopolar, corte mejorado (ENHANCED)",
+          "250 W a 500 Ω"
+        ],
+        [
+          "Monopolar, mezcla (BLEND)",
+          "250 W a 300 Ω"
+        ],
+        [
+          "Monopolar, coagulación rápida (SPEEDY)",
+          "120 W a 500 Ω"
+        ],
+        [
+          "Monopolar, coagulación profunda (DEEP)",
+          "120 W a 200 Ω"
+        ],
+        [
+          "Monopolar, coagulación en spray",
+          "100 W a 2000 Ω"
+        ],
+        [
+          "Monopolar, coagulación spray con argón",
+          "100 W a 2000 Ω"
+        ],
+        [
+          "Bipolar, corte",
+          "95 W a 150 Ω"
+        ],
+        [
+          "Bipolar, coagulación",
+          "70 W a 100 Ω"
+        ],
+        [
+          "Frecuencia de trabajo",
+          "425 kHz monopolar / 525 kHz bipolar"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación seleccionable",
+          "115 a 230 V~"
+        ],
+        [
+          "Frecuencia de red",
+          "50 a 60 Hz"
+        ],
+        [
+          "Potencia máxima absorbida",
+          "1000 VA"
+        ],
+        [
+          "Circuito del paciente",
+          "Tipo F"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas (ancho × alto × prof.)",
+          "470 × 150 × 400 mm"
+        ],
+        [
+          "Peso",
+          "17,5 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Prestaciones",
+      "filas": [
+        [
+          "Modos monopolares",
+          "Diez, incluidos tres niveles de corte-coagulado"
+        ],
+        [
+          "Modos bipolares",
+          "Seis, de corte a coagulación"
+        ],
+        [
+          "Coagulación con argón",
+          "Prevista en el modo SPRAY ARGON"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y clasificación",
+      "filas": [
+        [
+          "Normas",
+          "EN 60601-1, EN 60601-1-2 y EN 60601-2-2"
+        ],
+        [
+          "Clasificación eléctrica",
+          "Clase I, parte aplicada tipo CF"
+        ],
+        [
+          "Directiva de dispositivos médicos",
+          "93/42/CE, clase II b"
+        ],
+        [
+          "Controles del equipo",
+          "Control del circuito placa-paciente (OC), control de la potencia emitida y autochequeo"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El equipo acepta 115 y 230 V. Confirmar que se configura en 230 V, que es la red del Perú.",
+    "La coagulación con argón necesita el módulo de argón del fabricante, que no entra en el equipo. Confirmar con el proveedor si se puede cotizar.",
+    "El código de referencia 10400.901 es el del fabricante; confirmarlo en la orden de compra."
+  ]
+}

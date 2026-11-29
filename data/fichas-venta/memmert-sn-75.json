@@ -1,0 +1,226 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "memmert-sn-75",
+  "titulo": "Esterilizador por calor seco de 74 litros Memmert SN-75",
+  "resumen": "Esterilizador de aire caliente por convección natural, de 74 litros, hasta 250 °C, con ControlCOCKPIT de pantalla a color y registro de datos por Ethernet.",
+  "fuente": "catálogo del fabricante «Memmert Esterilizador SN75», versión en español del 14/08/2018",
+  "secciones": [
+    {
+      "titulo": "Cámara y capacidad",
+      "filas": [
+        [
+          "Volumen de la cámara",
+          "74 litros"
+        ],
+        [
+          "Medidas de la cámara",
+          "400 mm (ancho) × 560 mm (alto) × 330 mm (fondo)"
+        ],
+        [
+          "Inserciones máximas",
+          "6"
+        ],
+        [
+          "Carga máxima de la cámara",
+          "120 kg"
+        ],
+        [
+          "Carga máxima por inserción",
+          "20 kg"
+        ],
+        [
+          "Interior",
+          "Acero inoxidable, con calefacción perimetral en los cuatro lados"
+        ],
+        [
+          "Inserciones incluidas",
+          "2 rejillas de acero inoxidable electropulido"
+        ]
+      ]
+    },
+    {
+      "titulo": "Temperatura y regulación",
+      "filas": [
+        [
+          "Rango ajustable",
+          "Desde 5 °C por encima de la temperatura ambiente hasta +250 °C"
+        ],
+        [
+          "Sensor",
+          "1 Pt100 clase DIN A, con medición a 4 hilos"
+        ],
+        [
+          "Control",
+          "ControlCOCKPIT SingleDISPLAY, microprocesador PID adaptativo con pantalla TFT a color"
+        ],
+        [
+          "Temporizador",
+          "Cuenta atrás digital, de 1 minuto a 99 días"
+        ],
+        [
+          "Función SetpointWAIT",
+          "El tiempo empieza a contar al alcanzar la temperatura nominal"
+        ],
+        [
+          "Calibración",
+          "En tres valores de temperatura a elegir"
+        ],
+        [
+          "Idiomas",
+          "Alemán, inglés, francés, español, polaco, checo y húngaro"
+        ]
+      ]
+    },
+    {
+      "titulo": "Ventilación",
+      "filas": [
+        [
+          "Tipo",
+          "Ventilación natural"
+        ],
+        [
+          "Suministro de aire limpio",
+          "Regulable electrónicamente, en pasos de 10 %"
+        ],
+        [
+          "Extracción de aire",
+          "Tubo con válvula de estrangulación, regulable electrónicamente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad",
+      "filas": [
+        [
+          "Vigilancia de temperatura",
+          "Electrónica ajustable y limitador mecánico (TB) clase 1 según DIN 12880"
+        ],
+        [
+          "Corte de calentamiento",
+          "A 20 °C por encima de la temperatura máxima del equipo"
+        ],
+        [
+          "Autodiagnóstico",
+          "Sistema de detección de fallos"
+        ],
+        [
+          "Puerta",
+          "Acero inoxidable aislada, con dos puntos de cierre por compresión"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación",
+          "230 V, 50/60 Hz · 2500 W aproximadamente"
+        ],
+        [
+          "Versión de 115 V",
+          "115 V, 50/60 Hz · 1800 W aproximadamente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas exteriores",
+          "585 mm (ancho) × 944 mm (alto) × 514 mm (fondo)"
+        ],
+        [
+          "Peso neto",
+          "66 kg aproximadamente"
+        ],
+        [
+          "Medidas con embalaje",
+          "730 × 1130 × 670 mm"
+        ],
+        [
+          "Peso bruto con embalaje",
+          "85 kg aproximadamente"
+        ],
+        [
+          "Transporte",
+          "El equipo debe transportarse en posición vertical"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de instalación",
+      "filas": [
+        [
+          "Separación a la pared trasera",
+          "15 cm como mínimo"
+        ],
+        [
+          "Separación al techo",
+          "20 cm como mínimo"
+        ],
+        [
+          "Separación lateral",
+          "5 cm como mínimo"
+        ],
+        [
+          "Temperatura ambiente",
+          "+5 a +40 °C"
+        ],
+        [
+          "Humedad del aire",
+          "80 % como máximo, sin condensación"
+        ],
+        [
+          "Altura de instalación",
+          "Hasta 2000 m sobre el nivel del mar"
+        ],
+        [
+          "Categoría de sobretensión",
+          "II"
+        ],
+        [
+          "Grado de contaminación",
+          "2"
+        ]
+      ]
+    },
+    {
+      "titulo": "Comunicación y registro",
+      "filas": [
+        [
+          "Protocolización",
+          "Los datos del programa se conservan si se corta la electricidad"
+        ],
+        [
+          "Puerto",
+          "Ethernet, para leer y administrar el registrador de datos"
+        ],
+        [
+          "Software",
+          "AtmoCONTROL, disponible como accesorio en dispositivo USB"
+        ]
+      ]
+    },
+    {
+      "titulo": "Origen y certificación",
+      "filas": [
+        [
+          "Certificado de calibración de fábrica",
+          "A +160 °C"
+        ],
+        [
+          "País de origen",
+          "Alemania"
+        ],
+        [
+          "Partida arancelaria del fabricante",
+          "8419 8998"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Confirmar que se despacha la versión de 230 V, que es la del Perú.",
+    "El catálogo declara 20 kg por inserción y el manual de la serie declara 30 kg por rejilla. Usar el dato del catálogo del SN75 y confirmarlo con el fabricante si la convocatoria lo exige."
+  ]
+}

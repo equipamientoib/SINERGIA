@@ -1,0 +1,198 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "mindray-cl-900i",
+  "titulo": "Analizador de inmunoensayo por quimioluminiscencia Mindray CL-900i",
+  "resumen": "Analizador CLIA totalmente automático de hasta 180 pruebas por hora, con 50 posiciones de muestra, 15 de reactivo refrigeradas y carga continua.",
+  "fuente": "brochure del fabricante Mindray «CL-900i Chemiluminescence Immunoassay Analyzer» (P/N ENG-CL-900i-210285X6P-20220530), en inglés",
+  "secciones": [
+    {
+      "titulo": "Generalidades",
+      "filas": [
+        [
+          "Rendimiento",
+          "Hasta 180 pruebas por hora"
+        ],
+        [
+          "Principio de medición",
+          "Partículas superparamagnéticas de micras, reactivos marcados con fosfatasa alcalina (ALP) y sustrato AMPPD"
+        ]
+      ]
+    },
+    {
+      "titulo": "Muestras",
+      "filas": [
+        [
+          "Posiciones de muestra",
+          "50"
+        ],
+        [
+          "Carga",
+          "Continua, con carga y descarga durante el trabajo"
+        ],
+        [
+          "Sonda de muestra",
+          "De acero, con detección de nivel de líquido y de coágulo, y protección contra colisión horizontal y vertical"
+        ],
+        [
+          "Volumen de muestra",
+          "10 a 200 µL, en pasos de 1 µL"
+        ],
+        [
+          "Dilución automática",
+          "De 1:2 a 1:40"
+        ]
+      ]
+    },
+    {
+      "titulo": "Reactivos",
+      "filas": [
+        [
+          "Posiciones de reactivo",
+          "15, con carga continua y mezcla en tiempo real de las partículas magnéticas"
+        ],
+        [
+          "Refrigeración",
+          "2 a 8 °C"
+        ],
+        [
+          "Presentación",
+          "Paquetes de 50 y de 100 pruebas"
+        ],
+        [
+          "Lectura de código",
+          "Lector de código de barras interno o externo"
+        ],
+        [
+          "Sonda de reactivo",
+          "De acero, con detección de nivel y de coágulo y protección contra colisión"
+        ],
+        [
+          "Volumen de reactivo",
+          "20 a 200 µL, en pasos de 1 µL"
+        ]
+      ]
+    },
+    {
+      "titulo": "Sustrato y separación magnética",
+      "filas": [
+        [
+          "Frasco de sustrato",
+          "300 o 500 pruebas por frasco, con perforación por el fondo"
+        ],
+        [
+          "Carga de sustrato",
+          "Continua durante el trabajo"
+        ],
+        [
+          "Calentamiento",
+          "Constante"
+        ],
+        [
+          "Volumen de aspiración",
+          "200 µL"
+        ],
+        [
+          "Separación magnética",
+          "De 4 fases"
+        ],
+        [
+          "Temperatura",
+          "37 ±0,3 °C"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medición y reacción",
+      "filas": [
+        [
+          "Modo de detección",
+          "Conteo de fotones"
+        ],
+        [
+          "Detector",
+          "Fotomultiplicador (PMT)"
+        ],
+        [
+          "Calibración del PMT",
+          "Módulo de referencia LED"
+        ],
+        [
+          "Posiciones de incubación",
+          "82"
+        ],
+        [
+          "Temperatura de incubación",
+          "37 ±0,3 °C"
+        ],
+        [
+          "Mezclado",
+          "Vórtex sin contacto"
+        ]
+      ]
+    },
+    {
+      "titulo": "Cubetas y desechos",
+      "filas": [
+        [
+          "Cubetas",
+          "Plásticas desechables"
+        ],
+        [
+          "Carga",
+          "88 cubetas por bandeja, 2 bandejas por lote, con carga y descarga continuas"
+        ],
+        [
+          "Recolección de desechos",
+          "Contenedor de 200 cubetas por caja"
+        ],
+        [
+          "Separación de desechos",
+          "Sólidos y líquidos por separado"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de trabajo",
+      "filas": [
+        [
+          "Alimentación",
+          "110/115 V~ 60 Hz · 220 a 240 V~ 50 Hz · 220/230 V~ 60 Hz"
+        ],
+        [
+          "Consumo",
+          "1000 VA"
+        ],
+        [
+          "Temperatura de trabajo",
+          "15 a 30 °C"
+        ],
+        [
+          "Humedad relativa",
+          "35 a 85 %, sin condensación"
+        ],
+        [
+          "Altitud",
+          "-400 a 3000 m"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "860 mm (ancho) × 740 mm (prof.) × 560 mm (alto)"
+        ],
+        [
+          "Peso",
+          "145 kg"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El brochure lista el menú de pruebas del equipo (tiroides, hormonas, marcadores tumorales, infecciosos, cardiacos e inflamación). Algunas están marcadas como en desarrollo o sin marcado CE: pedir a Mindray el menú vigente para el Perú antes de ofrecerlo.",
+    "Los reactivos, las cubetas y el sustrato son consumibles del fabricante y se cotizan aparte.",
+    "La altitud máxima declarada es 3000 m: tenerlo presente si el destino es sierra alta."
+  ]
+}

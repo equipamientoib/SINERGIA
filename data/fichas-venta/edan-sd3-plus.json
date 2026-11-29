@@ -1,0 +1,160 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-sd3-plus",
+  "titulo": "Detector de latidos fetales portátil Edan SD-3 Plus",
+  "resumen": "Doppler ecográfico de bolsillo con pantalla OLED a color, grabación de audio y sonda obstétrica sumergible.",
+  "fuente": "manual del usuario del Doppler ecográfico de bolsillo Edan serie SD3, capítulo 5 «Especificaciones del producto», versión en español",
+  "secciones": [
+    {
+      "titulo": "Desempeño",
+      "filas": [
+        [
+          "Rango de frecuencia cardiaca fetal",
+          "50 a 240 lpm"
+        ],
+        [
+          "Resolución",
+          "1 lpm"
+        ],
+        [
+          "Exactitud",
+          "±2 lpm"
+        ],
+        [
+          "Sensibilidad",
+          "Detecta desde las 9 semanas de embarazo (sonda de 3 MHz)"
+        ],
+        [
+          "Grabación",
+          "Hasta 240 segundos, con reproducción"
+        ],
+        [
+          "Pantalla",
+          "OLED a color doble, de 0,96 pulgadas"
+        ],
+        [
+          "Apagado automático",
+          "Tras un minuto sin señal ni actividad, y al cambiar de sonda"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación",
+      "filas": [
+        [
+          "Pilas",
+          "3 pilas alcalinas AA LR6 (IEC 60086)"
+        ],
+        [
+          "Autonomía con pilas alcalinas",
+          "10 horas o más"
+        ],
+        [
+          "Compatible con",
+          "3 pilas recargables Ni-MH AA LR6"
+        ],
+        [
+          "Autonomía con recargables",
+          "10 horas o más"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Unidad principal",
+          "168 × 31 × 67 mm · menos de 350 g con pilas"
+        ],
+        [
+          "Sonda obstétrica",
+          "39 × 140 mm · menos de 100 g · cable de 2 m"
+        ],
+        [
+          "Sonda vascular",
+          "25 × 115 mm"
+        ],
+        [
+          "Soporte de carga",
+          "96 × 93 × 100 mm · menos de 200 g"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de trabajo",
+          "+5 a +40 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "25 a 80 %, sin condensación"
+        ],
+        [
+          "Presión atmosférica de trabajo",
+          "860 a 1060 hPa"
+        ],
+        [
+          "Temperatura de almacenamiento",
+          "-20 a +55 °C"
+        ],
+        [
+          "Humedad de almacenamiento",
+          "25 a 93 %, sin condensación"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y seguridad eléctrica",
+      "filas": [
+        [
+          "Normas",
+          "IEC 60601-1, EN 60601-1, IEC/EN 60601-1-2, IEC/EN 61266 e IEC/EN 60601-2-37"
+        ],
+        [
+          "Protección antielectrochoque",
+          "Equipo con alimentación interna"
+        ],
+        [
+          "Partes aplicadas",
+          "Tipo B"
+        ],
+        [
+          "Protección contra el agua",
+          "Unidad principal sellada, no resistente al agua · sonda IPX8"
+        ],
+        [
+          "Gases inflamables",
+          "No apto para uso en presencia de gases inflamables"
+        ],
+        [
+          "Compatibilidad electromagnética",
+          "CISPR 11, grupo 1, clase B"
+        ],
+        [
+          "Funcionamiento",
+          "Continuo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Gel ecográfico",
+      "filas": [
+        [
+          "Presentación",
+          "60 g"
+        ],
+        [
+          "Impedancia acústica",
+          "1,533 × 10⁶ Pa·s/m"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El manual es común a toda la serie SD3 (Lite, SD3, Plus, Pro y Vascular). Confirmar que lo que se despacha es el SD3 Plus.",
+    "La página publica sonda de 2,0 MHz; el manual declara la sensibilidad de 9 semanas con sonda de 3 MHz. Confirmar con el proveedor qué sonda trae la unidad.",
+    "El manual no declara batería recargable incorporada: el equipo trabaja con tres pilas AA, alcalinas o recargables. Corregir la característica «batería recargable» de la hoja de cálculo si no viene con pilas recargables."
+  ]
+}

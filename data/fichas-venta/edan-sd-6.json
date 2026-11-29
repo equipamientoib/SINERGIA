@@ -1,0 +1,175 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-sd-6",
+  "titulo": "Detector de latidos fetales de sobremesa Edan SD-6",
+  "resumen": "Doppler fetal de mesa con sonda inalámbrica de 2 MHz con batería propia, pantalla LCD y grabación de audio.",
+  "fuente": "manual del usuario del Doppler ultrasónico de mesa Edan SD5/SD6, capítulo 8 «Especificaciones del producto», versión en español",
+  "secciones": [
+    {
+      "titulo": "Desempeño",
+      "filas": [
+        [
+          "Rango de frecuencia cardiaca fetal",
+          "50 a 210 lpm"
+        ],
+        [
+          "Resolución",
+          "1 lpm"
+        ],
+        [
+          "Exactitud",
+          "±3 lpm"
+        ],
+        [
+          "Frecuencia de muestreo de audio",
+          "4 kHz"
+        ],
+        [
+          "Grabación",
+          "Hasta 240 segundos, con reproducción"
+        ],
+        [
+          "Potencia de salida de audio",
+          "2 W"
+        ],
+        [
+          "Apagado automático",
+          "De 1 a 3 minutos sin uso ni señal"
+        ],
+        [
+          "Pantalla",
+          "128 × 64 puntos · área útil de 62,0 × 44,0 mm · luz de fondo blanca con dos brillos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Ultrasonido",
+      "filas": [
+        [
+          "Sonda",
+          "Inalámbrica, de 2 MHz"
+        ],
+        [
+          "Frecuencia de funcionamiento",
+          "2,0 MHz ±10 %"
+        ],
+        [
+          "Modo de trabajo",
+          "Doppler de onda continua"
+        ],
+        [
+          "Intensidad de salida",
+          "Iob menor a 10 mW/cm² · p- menor a 1 MPa · Ispta menor a 100 mW/cm²"
+        ],
+        [
+          "Área de radiación efectiva",
+          "245 mm² ±15 %"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación",
+      "filas": [
+        [
+          "Red",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Potencia",
+          "35 VA"
+        ],
+        [
+          "Batería de la unidad principal",
+          "Ni-MH de 7,2 V y 2000 mAh · unas 10 horas · carga en unas 3 horas"
+        ],
+        [
+          "Batería de la sonda inalámbrica",
+          "Litio de 3,7 V y 700 mAh · unas 3 horas · carga en 4 a 5 horas"
+        ],
+        [
+          "Ciclo de vida de la batería",
+          "300 cargas o más, conservando el 90 % de la capacidad"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Unidad principal",
+          "265 × 155 × 180 mm"
+        ],
+        [
+          "Sonda",
+          "140 × 40 × 32 mm"
+        ],
+        [
+          "Peso de la unidad principal",
+          "1,7 kg con batería y sonda"
+        ],
+        [
+          "Peso de la sonda inalámbrica",
+          "120 g con batería"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de trabajo",
+          "+5 a +40 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "25 a 80 %, sin condensación"
+        ],
+        [
+          "Presión atmosférica de trabajo",
+          "860 a 1060 hPa"
+        ],
+        [
+          "Temperatura de almacenamiento",
+          "-20 a +55 °C"
+        ],
+        [
+          "Humedad de almacenamiento",
+          "25 a 93 %, sin condensación"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y seguridad eléctrica",
+      "filas": [
+        [
+          "Normas",
+          "IEC 60601-1, EN 60601-1, IEC/EN 60601-1-2, IEC/EN 61266 e IEC/EN 60601-2-37"
+        ],
+        [
+          "Protección antielectrochoque",
+          "Equipo clase I con fuente de alimentación interna"
+        ],
+        [
+          "Partes aplicadas",
+          "Tipo B"
+        ],
+        [
+          "Protección contra el agua",
+          "Unidad principal sin protección · sonda IPX4"
+        ],
+        [
+          "Gases inflamables",
+          "No apto para uso en presencia de gases inflamables"
+        ],
+        [
+          "Compatibilidad electromagnética",
+          "Grupo I, clase A"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El manual es común al SD5 y al SD6. La diferencia está en la sonda: el SD6 la lleva inalámbrica, con batería de litio propia.",
+    "El fabricante ofrece sondas de 2, 3, 4, 5 y 8 MHz. La que se publica es la de 2 MHz, que es la obstétrica. Confirmar la frecuencia en cada pedido."
+  ]
+}

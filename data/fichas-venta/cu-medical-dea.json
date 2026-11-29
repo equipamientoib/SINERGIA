@@ -1,0 +1,159 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "cu-medical-dea",
+  "titulo": "Desfibrilador externo automático CU Medical iPAD CU-SP2",
+  "resumen": "DEA profesional con pantalla LCD gráfica, modo manual con sincronización de onda R, monitoreo de ECG y RCP, transmisión inalámbrica de ECG e impresora Bluetooth.",
+  "fuente": "catálogo del fabricante CU Medical Systems «i-PAD CU-SP2», versión en español",
+  "secciones": [
+    {
+      "titulo": "Desfibrilación",
+      "filas": [
+        [
+          "Modo DEA, adulto",
+          "150/200 J fijo, o escalonado de 150-150-200 J"
+        ],
+        [
+          "Modo manual",
+          "2 a 200 J, con sincronización de onda R"
+        ],
+        [
+          "Tiempo de carga",
+          "Menos de 10 segundos"
+        ],
+        [
+          "Tiempo de carga después de la RCP",
+          "Al menos 6 segundos"
+        ],
+        [
+          "Indicador de sincronización",
+          "La onda R se marca en la pantalla LCD con una alarma corta"
+        ]
+      ]
+    },
+    {
+      "titulo": "Interfaz de usuario",
+      "filas": [
+        [
+          "Guía al usuario",
+          "Gráfica, por voz detallada y con mensajes de texto"
+        ],
+        [
+          "Guía de RCP",
+          "Mensajes de voz para RCP de adultos y niños"
+        ],
+        [
+          "Controles",
+          "Botón de encendido y apagado, botón i, botón de descarga y botones de tres menús"
+        ],
+        [
+          "Indicador",
+          "Pantalla gráfica LCD con estado del equipo, manual de usuario, ECG y ritmo cardiaco"
+        ],
+        [
+          "Sensores",
+          "Fecha de vencimiento de los parches, estado de conexión y detección de uso de parches"
+        ],
+        [
+          "Monitoreo",
+          "De ECG y de RCP"
+        ],
+        [
+          "Volumen",
+          "Ajuste automático según el ruido del ambiente"
+        ]
+      ]
+    },
+    {
+      "titulo": "Análisis del paciente",
+      "filas": [
+        [
+          "Ritmos desfibrilables",
+          "Fibrilación ventricular y taquicardia ventricular"
+        ],
+        [
+          "Especificidad y sensibilidad",
+          "Cumple las directrices AAMI DF80"
+        ]
+      ]
+    },
+    {
+      "titulo": "Batería",
+      "filas": [
+        [
+          "Recargable",
+          "11,1 V CC, 1,9 Ah de litio-ion · mínimo 60 descargas o 3 horas de operación"
+        ],
+        [
+          "Desechable",
+          "12 V CC, 4,2 Ah de LiMnO₂ · mínimo 130 descargas o 5 horas de operación"
+        ]
+      ]
+    },
+    {
+      "titulo": "Registro y transmisión",
+      "filas": [
+        [
+          "Memoria interna",
+          "ECG y eventos"
+        ],
+        [
+          "IrDA",
+          "Transmisión inalámbrica y tarjeta SD"
+        ],
+        [
+          "Capacidad de almacenamiento",
+          "Registros múltiples de 3 eventos, hasta 17 horas por cada uno"
+        ],
+        [
+          "Bluetooth",
+          "Impresora o dispositivo CU-EM1"
+        ],
+        [
+          "Revisión de información",
+          "Software CU-EX1"
+        ]
+      ]
+    },
+    {
+      "titulo": "Ambiente y resistencia",
+      "filas": [
+        [
+          "Sellado",
+          "IPX5 a chorro de agua (IEC 60529) e IP5X contra el polvo"
+        ],
+        [
+          "Temperatura",
+          "En funcionamiento y detenido, 0 a 50 °C"
+        ],
+        [
+          "Vibración",
+          "Cumple MIL-STD 810G"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "260 mm (ancho) × 256 mm (largo) × 69,5 mm (alto)"
+        ],
+        [
+          "Peso",
+          "2,4 kg"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Equipo",
+    "Parches de desfibrilación de función múltiple",
+    "Paquete de batería recargable",
+    "Cargador de batería",
+    "Manual de usuario"
+  ],
+  "revisar": [
+    "Opcionales del catálogo, no incluidos: estuche de transporte, tarjeta SD, impresora Bluetooth y dispositivo de transmisión de ECG CU-EM1.",
+    "Confirmar con el proveedor si se entrega con la batería recargable o con la desechable: cambian la autonomía y el costo de reposición."
+  ]
+}

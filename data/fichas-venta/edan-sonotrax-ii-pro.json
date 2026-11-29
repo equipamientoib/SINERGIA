@@ -1,0 +1,162 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-sonotrax-ii-pro",
+  "titulo": "Detector de latidos fetales portátil Edan Sonotrax II Pro",
+  "resumen": "Doppler ecográfico de bolsillo con pantalla LCD, paquete de baterías recargables Ni-MH, grabación de audio y sonda sumergible.",
+  "fuente": "manual del usuario del Doppler ecográfico de bolsillo Edan serie Sonotrax, capítulo 5 «Especificaciones del producto», versión en español",
+  "secciones": [
+    {
+      "titulo": "Desempeño",
+      "filas": [
+        [
+          "Rango de frecuencia cardiaca fetal",
+          "50 a 210 lpm"
+        ],
+        [
+          "Resolución",
+          "1 lpm"
+        ],
+        [
+          "Exactitud",
+          "±3 lpm"
+        ],
+        [
+          "Sensibilidad",
+          "Detecta desde las 10 semanas de embarazo (sonda de 3 MHz)"
+        ],
+        [
+          "Pantalla",
+          "LCD de 45 × 25 mm, con retroiluminación blanca de dos brillos"
+        ],
+        [
+          "Potencia de salida de audio",
+          "0,5 W"
+        ],
+        [
+          "Frecuencia de muestreo de audio",
+          "4 kHz"
+        ],
+        [
+          "Grabación",
+          "Hasta 240 segundos, con reproducción"
+        ],
+        [
+          "Apagado automático",
+          "Tras un minuto sin señal ni actividad"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alimentación",
+      "filas": [
+        [
+          "Batería",
+          "Paquete de baterías recargables Ni-MH"
+        ],
+        [
+          "Capacidad nominal",
+          "1800 mAh"
+        ],
+        [
+          "Tensión nominal",
+          "2,4 V CC"
+        ],
+        [
+          "Autonomía en espera",
+          "5 horas"
+        ],
+        [
+          "Funcionamiento continuo",
+          "4 horas"
+        ],
+        [
+          "Tiempo de carga",
+          "4 horas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Unidad principal",
+          "34 mm (prof.) × 89 mm (ancho) × 141 mm (alto), ±1 mm"
+        ],
+        [
+          "Peso de la unidad principal",
+          "Menos de 300 g con las pilas"
+        ],
+        [
+          "Sonda",
+          "88 mm de diámetro × 35 mm de grosor · 100 g · cable de 2,5 m"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de trabajo",
+          "+5 a +40 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "25 a 80 %, sin condensación"
+        ],
+        [
+          "Presión atmosférica de trabajo",
+          "860 a 1060 hPa"
+        ],
+        [
+          "Temperatura de almacenamiento",
+          "-20 a +55 °C"
+        ],
+        [
+          "Humedad de almacenamiento",
+          "25 a 93 %, sin condensación"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y seguridad eléctrica",
+      "filas": [
+        [
+          "Normas",
+          "IEC/EN 60601-1, IEC/EN 60601-1-2 e IEC/EN 61266"
+        ],
+        [
+          "Protección antielectrochoque",
+          "Equipo con alimentación interna"
+        ],
+        [
+          "Partes aplicadas",
+          "Tipo B"
+        ],
+        [
+          "Protección de la sonda",
+          "IPX8: soporta un metro de profundidad durante cinco horas"
+        ],
+        [
+          "Unidad principal",
+          "Sin protección contra el agua"
+        ],
+        [
+          "Gases inflamables",
+          "No apto para uso en presencia de gases inflamables"
+        ],
+        [
+          "Compatibilidad electromagnética",
+          "Grupo I, clase B"
+        ],
+        [
+          "Funcionamiento",
+          "Continuo"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El manual es común a toda la serie Sonotrax. El II Pro es el que trabaja con paquete de baterías recargables Ni-MH, no con pilas sueltas.",
+    "La página publica sonda de 2,0 MHz; el manual declara la sensibilidad de 10 semanas con sonda de 3 MHz. Confirmar con el proveedor qué sonda trae la unidad."
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "cu-medical-cu-sp1-auto",
+  "titulo": "Desfibrilador externo automático CU Medical iPAD CU-SP1 AUTO",
+  "resumen": "DEA de acceso público totalmente automático, con pantalla LCD de estado, metrónomo de RCP, guía de voz y autodiagnóstico diario.",
+  "fuente": "catálogo del fabricante CU Medical Systems «iPAD CU-SP1 AUTO», hoja de especificaciones, versión en español",
+  "secciones": [
+    {
+      "titulo": "Desfibrilación",
+      "filas": [
+        [
+          "Modo operativo",
+          "Completamente automático"
+        ],
+        [
+          "Forma de onda",
+          "e-cube bifásica, exponencial truncada"
+        ],
+        [
+          "Energía en adultos",
+          "150 J a 50 Ω"
+        ],
+        [
+          "Energía en niños",
+          "50 J a 50 Ω"
+        ],
+        [
+          "Control de carga",
+          "Por sistema automatizado de análisis del paciente"
+        ],
+        [
+          "Tiempo de carga",
+          "Menos de 10 segundos"
+        ],
+        [
+          "Tiempo desde la RCP hasta la descarga",
+          "Al menos 6 segundos"
+        ],
+        [
+          "Cambio de ritmo",
+          "La descarga cambia a un ritmo que no requiere desfibrilación"
+        ],
+        [
+          "Aislamiento del paciente",
+          "Tipo BF"
+        ]
+      ]
+    },
+    {
+      "titulo": "Análisis de ECG",
+      "filas": [
+        [
+          "Cable de ECG obtenido",
+          "Derivación II"
+        ],
+        [
+          "Respuesta de frecuencia",
+          "1 a 30 Hz"
+        ],
+        [
+          "Rango de impedancia",
+          "25 a 175 Ω"
+        ],
+        [
+          "Ritmos desfibrilables",
+          "Fibrilación ventricular y taquicardia ventricular rápida"
+        ],
+        [
+          "Sensibilidad y especificidad",
+          "Cumple las directrices ANSI/AAMI DF80"
+        ]
+      ]
+    },
+    {
+      "titulo": "Batería",
+      "filas": [
+        [
+          "Tipo",
+          "12 V CC, 4,2 Ah de LiMnO₂, desechable"
+        ],
+        [
+          "Capacidad",
+          "Al menos 200 descargas con batería nueva, u 8 horas de funcionamiento"
+        ],
+        [
+          "Duración en almacén",
+          "Al menos 5 años desde la fecha de fabricación"
+        ],
+        [
+          "Temperatura de operación de la batería",
+          "0 a 43 °C"
+        ],
+        [
+          "Temperatura de almacenamiento de la batería",
+          "-20 a 60 °C"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parches de desfibrilación",
+      "filas": [
+        [
+          "Parches de adulto y pediátrico",
+          "120 cm² de superficie · cable de 120 cm · al menos 36 meses de duración"
+        ],
+        [
+          "Parches pediátricos dedicados",
+          "85 cm² de superficie · cable de 120 cm · al menos 30 meses de duración"
+        ]
+      ]
+    },
+    {
+      "titulo": "Controles, indicadores y avisos",
+      "filas": [
+        [
+          "Controles",
+          "Botón de encendido, botón i e interruptor de selección adulto/pediátrico"
+        ],
+        [
+          "Indicadores",
+          "No tocar al paciente, posición del parche, estado del conector de electrodos, detección de RCP, botón de descarga y botones i azul y rojo"
+        ],
+        [
+          "Altavoz",
+          "Indicaciones de voz"
+        ],
+        [
+          "Pitido",
+          "Indicaciones audibles"
+        ],
+        [
+          "Nivel de batería",
+          "Se muestra en la pantalla LCD; el botón i rojo parpadea con batería baja"
+        ],
+        [
+          "Metrónomo de RCP",
+          "Con guía de voz e instrucciones gráficas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Autodiagnóstico y datos",
+      "filas": [
+        [
+          "Prueba automática",
+          "Al encender, en tiempo de ejecución, y diaria, semanal y mensual"
+        ],
+        [
+          "Prueba manual",
+          "Al insertar el paquete de baterías"
+        ],
+        [
+          "IrDA",
+          "Comunicación con la PC"
+        ],
+        [
+          "Memoria interna",
+          "5 tratamientos individuales, hasta 3 horas por tratamiento"
+        ],
+        [
+          "Tarjeta SD",
+          "Memoria externa; los datos se copian de la memoria interna a la tarjeta"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas, peso y resistencia",
+      "filas": [
+        [
+          "Medidas",
+          "260 mm (ancho) × 256 mm (largo) × 69,5 mm (alto)"
+        ],
+        [
+          "Peso",
+          "2,4 kg, incluidos el paquete de batería y los parches"
+        ],
+        [
+          "Sellado",
+          "IEC 60529: IP55"
+        ],
+        [
+          "Caídas",
+          "Soporta caídas de 1,2 m sobre borde, esquina o superficie"
+        ],
+        [
+          "Vibración",
+          "Cumple MIL-STD-810G, en operación y detenido"
+        ],
+        [
+          "Compatibilidad electromagnética",
+          "IEC 61000-4-2:2008 e IEC 60601-1-2"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de funcionamiento",
+          "0 a 50 °C"
+        ],
+        [
+          "Humedad de funcionamiento",
+          "5 a 95 %, sin condensación"
+        ],
+        [
+          "Temperatura de almacenaje",
+          "0 a 50 °C"
+        ],
+        [
+          "Temperatura de transporte",
+          "-20 a 60 °C"
+        ],
+        [
+          "Altitud",
+          "0 a 15 000 pies, en operación y almacenamiento"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "La batería es desechable, no recargable: hay que preverla como repuesto en el costo de vida del equipo.",
+    "Los parches tienen vencimiento (36 meses los de adulto, 30 los pediátricos). Confirmar la fecha de fabricación de los que se entregan.",
+    "Confirmar con el proveedor si se entrega con estuche de transporte y si incluye parches pediátricos dedicados o solo los combinados."
+  ]
+}

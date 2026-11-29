@@ -1,0 +1,157 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo, debajo de la identificación, y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF: no hay que tocar código para cargar un equipo nuevo, basta con dejar aquí su archivo. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "cu-medical-hd1",
+  "titulo": "Desfibrilador con monitor y paletas externas CU Medical CU-HD1",
+  "resumen": "Desfibrilador bifásico con monitor a color, modo manual y DEA, marcapaso transcutáneo, ECG, SpO2 y presión no invasiva.",
+  "fuente": "capítulo 13 «Product Specifications» del manual de usuario LiFEGAIN CU-HD1 de CU Medical Systems, Inc., páginas 163 a 178",
+  "secciones": [
+    {
+      "titulo": "Desfibrilación",
+      "filas": [
+        ["Modos de operación", "Semiautomático (DEA) y manual, con descarga sincronizada y asincrónica"],
+        ["Onda de salida", "Bifásica exponencial truncada (e-cube), ajustada a la impedancia del paciente"],
+        ["Entrega de la descarga", "Paletas externas, paletas internas o parches desechables"],
+        ["Rango de impedancia", "25 a 175 Ω"],
+        ["Energías seleccionables", "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 30, 50, 70, 100, 120, 150, 170 y 200 J"],
+        ["Exactitud de la energía", "±1 J de 1 a 4 J · ±2 J de 5 a 10 J · ±3 J de 15 a 20 J · ±15 % de 30 a 200 J"],
+        ["Selección de energía", "Perilla giratoria"],
+        ["Tiempo de carga a 200 J", "Menos de 7 s con la batería cargada; menos de 6 s con el módulo de alimentación CA"]
+      ],
+      "nota": "La exactitud está verificada por el fabricante para impedancias de carga de 25 a 175 Ω."
+    },
+    {
+      "titulo": "Modo DEA",
+      "filas": [
+        ["Energía", "200 J, fija"],
+        ["Tiempo de carga", "Menos de 7 s"],
+        ["Guía al operador", "Instrucciones por texto y por voz, paso a paso"],
+        ["Controles", "Analizar, detener análisis, descarga, RCP 30:2 o 15:2, iniciar y detener RCP"],
+        ["Ritmos que indican descarga", "Fibrilación ventricular y taquicardia ventricular rápida de 150 lpm o más"],
+        ["Norma del algoritmo", "Cumple la guía AHA 2005"]
+      ]
+    },
+    {
+      "titulo": "Desempeño del algoritmo de análisis",
+      "filas": [
+        ["Fibrilación ventricular gruesa", "Sensibilidad 97,26 % (meta > 90 %)"],
+        ["Taquicardia ventricular rápida", "Sensibilidad 81,02 % (meta > 75 %)"],
+        ["Ritmo sinusal normal", "Especificidad 100 % (meta > 99 %)"],
+        ["FA, bradicardia sinusal, TSV, bloqueo, ritmo idioventricular y extrasístoles", "Especificidad 99,54 % (meta > 95 %)"],
+        ["Asistolia", "Especificidad 96,21 % (meta > 95 %)"]
+      ],
+      "nota": "Resultados declarados por el fabricante sobre la base de datos de ritmos de ECG del capítulo 13 del manual."
+    },
+    {
+      "titulo": "Marcapaso transcutáneo",
+      "filas": [
+        ["Tipo", "Estimulación no invasiva"],
+        ["Onda de energía", "Rectangular monofásica"],
+        ["Modos", "A demanda y fijo"],
+        ["Corriente", "5 a 200 mA (±5 mA)"],
+        ["Ancho de pulso", "20 ms (±10 %)"],
+        ["Frecuencia", "30 a 180 ppm (±1,5 %)"],
+        ["Rango de impedancia", "25 a 175 Ω"]
+      ]
+    },
+    {
+      "titulo": "Monitoreo de ECG",
+      "filas": [
+        ["Derivaciones", "3, 5 y 12 derivaciones"],
+        ["Frecuencia cardiaca", "30 a 300 lpm (exactitud ±3 lpm)"],
+        ["Rango de alarma de frecuencia", "30 a 300 lpm"],
+        ["Sensibilidad", "5, 10 y 20 mm/mV · automático de 0,3 a 5,5 mV"],
+        ["Respuesta de frecuencia", "Emergencia 1 a 30 Hz · monitoreo 0,5 a 40 Hz · diagnóstico 0,05 a 150 Hz (-3 dB)"],
+        ["Filtro de red", "Notch de 50 y 60 Hz"],
+        ["Aislamiento del paciente", "Tipo CF, a prueba de desfibrilación"],
+        ["Cable suelto", "Detecta la desconexión del cable de ECG del paciente o del equipo"]
+      ]
+    },
+    {
+      "titulo": "Oximetría de pulso (SpO2)",
+      "filas": [
+        ["Rango de medición", "1 a 100 %, resolución 1 %"],
+        ["Exactitud", "±3 dígitos entre 80 y 100 %"],
+        ["Frecuencia de pulso", "20 a 250 lpm (±3 lpm)"],
+        ["Perfusión", "0,2 %"],
+        ["Rango de alarma", "1 a 100 %"],
+        ["Actualización de la lectura", "6 s"],
+        ["Sensor", "Nellcor DS100A · 660 nm (rojo) y 890 nm (infrarrojo) · consumo 15 mW o menos"]
+      ]
+    },
+    {
+      "titulo": "Presión no invasiva (NIBP)",
+      "filas": [
+        ["Pacientes", "Adulto, pediátrico y neonato"],
+        ["Método", "Oscilométrico"],
+        ["Modos", "Manual y automático, con intervalos de 1, 3, 5, 10, 15, 30, 60 y 120 minutos"],
+        ["Rango de sistólica", "Adulto 40 a 260 mmHg · pediátrico 40 a 160 mmHg · neonato 20 a 130 mmHg"],
+        ["Rango de diastólica", "Adulto 20 a 200 mmHg · pediátrico 20 a 120 mmHg · neonato 20 a 100 mmHg"],
+        ["Error de presión", "3 mmHg"],
+        ["Límite de sobrepresión", "Adulto y pediátrico 300 mmHg · neonato 150 mmHg"],
+        ["Brazaletes", "Adulto 23 a 33 cm · niño 12 a 19 cm · infante 8 a 13 cm"],
+        ["Manguera", "Poliuretano, 3 m aproximadamente"]
+      ]
+    },
+    {
+      "titulo": "Pantalla",
+      "filas": [
+        ["Tipo", "TFT LCD con retroiluminación"],
+        ["Área visible", "152,4 mm (ancho) × 91,44 mm (alto)"],
+        ["Resolución", "800 × 480 × 3 (RGB) píxeles"],
+        ["Paso de punto", "0,0635 mm (ancho) × 0,1905 mm (alto)"],
+        ["Vida útil de la retroiluminación", "20 000 horas"],
+        ["ECG en pantalla", "6 s"]
+      ]
+    },
+    {
+      "titulo": "Impresora térmica incorporada",
+      "filas": [
+        ["Método de impresión", "Térmica de línea"],
+        ["Resolución", "203 × 406 dpi"],
+        ["Ancho de impresión", "48 mm"],
+        ["Velocidad", "25 mm/s"],
+        ["Avance del papel", "62,5 mm/s aproximadamente"],
+        ["Papel", "Rollo de 58 mm de ancho, diámetro mínimo 40 mm"],
+        ["Temperatura de operación", "5 a 40 °C, humedad de 30 a 85 % sin condensación"]
+      ]
+    },
+    {
+      "titulo": "Almacenamiento y comunicación",
+      "filas": [
+        ["Memoria interna", "1200 mediciones de presión · 120 h de tendencias · 60 alarmas · 120 s de onda congelada"],
+        ["Tarjeta SD de 1 GB", "Más de 192 h de eventos y ECG, o más de 8 h con eventos, ECG y voz"],
+        ["Bluetooth", "Versión 1.2, módulo Parani-ESD210 · 2,402 a 2,480 GHz · alcance de hasta 30 m en espacio abierto"],
+        ["Impresión del ECG", "Directa desde el equipo o enviando los datos por Bluetooth"]
+      ]
+    },
+    {
+      "titulo": "Batería y alimentación",
+      "filas": [
+        ["Tipo de batería", "Litio-polímero"],
+        ["Salida", "14,8 V CC · 3100 mAh"],
+        ["Autonomía", "100 descargas a 150 J o al menos 4 h de monitoreo a 25 °C"],
+        ["Tiempo de carga", "5 horas aproximadamente"],
+        ["Alimentación de red", "100 a 240 V~, 50 a 60 Hz"],
+        ["Salidas del módulo CA", "18 V CC 5 A y 12 V CC 0,5 A"]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        ["Medidas con paletas", "326 mm (ancho) × 253 mm (prof.) × 358 mm (alto)"],
+        ["Peso del equipo", "4,7 kg o menos"],
+        ["Peso con paletas, cables, papel y memoria", "8,2 kg o menos"],
+        ["Peso de las paletas con cables", "1,2 kg o menos"],
+        ["Peso de la batería", "0,5 kg"],
+        ["Peso del módulo de alimentación CA", "0,7 kg"]
+      ],
+      "nota": "Las medidas incluyen las paletas puestas en el equipo."
+    }
+  ],
+  "revisar": [
+    "La hoja de cálculo publica como característica «Energía hasta 360 J». El manual del fabricante declara 200 J como energía máxima, tanto en modo manual como en DEA. Hay que corregir esa característica en la hoja «Sinergia - Venta» antes de que salga en una cotización o en una oferta.",
+    "El capítulo 13 declara el rango de temperatura de la impresora, de la batería, del módulo de alimentación y del Bluetooth, pero no el del equipo completo. Confirmarlo con el fabricante antes de usarlo en una ficha para licitación.",
+    "Confirmar con el proveedor qué entra en la configuración que vendemos: paletas pediátricas, sensor de SpO2, juego de brazaletes y cable de ECG de 3 o de 5 derivaciones. Por eso esta ficha no declara accesorios estándar.",
+    "El manual es de la marca LiFEGAIN, que es la marca comercial de CU Medical Systems para esta línea. La página lo publica como CU Medical CU-HD1."
+  ]
+}

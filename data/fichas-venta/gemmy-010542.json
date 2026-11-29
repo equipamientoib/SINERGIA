@@ -1,0 +1,77 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "gemmy-010542",
+  "titulo": "Centrífuga de microhematocrito Gemmy KHT-410E",
+  "resumen": "Centrífuga de microhematocrito de velocidad fija con rotor de 24 capilares, temporizador digital y lector incluido.",
+  "fuente": "catálogo del fabricante Gemmy, hoja «Centrífuga de Micro Hematocrito», versión en español",
+  "secciones": [
+    {
+      "titulo": "Desempeño",
+      "filas": [
+        [
+          "Velocidad",
+          "12 000 rpm, fija (control ±10 %)"
+        ],
+        [
+          "Fuerza centrífuga máxima",
+          "14 490 × g a 12 000 rpm"
+        ],
+        [
+          "Rotor",
+          "F-2415 con tapa, más lector de hematocrito"
+        ],
+        [
+          "Capilares",
+          "Diámetro interior 1,1 a 1,2 mm · pared 2 mm ±0,2 mm · largo 75 mm"
+        ],
+        [
+          "Freno",
+          "Manual"
+        ],
+        [
+          "Temporizador",
+          "LED de hasta 99 minutos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad",
+      "filas": [
+        [
+          "Tapa",
+          "Pestillo de seguridad con apagado automático al abrirla"
+        ],
+        [
+          "Compatibilidad electromagnética",
+          "Cumple EN 60601-1-2"
+        ],
+        [
+          "Filtro EMI",
+          "Conforme a la directiva 89/336/CEE"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas",
+      "filas": [
+        [
+          "Medidas generales",
+          "250 mm (ancho) × 295 mm (prof.) × 235 mm (alto)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Calidad",
+      "filas": [
+        [
+          "Certificaciones del fabricante",
+          "ISO 9001, ISO 13485, marcado CE, GMP y FDA"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El catálogo declara el rotor estándar F-2415; confirmar con el proveedor cuántos capilares entrega ese rotor en la configuración que se vende.",
+    "La página publica «24 capilares»; el catálogo no lo dice en esta hoja. Confirmarlo antes de que salga en una oferta."
+  ]
+}

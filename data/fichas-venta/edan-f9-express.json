@@ -1,0 +1,219 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-f9-express",
+  "titulo": "Monitor fetal-materno Edan F9 Express",
+  "resumen": "Monitor fetal gemelar de 12 pulgadas con ultrasonido, TOCO, ECG fetal directo y parámetros maternos de ECG, presión no invasiva, SpO2 y temperatura.",
+  "fuente": "manual del usuario del monitor fetal y maternal Edan F9 / F9 Express, apéndice 1 «Especificaciones del producto», versión en español",
+  "secciones": [
+    {
+      "titulo": "Ultrasonido (frecuencia cardiaca fetal)",
+      "filas": [
+        [
+          "Técnica",
+          "Doppler de pulso ultrasónico con autocorrelación"
+        ],
+        [
+          "Frecuencia de ultrasonido",
+          "1,0 MHz ±10 %"
+        ],
+        [
+          "Tasa de repetición del pulso",
+          "2 kHz"
+        ],
+        [
+          "Duración del pulso",
+          "92 µs"
+        ],
+        [
+          "Rango de medición (FHR)",
+          "50 a 240 lpm"
+        ],
+        [
+          "Resolución",
+          "1 lpm"
+        ],
+        [
+          "Exactitud",
+          "±1 lpm"
+        ],
+        [
+          "Intensidad de salida",
+          "p- menor a 1 MPa · Iob menor a 10 mW/cm² · Ispta menor a 100 mW/cm²"
+        ],
+        [
+          "Calentamiento del transductor",
+          "Menos de 5 °C durante el uso"
+        ]
+      ]
+    },
+    {
+      "titulo": "ECG fetal directo (DECG) y TOCO",
+      "filas": [
+        [
+          "Técnica DECG",
+          "Detección pico a pico"
+        ],
+        [
+          "Rango DFHR",
+          "30 a 240 lpm · resolución 1 lpm · exactitud ±1 lpm"
+        ],
+        [
+          "Impedancia de entrada",
+          "Mayor a 10 MΩ en diferencial y 20 MΩ en modo común"
+        ],
+        [
+          "Rechazo de modo común",
+          "Mayor a 110 dB"
+        ],
+        [
+          "Ruido",
+          "Menor a 4 µVp"
+        ],
+        [
+          "Rango TOCO",
+          "0 a 100 %, resolución 1 %, error no lineal ±10 %"
+        ]
+      ]
+    },
+    {
+      "titulo": "Parámetros maternos",
+      "filas": [
+        [
+          "SpO2, rango",
+          "50 a 100 %, resolución 1 %"
+        ],
+        [
+          "SpO2, exactitud",
+          "±2 % entre 90 y 100 % · ±4 % entre 70 y 90 %"
+        ],
+        [
+          "Frecuencia de pulso",
+          "30 a 240 lpm, exactitud ±2 lpm"
+        ],
+        [
+          "Presión sistólica",
+          "40 a 270 mmHg"
+        ],
+        [
+          "Presión diastólica",
+          "10 a 215 mmHg"
+        ],
+        [
+          "Presión media",
+          "20 a 235 mmHg"
+        ],
+        [
+          "Exactitud de presión",
+          "Desviación media ±5 mmHg · desviación estándar 8 mmHg"
+        ],
+        [
+          "Tiempo de medición de presión",
+          "120 segundos o menos"
+        ],
+        [
+          "Protección de sobrepresión",
+          "Software 297 mmHg · hardware 325 ±10 mmHg"
+        ],
+        [
+          "Temperatura",
+          "1 canal, de 0 a +50,0 °C, exactitud ±0,2 °C entre 0 y 25 °C"
+        ],
+        [
+          "Respuesta de frecuencia cardiaca",
+          "7 a 8 segundos (promedio 7,5 s)"
+        ],
+        [
+          "Norma de arritmias",
+          "ANSI/AAMI EC13-2002, apartado 4.1.2.1 e)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Monitor y alimentación",
+      "filas": [
+        [
+          "Medidas",
+          "347 mm (prof.) × 330 mm (ancho) × 126 mm (alto)"
+        ],
+        [
+          "Peso",
+          "6,3 kg aproximadamente"
+        ],
+        [
+          "Alimentación",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Potencia de entrada",
+          "110 VA"
+        ],
+        [
+          "Batería",
+          "14,8 V / 4400 mAh"
+        ]
+      ]
+    },
+    {
+      "titulo": "Transductores y cables",
+      "filas": [
+        [
+          "Transductor de ultrasonido",
+          "190 g · 88 × 35 mm · cable de 2,5 m"
+        ],
+        [
+          "Transductor TOCO",
+          "180 g · 88 × 35 mm · cable de 2,5 m"
+        ],
+        [
+          "Marcador de eventos remoto",
+          "56 g · cable de 2,5 m"
+        ],
+        [
+          "Cable de ECG",
+          "213 g · 3 m"
+        ],
+        [
+          "Cable de SpO2",
+          "68 g · 2,4 m"
+        ],
+        [
+          "Cable de presión no invasiva",
+          "194 g · 3,3 m"
+        ],
+        [
+          "Cable de temperatura",
+          "55 g · 3 m"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de trabajo",
+          "+5 a +40 °C"
+        ],
+        [
+          "Humedad de trabajo",
+          "25 a 80 %, sin condensación"
+        ],
+        [
+          "Presión atmosférica de trabajo",
+          "860 a 1060 hPa"
+        ],
+        [
+          "Temperatura de almacenamiento",
+          "-20 a +55 °C"
+        ],
+        [
+          "Humedad de almacenamiento",
+          "25 a 93 %, sin condensación"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Las especificaciones del apéndice valen para los transductores con cable. Si se cotiza la versión inalámbrica, pedir a Edan los datos de esos transductores.",
+    "Confirmar con el proveedor cuántos transductores de ultrasonido entran en el precio: el monitoreo gemelar necesita dos."
+  ]
+}

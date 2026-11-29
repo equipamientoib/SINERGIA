@@ -1,0 +1,150 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "david-hkn-93a",
+  "titulo": "Cuna de calor radiante Ningbo David HKN-93A",
+  "resumen": "Servocuna térmica con control por microcomputadora, fototerapia, temporizador APGAR y equipamiento de reanimación, para sala de partos y neonatología.",
+  "fuente": "catálogo original del fabricante Ningbo David, hoja de la serie HKN-93, versión en español",
+  "secciones": [
+    {
+      "titulo": "Control de temperatura",
+      "filas": [
+        [
+          "Modos",
+          "Precalentamiento, manual y modo bebé, controlados por microcomputadora"
+        ],
+        [
+          "Rango en modo bebé",
+          "34 a 38 °C"
+        ],
+        [
+          "Rango visualizado de temperatura de piel",
+          "5 a 65 °C"
+        ],
+        [
+          "Precisión del sensor de piel",
+          "±0,2 °C"
+        ],
+        [
+          "Uniformidad de temperatura del colchón",
+          "2 °C o menos"
+        ],
+        [
+          "Visualización",
+          "La temperatura ajustada y la del bebé se ven por separado"
+        ]
+      ]
+    },
+    {
+      "titulo": "Fototerapia",
+      "filas": [
+        [
+          "Radiación total Ebi por superficie efectiva",
+          "0,66 mW/cm² o más"
+        ],
+        [
+          "Valor medio de radiación de bilirrubina sobre el colchón",
+          "0,58 mW/cm² o más"
+        ],
+        [
+          "Uniformidad de la radiación de bilirrubina",
+          "Mayor a 0,4"
+        ]
+      ]
+    },
+    {
+      "titulo": "Posiciones y mando",
+      "filas": [
+        [
+          "Ángulo del módulo calentador",
+          "0°, 30°, 60° y 90°, en dos sentidos"
+        ],
+        [
+          "Inclinación de la cuna",
+          "±12°"
+        ],
+        [
+          "Paneles de la cuna",
+          "Se doblan hacia afuera o se desmontan"
+        ],
+        [
+          "Temporizador APGAR",
+          "Alarma audible y visible a 50 s - 1 min, 4 min 50 s - 5 min y 9 min 50 s - 10 min"
+        ],
+        [
+          "Salida de datos",
+          "Conector RS-232"
+        ],
+        [
+          "Iluminación",
+          "Fuente de luz para procedimientos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Alarmas",
+      "filas": [
+        [
+          "Tipos",
+          "Sobretemperatura, desviación, falla de sensor, falla de energía, configuración y chequeo, entre otras"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación",
+          "220 V~ 60 Hz o 110 a 120 V~ 50/60 Hz"
+        ],
+        [
+          "Potencia",
+          "750 VA"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura ambiente",
+          "18 a 30 °C"
+        ],
+        [
+          "Velocidad del aire del ambiente",
+          "Menor a 0,3 m/s"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "1270 × 810 × 1120 mm"
+        ],
+        [
+          "Peso bruto",
+          "142 kg"
+        ],
+        [
+          "Embalaje",
+          "La unidad completa va en una caja de cartón"
+        ]
+      ]
+    }
+  ],
+  "incluye": [
+    "Módulo calentador, cuna, columna principal y plataforma móvil",
+    "Control, soporte I.V. y bandeja",
+    "Unidad de fototerapia",
+    "Bolsa de resucitación respiratoria",
+    "Unidad de inmovilización de la cabeza del bebé",
+    "Sistema de suministro de oxígeno con regulador",
+    "Succionador de baja presión"
+  ],
+  "revisar": [
+    "Configuración opcional del catálogo, que no entra en el precio salvo que se cotice: sensor de temperatura de piel, ajuste de altura (pedestal VHA), sistema de báscula, SpO2, cajón, cascos, soporte para monitor y unidad de reanimación Venturi.",
+    "La página ofrece como opciones la lámpara UV, el elevador eléctrico y la balanza. Confirmar con el proveedor cuáles están disponibles y a qué precio.",
+    "Confirmar que se despacha la versión de 220 V."
+  ]
+}

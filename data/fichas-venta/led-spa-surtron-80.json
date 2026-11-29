@@ -1,0 +1,131 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "led-spa-surtron-80",
+  "titulo": "Electrobisturí de radiofrecuencia LED SpA Surtron 80",
+  "resumen": "Electrobisturí de radiofrecuencia de 80 W en formato compacto, con corte, mezcla, coagulación forzada, coagulación suave y bipolar.",
+  "fuente": "catálogo del fabricante LED SpA «Surtron 80 / 120 / 160», columna del modelo 80, versión en español",
+  "secciones": [
+    {
+      "titulo": "Potencia de salida por modo",
+      "filas": [
+        [
+          "Corte puro (CUT)",
+          "80 W a 250 Ω"
+        ],
+        [
+          "Corte-coagulado (BLEND)",
+          "60 W a 200 Ω"
+        ],
+        [
+          "Coagulación forzada (FORCED COAG)",
+          "50 W a 150 Ω"
+        ],
+        [
+          "Coagulación suave (SOFT COAG)",
+          "40 W a 100 Ω"
+        ],
+        [
+          "Coagulación bipolar",
+          "30 W a 100 Ω"
+        ],
+        [
+          "Frecuencia de trabajo",
+          "600 kHz"
+        ]
+      ]
+    },
+    {
+      "titulo": "Datos eléctricos",
+      "filas": [
+        [
+          "Alimentación seleccionable",
+          "115 a 230 V~"
+        ],
+        [
+          "Frecuencia de red",
+          "50 a 60 Hz"
+        ],
+        [
+          "Potencia máxima absorbida",
+          "230 VA"
+        ],
+        [
+          "Circuito del paciente",
+          "Tipo F"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas (ancho × alto × prof.)",
+          "254 × 104 × 288 mm"
+        ],
+        [
+          "Peso",
+          "5 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Prestaciones",
+      "filas": [
+        [
+          "Cirugía mínimamente invasiva",
+          "Admitida"
+        ],
+        [
+          "Pinzas bipolares",
+          "Admitidas"
+        ],
+        [
+          "Electrodos neutros con abertura",
+          "Admitidos"
+        ],
+        [
+          "Memoria",
+          "Guarda las últimas configuraciones usadas"
+        ],
+        [
+          "Activación",
+          "Por pedal o por mango"
+        ],
+        [
+          "Lectura de potencia",
+          "Digital, con regulación digital"
+        ],
+        [
+          "Aviso sonoro",
+          "Intensidad regulable"
+        ]
+      ]
+    },
+    {
+      "titulo": "Normas y clasificación",
+      "filas": [
+        [
+          "Normas",
+          "EN 60601-1, EN 60601-1-2 y EN 60601-2-2"
+        ],
+        [
+          "Clasificación eléctrica",
+          "Clase I, parte aplicada tipo CF"
+        ],
+        [
+          "Directiva de dispositivos médicos",
+          "93/42/CE, clase II b"
+        ],
+        [
+          "Controles del equipo",
+          "Control del circuito placa-paciente (OC), control de la potencia emitida y autochequeo"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El equipo acepta 115 y 230 V. Confirmar que se configura en 230 V, que es la red del Perú.",
+    "El mismo catálogo cubre los modelos 80, 120 y 160. Verificar que lo cotizado es el 80 W (código 10100.101).",
+    "El código de referencia 10100.101 es el del fabricante; confirmarlo en la orden de compra."
+  ]
+}

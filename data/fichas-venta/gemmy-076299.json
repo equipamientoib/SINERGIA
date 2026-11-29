@@ -1,0 +1,102 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "gemmy-076299",
+  "titulo": "Centrífuga universal automática de 24 tubos Gemmy PLC-024",
+  "resumen": "Centrífuga universal de mesa con rotor oscilante de 24 tubos, velocidad regulable hasta 3500 rpm, freno y apagado de seguridad.",
+  "fuente": "catálogo del fabricante Gemmy, hoja «Centrífuga Universal» (PLC-012 / PLC-024), versión en español",
+  "secciones": [
+    {
+      "titulo": "Capacidad y desempeño",
+      "filas": [
+        [
+          "Rotor estándar",
+          "H-2415, para 24 tubos de 10 o 15 mL"
+        ],
+        [
+          "Velocidad",
+          "0 a 3500 rpm, regulable con perilla"
+        ],
+        [
+          "Fuerza centrífuga máxima",
+          "2260 × g"
+        ],
+        [
+          "Tubo recomendado",
+          "16 × 100 mm o 17 × 120 mm"
+        ],
+        [
+          "Motor",
+          "250 W"
+        ],
+        [
+          "Temporizador",
+          "LED digital de hasta 99 minutos"
+        ],
+        [
+          "Indicador de velocidad",
+          "Tacómetro de dial"
+        ],
+        [
+          "Freno",
+          "Sí"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad",
+      "filas": [
+        [
+          "Pestillo de seguridad",
+          "Sí"
+        ],
+        [
+          "Apagado de seguridad",
+          "Corta al abrirse la tapa con el rotor girando e impide arrancar durante la carga"
+        ],
+        [
+          "Compatibilidad electromagnética",
+          "Cumple IEC 60601-1-2"
+        ],
+        [
+          "Filtro EMI",
+          "Conforme a la directiva 89/336/CEE"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas",
+      "filas": [
+        [
+          "Medidas",
+          "450 mm (ancho) × 440 mm (prof.) × 410 mm (alto)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Calidad",
+      "filas": [
+        [
+          "Certificaciones del fabricante",
+          "ISO, marcado CE, GMP y FDA"
+        ]
+      ]
+    },
+    {
+      "titulo": "Operación",
+      "filas": [
+        [
+          "Cambio de rotor",
+          "Rápido, con la llave hexagonal que viene con el equipo"
+        ],
+        [
+          "Rotores compatibles",
+          "Varios, para procesar tubos de distintos tamaños"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El rotor H-2415 es el que corresponde al PLC-024 por su tamaño. Confirmar con el proveedor qué rotor entra en la unidad que se vende.",
+    "Otros rotores del catálogo alcanzan más rpm, pero no entran en este equipo. No ofrecer velocidades por encima de 3500 rpm."
+  ]
+}

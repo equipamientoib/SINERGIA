@@ -1,0 +1,105 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "boeco-010664",
+  "titulo": "Microscopio estereoscópico binocular Boeco BTB-3C",
+  "resumen": "Estereomicroscopio binocular de 2x y 4x con iluminación transmitida e incidente, para observación en 3D y disección.",
+  "fuente": "catálogo Boeco «Instrumentos ópticos», página 70, versión en español",
+  "secciones": [
+    {
+      "titulo": "Óptica",
+      "filas": [
+        [
+          "Cabezal",
+          "Binocular inclinado a 45°"
+        ],
+        [
+          "Distancia interpupilar",
+          "55 a 75 mm"
+        ],
+        [
+          "Ajuste dióptrico del ocular",
+          "±5 dioptrías"
+        ],
+        [
+          "Distancia de trabajo",
+          "57 mm"
+        ],
+        [
+          "Oculares",
+          "WF 20x"
+        ],
+        [
+          "Objetivos",
+          "2x y 4x en revólver"
+        ]
+      ]
+    },
+    {
+      "titulo": "Iluminación",
+      "filas": [
+        [
+          "Selector",
+          "Dos formas de iluminación, superior e inferior"
+        ],
+        [
+          "Luz transmitida",
+          "Halógena de 12 V / 15 W"
+        ],
+        [
+          "Luz incidente",
+          "Tungsteno de 12 V / 10 W"
+        ]
+      ]
+    },
+    {
+      "titulo": "Platina y base",
+      "filas": [
+        [
+          "Platina",
+          "Vidrio esmerilado y placa reversible blanco y negro"
+        ],
+        [
+          "Base",
+          "300 × 225 mm, con patas de goma antideslizantes"
+        ]
+      ]
+    },
+    {
+      "titulo": "Medidas y peso",
+      "filas": [
+        [
+          "Medidas",
+          "300 mm (ancho) × 225 mm (prof.) × 300 mm (alto)"
+        ],
+        [
+          "Peso neto",
+          "4,80 kg"
+        ],
+        [
+          "Peso bruto con embalaje",
+          "6,40 kg"
+        ]
+      ]
+    },
+    {
+      "titulo": "Versiones y opcionales",
+      "filas": [
+        [
+          "Código 3200.000",
+          "BTB-3C de 220 V"
+        ],
+        [
+          "Código 3200.001",
+          "BTB-3C de 110 V"
+        ],
+        [
+          "Opcional 3200.020",
+          "Ocular de campo ancho WF 20x"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "Confirmar con el proveedor si el equipo se entrega en 220 V (código 3200.000), que es la versión que corresponde al Perú."
+  ]
+}

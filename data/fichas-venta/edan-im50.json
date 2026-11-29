@@ -1,0 +1,265 @@
+{
+  "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
+  "id": "edan-im50",
+  "titulo": "Monitor de signos vitales Edan iM50",
+  "resumen": "Monitor multiparámetro de 8,4 pulgadas con pantalla táctil, impresora térmica incorporada y batería recargable.",
+  "fuente": "manual del usuario del monitor para el paciente Edan (serie iM50/iM60/iM70/iM80), apéndice A «Especificaciones del producto», versión en español",
+  "secciones": [
+    {
+      "titulo": "Pantalla, medidas y peso",
+      "filas": [
+        [
+          "Pantalla",
+          "TFT a color de 8,4 pulgadas, táctil"
+        ],
+        [
+          "Resolución",
+          "800 × 600"
+        ],
+        [
+          "Ondas en pantalla",
+          "Hasta 11"
+        ],
+        [
+          "Indicadores",
+          "Un LED de energía, dos de alarma y uno de carga"
+        ],
+        [
+          "Medidas",
+          "261 mm (ancho) × 215 mm (alto) × 198 mm (prof.)"
+        ],
+        [
+          "Peso",
+          "Menos de 3,6 kg en configuración estándar, sin batería"
+        ]
+      ]
+    },
+    {
+      "titulo": "Batería",
+      "filas": [
+        [
+          "Capacidad",
+          "2500 mAh"
+        ],
+        [
+          "Autonomía",
+          "3,5 horas o más"
+        ],
+        [
+          "Tiempo de carga",
+          "3,5 horas o menos"
+        ],
+        [
+          "Consumo",
+          "1,0 a 0,5 A · fusible T3,15 AH 250 V"
+        ]
+      ]
+    },
+    {
+      "titulo": "ECG y respiración",
+      "filas": [
+        [
+          "Normas",
+          "IEC 60601-2-25:2011, IEC 60601-2-27:2011 e IEC/EN 60601-2-51:2003"
+        ],
+        [
+          "Derivaciones",
+          "3 (I, II, III), 5 (I, II, III, aVR, aVL, aVF, V) y 12 derivaciones"
+        ],
+        [
+          "Nomenclatura",
+          "AHA e IEC"
+        ],
+        [
+          "Ancho de banda",
+          "Diagnóstico 0,05 a 100 Hz · monitoreo 0,5 a 40 Hz · cirugía 1 a 20 Hz"
+        ],
+        [
+          "Sincronización con desfibrilador",
+          "Pulso cuadrado, retardo máximo de 35 ms, amplitud de onda R mínima 0,3 mV"
+        ],
+        [
+          "Respiración",
+          "Por impedancia entre RA-LL o RA-LA, derivación I o II"
+        ],
+        [
+          "Rango de frecuencia respiratoria",
+          "Adulto 0 a 120 rpm · neonato y pediátrico 0 a 150 rpm"
+        ],
+        [
+          "Exactitud respiratoria",
+          "±2 rpm de 6 rpm en adelante"
+        ],
+        [
+          "Alarma de apnea",
+          "De 10 a 40 segundos, con 20 s por omisión"
+        ]
+      ]
+    },
+    {
+      "titulo": "Presión no invasiva (módulo Edan)",
+      "filas": [
+        [
+          "Normas",
+          "IEC 80601-2-30:2009, EN 1060-1 y EN 1060-3"
+        ],
+        [
+          "Técnica",
+          "Oscilometría"
+        ],
+        [
+          "Modos",
+          "Manual, automático y continuo"
+        ],
+        [
+          "Intervalos en modo automático",
+          "1, 2, 3, 4, 5, 10, 15, 30, 60, 90, 120, 240 y 480 minutos"
+        ],
+        [
+          "Rango en adulto",
+          "Sistólica 40 a 270 mmHg · diastólica 10 a 215 mmHg · media 20 a 235 mmHg"
+        ],
+        [
+          "Rango en pediátrico",
+          "Sistólica 40 a 230 mmHg · diastólica 10 a 180 mmHg · media 20 a 195 mmHg"
+        ],
+        [
+          "Rango en neonato",
+          "Sistólica 40 a 135 mmHg · diastólica 10 a 100 mmHg · media 20 a 110 mmHg"
+        ],
+        [
+          "Exactitud",
+          "Error medio ±5 mmHg · desviación típica 8 mmHg"
+        ],
+        [
+          "Presión del brazalete",
+          "0 a 300 mmHg, resolución 1 mmHg"
+        ],
+        [
+          "Protección de sobrepresión",
+          "Adulto 297 ±3 mmHg · pediátrico 245 ±3 mmHg · neonato 147 ±3 mmHg"
+        ],
+        [
+          "Tiempo máximo de medición",
+          "120 s en adulto y pediátrico · 90 s en neonato"
+        ],
+        [
+          "Frecuencia de pulso",
+          "40 a 240 ppm, exactitud ±3 ppm o 3,5 %"
+        ]
+      ]
+    },
+    {
+      "titulo": "Impresora y almacenamiento",
+      "filas": [
+        [
+          "Ancho de impresión",
+          "48 mm"
+        ],
+        [
+          "Velocidad del papel",
+          "12,5 · 25 · 50 mm/s"
+        ],
+        [
+          "Trazados",
+          "3"
+        ],
+        [
+          "Tendencias",
+          "1 hora con resolución de 1 segundo y 120 horas con resolución de 1 minuto"
+        ],
+        [
+          "Eventos de alarma",
+          "Hasta 200 conjuntos"
+        ],
+        [
+          "Mediciones de presión no invasiva",
+          "1200 conjuntos"
+        ],
+        [
+          "Eventos de arritmia",
+          "Hasta 200 conjuntos"
+        ],
+        [
+          "Informes de 12 derivaciones",
+          "Hasta 50 conjuntos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso",
+      "filas": [
+        [
+          "Temperatura de funcionamiento",
+          "0 a +40 °C"
+        ],
+        [
+          "Temperatura de transporte y almacenamiento",
+          "-20 a +55 °C"
+        ],
+        [
+          "Humedad",
+          "15 a 95 %, sin condensación"
+        ],
+        [
+          "Presión de funcionamiento",
+          "86 a 106 kPa"
+        ],
+        [
+          "Presión de transporte y almacenamiento",
+          "70 a 106 kPa"
+        ],
+        [
+          "Alimentación",
+          "100 a 240 V~, 50/60 Hz"
+        ]
+      ]
+    },
+    {
+      "titulo": "Clasificación y normas",
+      "filas": [
+        [
+          "Protección antielectrochoque",
+          "Equipo clase I con fuente de alimentación interna"
+        ],
+        [
+          "Partes aplicadas tipo CF",
+          "ECG (RESP), temperatura, presión invasiva y gasto cardiaco"
+        ],
+        [
+          "Partes aplicadas tipo BF",
+          "SpO2, presión no invasiva, CO₂ y gases anestésicos"
+        ],
+        [
+          "Protección contra infiltración",
+          "IPX1"
+        ],
+        [
+          "Funcionamiento",
+          "Continuo"
+        ],
+        [
+          "Normas",
+          "IEC 60601-1:2005, EN 60601-1:2006, IEC/EN 60601-1-2:2007 e IEC 60601-2-49:2011"
+        ]
+      ]
+    },
+    {
+      "titulo": "Conectividad",
+      "filas": [
+        [
+          "WiFi",
+          "No disponible en este modelo"
+        ],
+        [
+          "Conexión a central",
+          "Compatible con el sistema MFM-CMS de Edan"
+        ]
+      ]
+    }
+  ],
+  "revisar": [
+    "El manual del que salen estos datos lleva la marca «EDAN CONFIDENTIAL». Los valores son los de catálogo del fabricante, pero conviene confirmarlos contra la hoja pública de Edan antes de usar esta ficha fuera de la empresa.",
+    "La página publica este equipo con impresora térmica incorporada: confirmar que la configuración cotizada la trae."
+  ]
+}
