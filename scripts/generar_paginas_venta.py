@@ -1483,6 +1483,120 @@ def ficha_a4_venta(p, cfg, base, fijas, locales):
 '''
 
 
+def pagina_distribuidor(orden, cfg):
+    """/distribuidor-biobase/: la carta de autorización del fabricante.
+
+    Por qué existe: Search Console dice que el techo de la página es que NO
+    tiene ni un enlace externo, y el primero que podemos conseguir es que
+    Biobase nos liste como distribuidor en su web. Esta página es la otra
+    mitad: el comprador que duda, y el evaluador de una licitación, ven la
+    carta firmada sin tener que pedirla.
+
+    Reglas que vienen de la cotización y que NO se cambian aquí:
+      - La cinta dice «DISTRIBUIDOR AUTORIZADO» y nada más. Sin «en el Perú»
+        —es como lo aprobó Luis el 08/11/2026— y sin «exclusivo», que no
+        aparece en la carta ni en inglés ni en español.
+      - El azul es el de la insignia, #001F62, y la cinta va solo delineada.
+    La carta sí dice «en el Perú», y se publica entera: el dato sale de ahí,
+    firmado por el fabricante, no de una afirmación nuestra.
+
+    La carta publicada NO es el archivo de Drive: es una versión con el correo
+    y el teléfono del membrete borrados de verdad (no tapados), porque son el
+    contacto directo de la vendedora que nos atiende y esto lo indexa Google.
+    """
+    ruta = '/distribuidor-biobase/'
+    eqs = [p for p in orden if (p.get('marca') or '').strip().lower() == 'biobase']
+    lista = ''.join('<li><a href="/venta/%s/">%s</a>%s</li>'
+                    % (p['id'], e(p['nom']),
+                       (' · %s' % e(p['modelo'])) if p.get('modelo') else '')
+                    for p in eqs)
+    equipos = ('<section class="lp-g"><h2>Equipos Biobase que vendemos</h2>'
+               '<ul class="dist-eq">%s</ul>'
+               '<p><a class="btn" href="/venta/">Ver toda la tienda →</a></p></section>'
+               % lista) if eqs else ''
+    wa = 'https://wa.me/%s?text=%s' % (
+        cfg['whatsapp'],
+        urllib.parse.quote('Hola, vi que son distribuidor autorizado de Biobase y '
+                           'quisiera cotizar un equipo.'))
+    # El estilo va aquí dentro y no en /css/venta-paginas.css a propósito: lo
+    # usa UNA sola página, y tocar esa hoja le cambia el ?v= a las doscientas
+    # que la cargan. Son veinte líneas; no vale el diff.
+    # Las medidas salen de la insignia de la cotización (4. COTIZADOR\\insignia.py):
+    # cinta solo delineada, esquinas redondeadas, texto espaciado, y el azul
+    # #001F62 en todo. Aquí va en proporción, no en puntos.
+    cuerpo = f'''
+  <style>
+    .dist-insignia{{display:inline-flex;flex-direction:column;align-items:center;gap:6px;margin:18px 0 22px}}
+    .dist-insignia img{{width:168px;height:auto;display:block}}
+    .dist-insignia span{{display:block;border:1.5px solid #001F62;border-radius:3px;
+      color:#001F62;font-family:'Chakra Petch',sans-serif;font-weight:600;
+      font-size:.74rem;letter-spacing:.18em;padding:4px 14px;white-space:nowrap}}
+    .dist-carta{{margin:18px 0 8px}}
+    .dist-carta img{{width:100%;max-width:620px;height:auto;display:block;
+      border:1px solid #e3e0d8;border-radius:6px;box-shadow:0 10px 30px -18px rgba(0,0,0,.45)}}
+    .dist-eq{{margin:10px 0 16px;padding-left:18px}}
+    .dist-eq li{{margin-bottom:5px}}
+  </style>
+  <section class="cabeza">
+    <div class="eyebrow">Venta · Respaldo del fabricante</div>
+    <h1>Distribuidor autorizado Biobase</h1>
+    <div class="dist-insignia">
+      <img src="/img/biobase-logo.png" alt="Biobase" width="1057" height="271">
+      <span>DISTRIBUIDOR AUTORIZADO</span>
+    </div>
+    <p class="lead">Biobase Biodustry (Shandong) Co., Ltd. nos autoriza por escrito como
+      distribuidor y proveedor de servicio de sus productos. La carta está abajo, completa
+      y firmada, para que no tenga que pedírnosla.</p>
+    <p><a class="btn fill" href="{wa}" target="_blank" rel="noopener">Cotizar un equipo Biobase</a>
+       <a class="btn" href="/archivos/biobase-carta-distribuidor-sinergia.pdf" target="_blank" rel="noopener">Descargar la carta en PDF</a></p>
+  </section>
+  <section class="lp-g">
+    <h2>Qué significa para usted</h2>
+    <p><b>El precio viene del fabricante, no de un intermediario.</b> Compramos directo a
+      Biobase, así que no hay un revendedor en el medio sumando su margen.<br><br>
+      <b>La garantía la respalda el fabricante.</b> Son 12 meses contra defectos de
+      fabricación, con servicio técnico en nuestro taller de Lima. No cubre el daño por mal
+      uso ni el desgaste de los consumibles.<br><br>
+      <b>Los repuestos son originales y llegan.</b> Un equipo de laboratorio parado por un
+      repuesto que nadie consigue cuesta más que el repuesto.<br><br>
+      <b>Sirve para una licitación.</b> La autorización comprende, en palabras de la propia
+      carta, «la venta de equipos, los servicios, la negociación de licitaciones y la
+      presentación de ofertas» en nombre del fabricante. Si su expediente pide carta de
+      representación, esta es la que presentamos, y la adjuntamos firmada en cada
+      cotización de un equipo Biobase.</p>
+  </section>
+  <section class="lp-g">
+    <h2>La carta</h2>
+    <p>Emitida por Biobase Biodustry (Shandong) Co., Ltd. el 19 de agosto de 2026, a nombre
+      de Servicios Integrales Sinergia S.A.C., RUC 20615862682, nombre comercial Sinergia
+      Biomédica.</p>
+    <p class="dist-carta"><a href="/archivos/biobase-carta-distribuidor-sinergia.pdf" target="_blank" rel="noopener"><img src="/img/biobase-carta-distribuidor.png" alt="Carta de autorización de Biobase a Servicios Integrales Sinergia S.A.C., del 19 de agosto de 2026" width="1240" height="1754" loading="lazy"></a></p>
+    <p class="nota-p">Del membrete se quitaron el correo y el teléfono directos del
+      fabricante. El resto está tal cual.</p>
+  </section>
+  {equipos}
+  <section class="cierre">
+    <h2>¿Le cotizamos un equipo Biobase?</h2>
+    <p>Díganos qué necesita y le mandamos la propuesta con la carta de autorización
+      adjunta. Si es para una licitación, mándenos la ficha técnica del expediente y le
+      devolvemos el cuadro de cumplimiento punto por punto.</p>
+    <p><a class="btn fill" href="{wa}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></p>
+  </section>'''
+    jsonld = [{'@type': 'WebPage', 'name': 'Distribuidor autorizado Biobase',
+               'url': SITIO + ruta,
+               'about': {'@type': 'Brand', 'name': 'Biobase'},
+               'publisher': {'@id': SITIO + '/#negocio'}}]
+    return ruta, pagina(
+        cfg, ruta=ruta,
+        title='Distribuidor autorizado Biobase en Perú | Sinergia Biomédica',
+        descripcion='Sinergia Biomédica es distribuidor autorizado y proveedor de servicio '
+                    'de Biobase. Aquí está la carta de autorización del fabricante, firmada '
+                    'y completa, y los equipos Biobase que vendemos.',
+        migas=[('Inicio', '/'), ('Distribuidor autorizado Biobase', ruta)],
+        cuerpo=cuerpo, jsonld=jsonld,
+        imagen='/img/biobase-carta-distribuidor.png')
+
+
 def pagina_promos(enof, cfg, base, fijas, locales, promos):
     """/promociones/: los equipos rebajados, en su propia página.
 
@@ -1811,6 +1925,10 @@ def main():
     ruta, doc = pagina_promos(enof, cfg, base, fijas, locales, promos)
     gp.escribir('promociones/index.html', doc, cambios)
     paginas.append((ruta, 'promociones/index.html'))
+    # La carta de distribuidor de Biobase, en su propia página.
+    ruta, doc = pagina_distribuidor(orden, cfg)
+    gp.escribir('distribuidor-biobase/index.html', doc, cambios)
+    paginas.append((ruta, 'distribuidor-biobase/index.html'))
     for i, p in enumerate(orden):
         prev = orden[i - 1] if i > 0 else None
         sig = orden[i + 1] if i + 1 < len(orden) else None
