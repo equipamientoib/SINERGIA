@@ -818,6 +818,35 @@ def pagina_producto(p, cats, cfg, base, fijas, locales, promos, prev, sig, mismo
                   # que tiene procesadas. El robot sincroniza el precio con la hoja
                   # todos los días, así que el precio publicado rige desde hoy.
                   'validFrom': datetime.date.today().isoformat()}
+        # Envío: Luis lo fijó el 29/11/2026. La entrega en LIMA va incluida en el
+        # precio; a provincias el flete lo paga el cliente y se cotiza aparte.
+        #
+        # Por eso se declara UNA sola zona, Lima, y nada más: declarar envío
+        # gratis al país entero sería mentir, y dejar el campo vacío es lo que
+        # Google echaba en falta. «shippingDestination» acota la promesa a la
+        # region donde de verdad vale.
+        #
+        # Y solo cuando hay stock: el plazo de 2 a 5 días hábiles es el de los
+        # equipos que estan en almacén. Los que van por pedido al fabricante no
+        # tienen plazo que prometer, asi que no llevan este bloque.
+        #
+        # De devoluciones NO se dice nada, por decisión de Luis. El campo
+        # «hasMerchantReturnPolicy» se queda fuera a propósito: es un compromiso
+        # publico y no se declara sin que él lo decida.
+        if (p.get('stock') or 0) > 0:
+            oferta['shippingDetails'] = {
+                '@type': 'OfferShippingDetails',
+                'shippingRate': {'@type': 'MonetaryAmount', 'value': '0',
+                                 'currency': 'PEN'},
+                'shippingDestination': {'@type': 'DefinedRegion',
+                                        'addressCountry': 'PE',
+                                        'addressRegion': 'Lima'},
+                'deliveryTime': {
+                    '@type': 'ShippingDeliveryTime',
+                    'handlingTime': {'@type': 'QuantitativeValue', 'minValue': 1,
+                                     'maxValue': 4, 'unitCode': 'DAY'},
+                    'transitTime': {'@type': 'QuantitativeValue', 'minValue': 1,
+                                    'maxValue': 1, 'unitCode': 'DAY'}}}
     jsonld = [{'@type': 'Product', 'name': nombre, 'description': p.get('resumen') or nombre,
                **({'additionalProperty': [{'@type': 'PropertyValue', 'name': 'Código',
                                            'value': cod_de(p)}]}
