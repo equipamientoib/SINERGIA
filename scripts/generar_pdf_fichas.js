@@ -90,19 +90,58 @@ function huella(htmlRuta) {
   }
   console.log(`${pendientes.length} de ${tareas.length} fichas por rehacer${TODOS ? ' (--todos)' : ''}.`);
 
+  /* El membrete y el pie NO van dentro de la pagina: se le pasan a Chrome
+     como plantillas y asi salen en TODAS las hojas, no solo en la primera y
+     la ultima. Es ademas la unica forma de numerar las hojas: el CSS de
+     impresion de Chrome no tiene contador de pagina.
+
+     La fuente va incrustada en base64 dentro del encabezado porque Chrome
+     dibuja las plantillas en un documento aparte, sin los estilos ni las
+     fuentes de la pagina: un <link> al CSS del sitio no le llega.
+
+     Si se tocan estas plantillas hay que revisar el margen de @page en
+     generar_paginas_venta.py (23 mm arriba, 16 mm abajo): lo que no cabe en
+     el margen, Chrome lo recorta sin avisar. */
+  const b64 = (f) => fs.readFileSync(path.join(RAIZ, 'fonts', f)).toString('base64');
+  const ENCABEZADO = fs.readFileSync(path.join(RAIZ, 'scripts', 'pdf-encabezado.html'), 'utf8')
+    .replace('{{FUENTE600}}', b64('ChakraPetch-600.woff2'))
+    .replace('{{FUENTE700}}', b64('ChakraPetch-700.woff2'));
+  const PIE_BASE = fs.readFileSync(path.join(RAIZ, 'scripts', 'pdf-pie.html'), 'utf8');
+  const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
   const b = await pw.chromium.launch();
   const p = await b.newPage();
   let escritos = 0;
   for (const { id, dir, url, pdf, clave } of pendientes) {
     await p.goto(`${BASE}${url}${id}/`, { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
+    /* El nombre del equipo y el contacto se leen de la propia hoja, que es
+       donde el generador ya los dejo: asi el pie no puede decir una cosa
+       distinta de la pagina. */
+    const datos = await p.evaluate(() => {
+      const h1 = document.querySelector('h1');
+      const marca = document.querySelector('.marca');
+      const correo = [...document.querySelectorAll('footer')]
+        .map((f) => (f.innerText.match(/[\w.+-]+@[\w.-]+/) || [''])[0])
+        .find(Boolean) || '';
+      const tel = [...document.querySelectorAll('footer a')]
+        .map((a) => a.textContent.trim()).find(Boolean) || '';
+      return { nombre: h1 ? h1.textContent.trim() : '',
+               marca: marca ? marca.textContent.trim() : '', correo, tel };
+    });
+    const equipo = datos.nombre + (datos.marca ? ` · ${datos.marca}` : '');
+    const PIE = PIE_BASE.replace('{{EQUIPO}}', esc(equipo))
+      .replace('{{EMAIL}}', esc(datos.correo))
+      .replace('{{TELEFONO}}', esc(datos.tel));
     /* Se genera en memoria y se fija la fecha antes de escribir. Sin esto
        cada PDF cambia en cada corrida —solo por la hora— y cada
        actualizacion del catalogo metia 27 MB de PDF nuevos en el
        repositorio sin que el contenido hubiera cambiado. La fecha se
        reemplaza por otra del mismo largo, para no mover los desplazamientos
        internos del PDF. */
-    let buf = await p.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true });
+    let buf = await p.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true,
+                            displayHeaderFooter: true,
+                            headerTemplate: ENCABEZADO, footerTemplate: PIE });
     buf = Buffer.from(String(buf.toString('latin1'))
       .replace(/\/(CreationDate|ModDate)\s*\(D:\d{14}\+00'00'\)/g,
                (m, k) => `/${k} (D:20260101000000+00'00')`), 'latin1');

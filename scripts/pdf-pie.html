@@ -1,0 +1,41 @@
+<!-- Pie que Chrome dibuja en el MARGEN INFERIOR de cada hoja del PDF.
+
+     Mismo motivo que el encabezado: el pie estaba dentro del flujo y solo
+     salia en la ultima hoja. Ahora va en todas, y con el: el nombre del
+     equipo, que es lo que identifica una hoja suelta, y la numeracion.
+
+     La numeracion la pone Chrome solo: los elementos con clase «pageNumber» y
+     «totalPages» se rellenan al imprimir. No hay forma de hacerlo con CSS en
+     la pagina, por eso esto tiene que ser plantilla de Chrome y no un bloque
+     con position:fixed.
+
+     {{EQUIPO}} lo rellena el generador del PDF con el nombre del equipo, ya
+     escapado. {{EMAIL}} y {{TELEFONO}} salen de la configuracion del sitio.
+
+     Las mismas reglas raras que el encabezado: documento aparte sin estilos ni
+     fuentes de la pagina, tamano de letra a mano, relleno lateral de 14 mm que
+     tiene que coincidir con @page, y la altura tiene que caber en el margen
+     inferior de @page (16 mm).
+-->
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pie{width:100%;padding:0 14mm;font-family:system-ui,'Segoe UI',Arial,sans-serif;
+       font-size:7pt;line-height:1.45;color:#6E727A}
+  .fila{display:flex;justify-content:space-between;align-items:flex-start;gap:6mm;
+        border-top:1px solid #e3e0d8;padding-top:2.5mm}
+  .der{text-align:right;white-space:nowrap}
+  b{color:#17191D;font-weight:700}
+  .num{color:#17191D;font-weight:700}
+</style>
+<div class="pie">
+  <div class="fila">
+    <div>
+      <b>Sinergia Biomédica</b> · Servicios Integrales Sinergia S.A.C. · RUC 20615862682<br>
+      Pueblo Libre, Lima — Perú · {{EMAIL}} · {{TELEFONO}}
+    </div>
+    <div class="der">
+      sinergiabiomedica.pe · Precio y disponibilidad: consultar<br>
+      {{EQUIPO}} · Página <span class="pageNumber num"></span> de <span class="totalPages num"></span>
+    </div>
+  </div>
+</div>

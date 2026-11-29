@@ -10,7 +10,13 @@
      cuando en la primera el texto empieza a 13,9 mm. El relleno de un
      bloque no se repite cuando el bloque se parte de página; el margen
      de @page sí. */
-  @page{size:A4;margin:13mm 14mm 10mm}
+  /* El margen de arriba y el de abajo ya no son solo aire: ahí es donde
+     Chrome dibuja el encabezado y el pie que se repiten en TODAS las hojas
+     (scripts/pdf-encabezado.html y scripts/pdf-pie.html). 23 mm arriba para
+     el membrete y 16 mm abajo para el pie con la numeración. Si se cambian
+     esas plantillas hay que revisar estos dos números: lo que no cabe en el
+     margen, Chrome lo recorta sin avisar. */
+  @page{size:A4;margin:23mm 14mm 16mm}
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Titillium Web',system-ui,sans-serif;color:#17191D;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .hoja{margin:0;background:#fff;display:flex;flex-direction:column}
@@ -72,7 +78,15 @@
   footer b{color:#17191D}
   .gen{color:#8A8E96}
   .boton{position:fixed;right:20px;bottom:20px;font-family:'Chakra Petch',sans-serif;font-weight:600;background:#17191D;color:#fff;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}
-  @media print{.boton{display:none}}
+  /* Esto va AL FINAL del estilo a propósito. Al imprimir, el membrete y el pie
+     NO van en el flujo: los dibuja Chrome en el margen de cada hoja, desde
+     scripts/pdf-encabezado.html y scripts/pdf-pie.html, que es la única forma
+     de que salgan en TODAS las hojas y de poder numerarlas. En pantalla sí se
+     ven, porque ahí la hoja es una sola y no hay margen donde dibujarlos.
+     Tiene que ir después de la regla «footer{display:flex}»: con la misma
+     especificidad gana la última, y puesto arriba el pie volvía a salir
+     dentro del contenido además de en el margen. */
+  @media print{.boton,header,footer{display:none}}
 </style></head>
 <body>
 <div class="hoja">

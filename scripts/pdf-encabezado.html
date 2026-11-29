@@ -1,0 +1,45 @@
+<!-- Encabezado que Chrome dibuja en el MARGEN SUPERIOR de cada hoja del PDF.
+
+     Por que vive aqui y no dentro de la pagina: un bloque del flujo solo sale
+     en la hoja donde cae. El membrete estaba dentro de <header> y por eso la
+     ficha del Edan H100B salia con logo en la hoja 1 y la hoja 2 sin nada que
+     dijera de quien era. Chrome repite la plantilla de encabezado en TODAS las
+     hojas, que es justo lo que hacia falta.
+
+     Reglas de la plantilla, que no son las de una pagina normal:
+       - Se dibuja en un documento aparte, SIN los estilos ni las fuentes de la
+         pagina. Por eso la Chakra Petch va incrustada aqui mismo en base64:
+         {{FUENTE600}} y {{FUENTE700}} los rellena el generador del PDF leyendo
+         fonts/ChakraPetch-600.woff2 y fonts/ChakraPetch-700.woff2.
+       - Hay que poner el tamano de letra a mano: por defecto sale minusculo.
+       - Ocupa TODO el ancho del papel, margenes incluidos, asi que el relleno
+         lateral de 14 mm lo pone esta plantilla y tiene que coincidir con el
+         margen lateral de @page.
+       - Los colores necesitan print-color-adjust:exact o salen lavados.
+       - La altura de aqui tiene que caber en el margen superior de @page
+         (23 mm). Si crece, hay que subir el margen o Chrome la recorta.
+-->
+<style>
+  @font-face{font-family:'Chakra Petch';font-weight:600;font-style:normal;
+             src:url(data:font/woff2;base64,{{FUENTE600}}) format('woff2')}
+  @font-face{font-family:'Chakra Petch';font-weight:700;font-style:normal;
+             src:url(data:font/woff2;base64,{{FUENTE700}}) format('woff2')}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .enc{width:100%;padding:0 14mm;font-family:'Chakra Petch',sans-serif}
+  .fila{display:flex;justify-content:space-between;align-items:flex-end;
+        border-bottom:2px solid #9A7F4E;padding-bottom:3mm}
+  .logo{height:11mm;display:block}
+  .tag{font-weight:600;letter-spacing:3px;font-size:8pt;color:#9A7F4E;text-align:right;line-height:1.3}
+  .tag b{display:block;font-weight:700;font-size:13pt;letter-spacing:1px;color:#17191D}
+</style>
+<div class="enc">
+  <div class="fila">
+    <svg class="logo" viewBox="0 0 880 240" role="img" aria-label="Sinergia Biomédica">
+      <text x="40" y="208" font-family="Chakra Petch" font-weight="700" font-size="212" textLength="252" lengthAdjust="spacingAndGlyphs"><tspan fill="#9A7F4E">S</tspan><tspan fill="#2A2D33">B</tspan></text>
+      <text x="342" y="158" font-family="Chakra Petch" font-weight="700" font-size="100" fill="#17191D" textLength="498" lengthAdjust="spacingAndGlyphs">SINERGIA</text>
+      <text x="342" y="212" font-family="Chakra Petch" font-weight="600" font-size="52" fill="#2A2D33" textLength="498" lengthAdjust="spacingAndGlyphs">BIOMÉDICA</text>
+      <rect x="342" y="228" width="498" height="3" fill="#9A7F4E"/>
+    </svg>
+    <div class="tag">FICHA TÉCNICA<b>Venta de equipamiento</b></div>
+  </div>
+</div>
