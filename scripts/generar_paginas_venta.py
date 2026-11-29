@@ -1496,6 +1496,9 @@ def pagina_distribuidor(orden, cfg):
       - La cinta dice «DISTRIBUIDOR AUTORIZADO» y nada más. Sin «en el Perú»
         —es como lo aprobó Luis el 08/11/2026— y sin «exclusivo», que no
         aparece en la carta ni en inglés ni en español.
+      - El TEXTO sí dice «en el Perú» (título, h1, entradilla y descripción):
+        lo decidió Luis el 29/11/2026 y lo respalda la carta. Que la cinta no
+        lo diga y el texto sí es a propósito, no un olvido.
       - El azul es el de la insignia, #001F62, y la cinta va solo delineada.
     La carta sí dice «en el Perú», y se publica entera: el dato sale de ahí,
     firmado por el fabricante, no de una afirmación nuestra.
@@ -1539,13 +1542,14 @@ def pagina_distribuidor(orden, cfg):
   </style>
   <section class="cabeza">
     <div class="eyebrow">Venta · Respaldo del fabricante</div>
-    <h1>Distribuidor autorizado Biobase</h1>
+    <h1>Distribuidor autorizado Biobase en el Perú</h1>
     <div class="dist-insignia">
       <img src="/img/biobase-logo.png" alt="Biobase" width="1057" height="271">
       <span>DISTRIBUIDOR AUTORIZADO</span>
     </div>
     <p class="lead">Biobase Biodustry (Shandong) Co., Ltd. nos autoriza por escrito como
-      distribuidor y proveedor de servicio de sus productos. La carta está abajo, completa
+      distribuidor y proveedor de servicio de sus productos en el Perú. La carta está
+      abajo, completa
       y firmada, para que no tenga que pedírnosla.</p>
     <p><a class="btn fill" href="{wa}" target="_blank" rel="noopener">Cotizar un equipo Biobase</a>
        <a class="btn" href="/archivos/biobase-carta-distribuidor-sinergia.pdf" target="_blank" rel="noopener">Descargar la carta en PDF</a></p>
@@ -1590,8 +1594,8 @@ def pagina_distribuidor(orden, cfg):
         cfg, ruta=ruta,
         title='Distribuidor autorizado Biobase en Perú | Sinergia Biomédica',
         descripcion='Sinergia Biomédica es distribuidor autorizado y proveedor de servicio '
-                    'de Biobase. Aquí está la carta de autorización del fabricante, firmada '
-                    'y completa, y los equipos Biobase que vendemos.',
+                    'de Biobase en el Perú. Aquí está la carta de autorización del fabricante, '
+                    'firmada y completa, y los equipos Biobase que vendemos.',
         migas=[('Inicio', '/'), ('Distribuidor autorizado Biobase', ruta)],
         cuerpo=cuerpo, jsonld=jsonld,
         imagen='/img/biobase-carta-distribuidor.png')
