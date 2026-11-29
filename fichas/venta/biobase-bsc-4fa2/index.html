@@ -10,7 +10,7 @@
      cuando en la primera el texto empieza a 13,9 mm. El relleno de un
      bloque no se repite cuando el bloque se parte de página; el margen
      de @page sí. */
-  @page{size:A4;margin:14mm 14mm 12mm}
+  @page{size:A4;margin:13mm 14mm 10mm}
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Titillium Web',system-ui,sans-serif;color:#17191D;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .hoja{margin:0;background:#fff;display:flex;flex-direction:column}
@@ -38,18 +38,37 @@
   h1{font-family:'Chakra Petch',sans-serif;font-size:17pt;line-height:1.15}
   .marca{color:#6E727A;font-size:10pt;margin-top:1mm}
   .resumen{font-size:9.5pt;line-height:1.5;margin-top:3mm}
-  .grupos{columns:2;column-gap:7mm;margin-top:6mm}
-  .g{break-inside:avoid;margin-bottom:4.5mm}
+  /* Espaciado apretado a propósito. Con 6 mm arriba y 4,5 mm entre bloques, una
+     ficha larga se pasaba por dos centímetros y arrastraba una tercera hoja con
+     el recuadro de «Se usa en» y nada más. Un milímetro menos por bloque, sobre
+     nueve o diez bloques, es una hoja menos. */
+  .grupos{columns:2;column-gap:7mm;margin-top:4mm}
+  .g{break-inside:avoid;margin-bottom:2.8mm}
   h4{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#fff;background:#17191D;padding:1.6mm 2.5mm;border-radius:1.5mm 1.5mm 0 0}
   table{width:100%;border-collapse:collapse;font-size:8.6pt}
-  th,td{padding:1.5mm 2.5mm;border-bottom:1px solid #ebe8e1;vertical-align:top;text-align:left}
+  /* 1,3 mm en vez de 1,5. Sobre una ficha de cincuenta filas son doce
+     milímetros, que es justo lo que hacía falta para que el pie entrara en la
+     última hoja en vez de arrastrar una nueva. */
+  th,td{padding:1.3mm 2.5mm;border-bottom:1px solid #ebe8e1;vertical-align:top;text-align:left}
   th{font-weight:400;color:#6E727A}td{font-weight:600}
   .g:first-child th{width:44%}
   tr:nth-child(even) th,tr:nth-child(even) td{background:#FBFAF6}
-  .incluye{margin-top:2mm;border:1px solid #e3e0d8;border-radius:2mm;padding:3mm 4mm;font-size:9pt}
+  /* El recuadro entero pasa a la hoja siguiente antes que partirse. Sin esto,
+     el título «Se usa en» se quedaba al pie de una hoja y la lista caía en la
+     siguiente, que salía casi vacía: una hoja de más por dos renglones. */
+  /* El recuadro va DENTRO del flujo de dos columnas, como un bloque más: así
+     se acomoda en la columna que tenga sitio en vez de ocupar todo el ancho al
+     final y empujar el pie a una hoja nueva. */
+  .incluye{break-inside:avoid;page-break-inside:avoid;border:1px solid #e3e0d8;border-radius:2mm;padding:2.2mm 3.5mm;font-size:9pt;margin-bottom:2.8mm}
   .incluye b{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#9A7F4E}
-  .incluye ul{columns:2;margin-top:1.5mm;padding-left:4mm}
-  footer{margin-top:auto;padding-top:5mm;border-top:1px solid #e3e0d8;display:flex;justify-content:space-between;gap:6mm;font-size:8pt;color:#6E727A}
+  .incluye ul{margin-top:1.5mm;padding-left:4mm}
+  /* En pantalla el pie se va al fondo de la hoja, que es como se ve bien.
+     Al imprimir NO: con margin-top:auto el pie se empujaba al fondo del
+     contenedor entero —que mide todas las páginas— y se llevaba una hoja
+     nueva para él solo. El Aria 150 salía en tres páginas y la tercera era
+     el pie y nada más. Al imprimir, el pie va detrás del contenido. */
+  footer{margin-top:3mm;padding-top:3.5mm;border-top:1px solid #e3e0d8;display:flex;justify-content:space-between;gap:6mm;font-size:8pt;color:#6E727A}
+  @media screen{footer{margin-top:auto}}
   footer b{color:#17191D}
   .gen{color:#8A8E96}
   .boton{position:fixed;right:20px;bottom:20px;font-family:'Chakra Petch',sans-serif;font-weight:600;background:#17191D;color:#fff;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}
@@ -71,8 +90,7 @@
       <p class="resumen">Cabina de seguridad biológica con flujo laminar vertical, ventana frontal motorizada, pantalla LCD y filtro de 99,999 % de eficiencia.</p>
     </div>
   </div>
-  <div class="grupos"><div class="g"><h4>Identificación</h4><table><tr><th>Marca</th><td>Biobase</td></tr><tr><th>Modelo</th><td>BSC-4FA2</td></tr><tr><th>Origen</th><td>China</td></tr></table></div><div class="g"><h4>Medidas</h4><table><tr><th>Medidas externas</th><td>1383 mm (ancho) × 775 mm (prof.) × 2295 mm (alto)</td></tr><tr><th>Medidas internas</th><td>1210 mm (ancho) × 660 mm (prof.) × 660 mm (alto)</td></tr><tr><th>Altura de la superficie de trabajo</th><td>750 mm</td></tr><tr><th>Apertura máxima de la ventana</th><td>550 mm</td></tr><tr><th>Altura de trabajo segura</th><td>200 mm</td></tr></table></div><div class="g"><h4>Flujo de aire</h4><table><tr><th>Flujo descendente</th><td>465 m³/h (275 cfm)</td></tr><tr><th>Flujo de entrada</th><td>868 m³/h (498 cfm), al 64 %</td></tr><tr><th>Desfogue</th><td>488 m³/h (287 cfm), al 36 %</td></tr></table></div><div class="g"><h4>Filtración y ventana</h4><table><tr><th>Filtro</th><td>EPA, 99,999 % de eficiencia a 0,3 µm, con dos indicadores de vida útil</td></tr><tr><th>Estructura del filtro</th><td>Aleación de aluminio</td></tr><tr><th>Ventana frontal</th><td>Motorizada, dos capas laminadas de vidrio endurecido de 5 mm o más, con protección anti UV</td></tr><tr><th>Inclinación frontal</th><td>10°, para reducir el brillo y la fatiga del operador</td></tr></table></div><div class="g"><h4>Instalación eléctrica</h4><table><tr><th>Alimentación</th><td>220 V~ ±10 %, 50/60 Hz (también 110 V~ ±10 %, 60 Hz)</td></tr><tr><th>Corriente total de carga</th><td>9 A</td></tr><tr><th>Consumo del equipo</th><td>400 W</td></tr><tr><th>Consumo total con accesorios</th><td>500 W o menos</td></tr><tr><th>Resistencia a tierra</th><td>0,10 Ω o menos</td></tr><tr><th>Disipación</th><td>1689 BTU/h</td></tr></table></div><div class="g"><h4>Ambiente de trabajo</h4><table><tr><th>Ruido</th><td>NSF 49: 61 dB o menos · EN 12469: 58 dB o menos</td></tr><tr><th>Iluminación</th><td>1000 lux o más</td></tr><tr><th>Pantalla</th><td>LCD grande, con todos los parámetros de seguridad a la vista</td></tr><tr><th>Lámpara UV germicida</th><td>30 W, emisión de 253,7 nm</td></tr><tr><th>Alarmas</th><td>Velocidad de flujo anormal, cambio de filtro y ventana frontal sobreelevada</td></tr><tr><th>Enclavamientos</th><td>Lámpara UV con ventana frontal, lámpara UV con ventilador y fluorescente, ventilador con ventana frontal</td></tr></table></div><div class="g"><h4>Construcción</h4><table><tr><th>Área de trabajo</th><td>Acero inoxidable 304</td></tr><tr><th>Estructura y placas</th><td>Acero laminado en frío con recubrimiento electrostático antibacterial</td></tr><tr><th>Motor</th><td>EMC, para 110 y 220 V, de velocidad ajustable, alta eficiencia y bajo consumo</td></tr><tr><th>Chasis</th><td>Ruedas universales con freno y patas niveladoras</td></tr></table></div><div class="g"><h4>Accesorios estándar</h4><table><tr><td colspan="2">Lámpara fluorescente</td></tr><tr><td colspan="2">Dos lámparas UV</td></tr><tr><td colspan="2">Soporte de mesa</td></tr><tr><td colspan="2">Llave de agua y llave de gas de acero inoxidable</td></tr><tr><td colspan="2">Válvula de drenaje</td></tr><tr><td colspan="2">Tomas a prueba de agua</td></tr><tr><td colspan="2">Barras I.V. de acero inoxidable con 10 ganchos</td></tr></table></div></div>
-  <div class="incluye"><b>Se usa en</b><ul><li>Laboratorio</li></ul></div>
+  <div class="grupos"><div class="g"><h4>Identificación</h4><table><tr><th>Marca</th><td>Biobase</td></tr><tr><th>Modelo</th><td>BSC-4FA2</td></tr><tr><th>Origen</th><td>China</td></tr></table></div><div class="g"><h4>Medidas</h4><table><tr><th>Medidas externas</th><td>1383 mm (ancho) × 775 mm (prof.) × 2295 mm (alto)</td></tr><tr><th>Medidas internas</th><td>1210 mm (ancho) × 660 mm (prof.) × 660 mm (alto)</td></tr><tr><th>Altura de la superficie de trabajo</th><td>750 mm</td></tr><tr><th>Apertura máxima de la ventana</th><td>550 mm</td></tr><tr><th>Altura de trabajo segura</th><td>200 mm</td></tr></table></div><div class="g"><h4>Flujo de aire</h4><table><tr><th>Flujo descendente</th><td>465 m³/h (275 cfm)</td></tr><tr><th>Flujo de entrada</th><td>868 m³/h (498 cfm), al 64 %</td></tr><tr><th>Desfogue</th><td>488 m³/h (287 cfm), al 36 %</td></tr></table></div><div class="g"><h4>Filtración y ventana</h4><table><tr><th>Filtro</th><td>EPA, 99,999 % de eficiencia a 0,3 µm, con dos indicadores de vida útil</td></tr><tr><th>Estructura del filtro</th><td>Aleación de aluminio</td></tr><tr><th>Ventana frontal</th><td>Motorizada, dos capas laminadas de vidrio endurecido de 5 mm o más, con protección anti UV</td></tr><tr><th>Inclinación frontal</th><td>10°, para reducir el brillo y la fatiga del operador</td></tr></table></div><div class="g"><h4>Instalación eléctrica</h4><table><tr><th>Alimentación</th><td>220 V~ ±10 %, 50/60 Hz (también 110 V~ ±10 %, 60 Hz)</td></tr><tr><th>Corriente total de carga</th><td>9 A</td></tr><tr><th>Consumo del equipo</th><td>400 W</td></tr><tr><th>Consumo total con accesorios</th><td>500 W o menos</td></tr><tr><th>Resistencia a tierra</th><td>0,10 Ω o menos</td></tr><tr><th>Disipación</th><td>1689 BTU/h</td></tr></table></div><div class="g"><h4>Ambiente de trabajo</h4><table><tr><th>Ruido</th><td>NSF 49: 61 dB o menos · EN 12469: 58 dB o menos</td></tr><tr><th>Iluminación</th><td>1000 lux o más</td></tr><tr><th>Pantalla</th><td>LCD grande, con todos los parámetros de seguridad a la vista</td></tr><tr><th>Lámpara UV germicida</th><td>30 W, emisión de 253,7 nm</td></tr><tr><th>Alarmas</th><td>Velocidad de flujo anormal, cambio de filtro y ventana frontal sobreelevada</td></tr><tr><th>Enclavamientos</th><td>Lámpara UV con ventana frontal, lámpara UV con ventilador y fluorescente, ventilador con ventana frontal</td></tr></table></div><div class="g"><h4>Construcción</h4><table><tr><th>Área de trabajo</th><td>Acero inoxidable 304</td></tr><tr><th>Estructura y placas</th><td>Acero laminado en frío con recubrimiento electrostático antibacterial</td></tr><tr><th>Motor</th><td>EMC, para 110 y 220 V, de velocidad ajustable, alta eficiencia y bajo consumo</td></tr><tr><th>Chasis</th><td>Ruedas universales con freno y patas niveladoras</td></tr></table></div><div class="g"><h4>Accesorios estándar</h4><table><tr><td colspan="2">Lámpara fluorescente</td></tr><tr><td colspan="2">Dos lámparas UV</td></tr><tr><td colspan="2">Soporte de mesa</td></tr><tr><td colspan="2">Llave de agua y llave de gas de acero inoxidable</td></tr><tr><td colspan="2">Válvula de drenaje</td></tr><tr><td colspan="2">Tomas a prueba de agua</td></tr><tr><td colspan="2">Barras I.V. de acero inoxidable con 10 ganchos</td></tr></table></div><div class="incluye"><b>Se usa en</b><ul><li>Laboratorio</li></ul></div></div>
   <footer>
     <div><b>Sinergia Biomédica</b> · Servicios Integrales Sinergia S.A.C. · RUC 20615862682<br>Pueblo Libre, Lima — Perú · logistica@sinergiabiomedica.pe · <a href="https://wa.me/51908704131?text=Hola%2C%20vi%20la%20ficha%20t%C3%A9cnica%20del%20Cabina%20de%20flujo%20laminar%20vertical%20de%204%20pies%20Biobase%20BSC-4FA2%20en%20su%20p%C3%A1gina%20y%20quisiera%20cotizarlo." target="_blank" rel="noopener" style="white-space:nowrap">+51 908 704 131</a></div>
     <div style="text-align:right">sinergiabiomedica.pe<br>Precio y disponibilidad: consultar</div>

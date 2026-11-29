@@ -1,2094 +1,2097 @@
 {
-  "_nota": "Catálogo de VENTA. Cada producto lleva su categoría (cat), marca, modelo y, si aplica, el nombre y código con que aparece en los expedientes técnicos (expediente, clave). Las fotos van en img/venta/<id>-01.jpg (con versiones -m y .webp) y se listan en «fotosSitio» (respaldo: la foto del proveedor, la del modelo real, tiene prioridad). Lo que falte no se muestra.",
-  "equiposPropios": {
-    "_nota": "Equipos de stock PROPIO: no vienen de la hoja ni del portal del proveedor, se publican desde aquí. Llevan su precio y su stock tal cual (no se les aplica el porcentaje de stock de la hoja) y su foto sale de img/venta/<id>.jpg. Con «remate»: 1 salen en la ventana flotante y en la sección de la tienda; con «promoHasta» en AAAA-MM-DD, el remate termina solo ese día. Para dejar de publicar uno, bórralo de aquí o ponlo en noPublicar.",
-    "equipos": [
-      {
-        "id": "biobase-bkm-z60b",
-        "cat": "esterilizacion",
-        "nom": "Autoclave de mesa 60 L clase B",
-        "marca": "Biobase",
-        "modelo": "BKM-Z60B",
-        "origen": "China",
-        "resumen": "Autoclave de vapor clase B de 60 litros para centrales de esterilización y clínicas.",
-        "caracteristicas": [
-          "60 litros",
-          "Clase B con prevacío",
-          "Generador de vapor",
-          "Pantalla digital y manómetros",
-          "220 V"
-        ],
-        "areas": [
-          "Central de esterilización",
-          "Centro quirúrgico"
-        ],
-        "aviso": "img/promos/biobase-bkm-z60b.jpg",
-        "fotos": [
-          "img/venta/biobase-bkm-z60b.jpg"
-        ],
-        "precio": 29350,
-        "stock": 2,
-        "remate": 1
-      },
-      {
-        "id": "biobase-bkm-z45b",
-        "cat": "esterilizacion",
-        "nom": "Autoclave de mesa 45 L clase B",
-        "marca": "Biobase",
-        "modelo": "BKM-Z45B",
-        "origen": "China",
-        "resumen": "Autoclave de vapor clase B de 45 litros para centrales de esterilización y clínicas.",
-        "caracteristicas": [
-          "45 litros",
-          "Clase B con prevacío",
-          "Generador de vapor",
-          "Pantalla digital y manómetros",
-          "220 V"
-        ],
-        "areas": [
-          "Central de esterilización",
-          "Centro quirúrgico"
-        ],
-        "aviso": "img/promos/biobase-bkm-z45b.jpg",
-        "fotos": [
-          "img/venta/biobase-bkm-z45b.jpg"
-        ],
-        "precio": 24050,
-        "stock": 2,
-        "remate": 1
-      },
-      {
-        "id": "biobase-bkm-zb",
-        "cat": "esterilizacion",
-        "nom": "Autoclave de mesa 23 L clase B",
-        "marca": "Biobase",
-        "modelo": "BKMZB",
-        "origen": "China",
-        "resumen": "Autoclave de vapor clase B de 23 litros para consultorios, odontología y centros de salud.",
-        "caracteristicas": [
-          "23 litros",
-          "Clase B con prevacío",
-          "Impresora incorporada",
-          "Puerto USB",
-          "220 V"
-        ],
-        "areas": [
-          "Consulta externa",
-          "Odontología"
-        ],
-        "aviso": "img/promos/biobase-bkm-zb.jpg",
-        "fotos": [
-          "img/venta/biobase-bkm-zb.jpg"
-        ],
-        "precio": 10250,
-        "stock": 2,
-        "remate": 1
-      },
-      {
-        "id": "biobase-bkm-za",
-        "cat": "esterilizacion",
-        "nom": "Autoclave de mesa 18 L clase B",
-        "marca": "Biobase",
-        "modelo": "BKMZA",
-        "origen": "China",
-        "resumen": "Autoclave de vapor clase B de 18 litros para consultorios y odontología.",
-        "caracteristicas": [
-          "18 litros",
-          "Clase B con prevacío",
-          "Impresora incorporada",
-          "220 V"
-        ],
-        "areas": [
-          "Consulta externa",
-          "Odontología"
-        ],
-        "aviso": "img/promos/biobase-bkm-za.jpg",
-        "fotos": [
-          "img/venta/biobase-bkm-za.jpg"
-        ],
-        "precio": 8000,
-        "stock": 2,
-        "remate": 1
-      }
-    ]
-  },
-  "promociones": {
-    "_nota": "PROMOCIONES cargadas desde aquí. Lo normal es manejarlas en la hoja de venta (columnas precio_promo, promo_hasta y remate); esto es el camino alterno, y si un equipo está en los dos sitios manda la hoja. Por equipo: «ahora» es el precio rebajado que paga el cliente, «hasta» el último día (AAAA-MM-DD) y «remate» true para que además salte en la ventana flotante de la tienda. El precio tachado sale solo de la hoja, no se escribe. Pasada la fecha, o si «ahora» no es menor que el precio de la hoja, la promoción desaparece sola.",
-    "_ejemplo": {
-      "ahora": 849,
-      "hasta": "2026-10-31",
-      "remate": true
-    }
-  },
-  "noPublicar": {
-    "_nota": "Equipos que NO se publican aunque la hoja diga publicar = SI. Motivo: en Falabella se vende el mismo modelo más barato que nuestro propio costo de proveedor, así que no hay precio con el que competir (estudio del 4/10/2026 en docs/comparacion-falabella-2026-10-04.md). Para volver a publicar uno, borra su línea de aquí.",
-    "riester-exacta": "S/ 401; en Falabella hay 4 vendedores entre S/ 280 y S/ 340 y nuestro costo ya es S/ 297",
-    "riester-ri-champion-n": "S/ 740; en Falabella desde S/ 426 (el mismo 1725-145 a S/ 612) y nuestro costo es S/ 548"
-  },
-  "fotosLocales": [
-    "baix-100921",
-    "baix-48l",
-    "biobase-bsc-4fa2",
-    "boeco-010664",
-    "boeco-030203",
-    "boeco-075437",
-    "boeco-076505",
-    "boeco-076898",
-    "boeco-077612",
-    "boeco-077672",
-    "boeco-081262",
-    "boeco-082095",
-    "boeco-087895",
-    "boeco-091295",
-    "boeco-c-28a",
-    "ca-mi-askir-36-br",
-    "ca-mi-new-askir-230-12v-br",
-    "cami-094407",
-    "cami-new-askir-30",
-    "cami-new-hospivac-350",
-    "cardioline-walk400h",
-    "cu-medical-096614",
-    "cu-medical-cu-sp1-auto",
-    "cu-medical-dea",
-    "cu-medical-hd1",
-    "david-hkn-93a",
-    "david-ti-2000",
-    "david-yp-2000",
-    "edan-086825",
-    "edan-091592",
-    "edan-092463",
-    "edan-092796",
-    "edan-092797",
-    "edan-093683",
-    "edan-094577",
-    "edan-095443",
-    "edan-096982",
-    "edan-099004",
-    "edan-099606",
-    "edan-100806",
-    "edan-100807",
-    "edan-100808",
-    "edan-acclarix-lx3",
-    "edan-elite-v5",
-    "edan-elite-v6",
-    "edan-elite-v8",
-    "edan-f15",
-    "edan-f3",
-    "edan-f9",
-    "edan-f9-express",
-    "edan-h100b",
-    "edan-h100b-2",
-    "edan-h30-pro",
-    "edan-h60",
-    "edan-h80s",
-    "edan-im20",
-    "edan-im3s",
-    "edan-im50",
-    "edan-iv12",
-    "edan-iv15",
-    "edan-iv17",
-    "edan-m3",
-    "edan-m3a",
-    "edan-sa-10",
-    "edan-sd-6",
-    "edan-sd3-plus",
-    "edan-sd5",
-    "edan-se301",
-    "edan-sonotrax-ii-pro",
-    "gemmy-010542",
-    "gemmy-010762",
-    "gemmy-030070",
-    "gemmy-071351",
-    "gemmy-072210",
-    "gemmy-076299",
-    "gemmy-087719",
-    "heine-073492",
-    "heine-083007",
-    "heine-084116",
-    "heine-084117",
-    "heine-097596",
-    "heine-beta-200",
-    "heine-beta-200-2",
-    "heine-beta-200-beta-100",
-    "heine-beta-200-led",
-    "heine-beta-200s-led",
-    "heine-gamma-g5",
-    "heine-gamma-xxl-lf-s",
-    "heine-gamma-xxl-lf-w",
-    "heine-mini-3000-led",
-    "kls-marled-e9i",
-    "kls-marled-x",
-    "kls-martin-074705",
-    "kls-martin-084199",
-    "kls-martin-087352",
-    "kls-martin-095440",
-    "kls-martin-096941",
-    "led-spa-075336",
-    "led-spa-surtron-200",
-    "led-spa-surtron-50d",
-    "led-spa-surtron-80",
-    "led-spa-surtron-touch-200",
-    "ledspa-surtron-300",
-    "medifa-089727",
-    "medifa-6000",
-    "medrena-sp50",
-    "medrena-vp50-pro",
-    "meling-biomedi-100408",
-    "meling-dw-fl528",
-    "meling-xc-630l",
-    "meling-yc-315l",
-    "memmert-089258",
-    "memmert-in55",
-    "memmert-sn-75",
-    "memmert-sn55",
-    "memmert-un-110",
-    "mindray-097070",
-    "mindray-ba88a",
-    "mindray-mr-96a",
-    "monitoreo-cx10",
-    "monitoreo-cx12",
-    "monitoreo-cx15",
-    "ningbo-david-ti-3000b",
-    "perlove-099414",
-    "riester-008008",
-    "riester-big-ben",
-    "riester-big-ben-2",
-    "riester-big-ben-3",
-    "riester-econom",
-    "riester-ri-modul",
-    "riester-ri-standard",
-    "siare-094409",
-    "siare-aria-104",
-    "sibelmed-datospir-touch-diagnostic",
-    "sibelmed-sibelsound-duo",
-    "tuttnauer-087186",
-    "tuttnauer-3870-ea"
-  ],
-  "categorias": [
-    {
-      "id": "monitoreo",
-      "nombre": "Monitoreo de pacientes",
-      "ejemplos": "Monitores de signos vitales, pulsioxímetros y monitores para UCI"
-    },
-    {
-      "id": "reanimacion",
-      "nombre": "Desfibriladores y reanimación",
-      "ejemplos": "Desfibriladores, DEA y coches de paro"
-    },
-    {
-      "id": "diagnostico",
-      "nombre": "Diagnóstico",
-      "ejemplos": "Electrocardiógrafos, espirómetros, MAPA, tensiómetros y estetoscopios"
-    },
-    {
-      "id": "neonatal",
-      "nombre": "Neonatología y obstetricia",
-      "ejemplos": "Cunas de calor radiante, incubadoras de transporte, monitores fetales y detectores de latidos"
-    },
-    {
-      "id": "quirofano",
-      "nombre": "Quirófano y aspiración",
-      "ejemplos": "Mesas de operaciones, lámparas quirúrgicas, electrobisturíes, máquinas de anestesia y aspiradores"
-    },
-    {
-      "id": "uci",
-      "nombre": "Ventilación e infusión",
-      "ejemplos": "Ventiladores mecánicos y bombas de infusión"
-    },
-    {
-      "id": "imagenes",
-      "nombre": "Imagenología",
-      "ejemplos": "Ecógrafos y equipos de rayos X digitales"
-    },
-    {
-      "id": "esterilizacion",
-      "nombre": "Esterilización",
-      "ejemplos": "Autoclaves de vapor, esterilizadores por plasma y por calor seco"
-    },
-    {
-      "id": "laboratorio",
-      "nombre": "Laboratorio",
-      "ejemplos": "Analizadores, microscopios, centrífugas, incubadoras de cultivo y cabinas de flujo laminar"
-    },
-    {
-      "id": "cadena-frio",
-      "nombre": "Cadena de frío",
-      "ejemplos": "Refrigeradoras de medicamentos y vacunas, banco de sangre y congeladores de laboratorio"
-    },
-    {
-      "id": "mobiliario",
-      "nombre": "Mobiliario clínico y balanzas",
-      "ejemplos": "Camas clínicas y balanzas con tallímetro"
-    }
-  ],
-  "productos": [
-    {
-      "id": "edan-im20",
-      "cat": "monitoreo",
-      "nom": "Monitor de signos vitales de 5 parámetros",
-      "marca": "Edan",
-      "modelo": "iM20",
-      "origen": "China",
-      "resumen": "Monitor portátil y compacto para tópico, consulta, hospitalización y traslado.",
-      "caracteristicas": [
-        "Pantalla de 5 pulgadas",
-        "5 parámetros",
-        "ECG de 3, 5 o 10 derivaciones",
-        "Sin impresora"
-      ],
-      "expediente": "MONITOR DE FUNCIONES VITALES DE 5 PARAMETROS",
-      "clave": "D-18",
-      "areas": [
-        "Emergencia",
-        "Hospitalización",
-        "Consulta externa"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-im20.jpg"
-      ]
-    },
-    {
-      "id": "edan-im50",
-      "cat": "monitoreo",
-      "nom": "Monitor de signos vitales de 5 parámetros con impresora",
-      "marca": "Edan",
-      "modelo": "iM50",
-      "origen": "China",
-      "resumen": "Monitor multiparámetro con pantalla táctil para emergencia, hospitalización y recuperación.",
-      "caracteristicas": [
-        "Pantalla táctil de 8 pulgadas",
-        "5 parámetros",
-        "Impresora térmica incorporada"
-      ],
-      "expediente": "MONITOR DE FUNCIONES VITALES DE 5 PARAMETROS",
-      "clave": "D-18",
-      "areas": [
-        "Emergencia",
-        "Hospitalización",
-        "Centro quirúrgico"
-      ],
-      "destacado": 4,
-      "fotosSitio": [
-        "img/venta/edan-im50.jpg"
-      ]
-    },
-    {
-      "id": "edan-im70",
-      "cat": "monitoreo",
-      "nom": "Monitor multiparámetro de 12 pulgadas para UCI",
-      "marca": "Edan",
-      "modelo": "iM70",
-      "origen": "China",
-      "resumen": "Monitor de cabecera de pantalla grande para cuidados intensivos y sala de operaciones.",
-      "caracteristicas": [
-        "Pantalla táctil de 12 pulgadas",
-        "5 parámetros (configurable a 6 con etCO2 o PI)",
-        "Impresora térmica incorporada"
-      ],
-      "areas": [
-        "Cuidados intensivos",
-        "Centro quirúrgico"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-im70.jpg"
-      ]
-    },
-    {
-      "id": "edan-m3",
-      "cat": "monitoreo",
-      "nom": "Pulsioxímetro de sobremesa",
-      "marca": "Edan",
-      "modelo": "M3",
-      "origen": "China",
-      "resumen": "Pulsioxímetro de mesa con batería para hospitalización, emergencia y consulta.",
-      "caracteristicas": [
-        "Pantalla a color de 5,6 pulgadas",
-        "SpO2 y frecuencia de pulso",
-        "Batería de litio"
-      ],
-      "expediente": "PULSIOXIMETRO",
-      "clave": "D-17",
-      "areas": [
-        "Hospitalización",
-        "Emergencia"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-m3.jpg"
-      ]
-    },
-    {
-      "id": "edan-h100b",
-      "cat": "monitoreo",
-      "nom": "Pulsioxímetro de mano",
-      "marca": "Edan",
-      "modelo": "H100B",
-      "origen": "China",
-      "resumen": "Pulsioxímetro portátil para triaje, atención extramural y visitas domiciliarias.",
-      "caracteristicas": [
-        "SpO2 y frecuencia de pulso",
-        "Pantalla monocromática",
-        "Versión con baterías alcalinas o recargables"
-      ],
-      "expediente": "PULSIOXIMETRO PORTATIL",
-      "clave": "D-334",
-      "areas": [
-        "Consulta externa",
-        "Emergencia"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-h100b.jpg"
-      ]
-    },
-    {
-      "id": "cu-medical-hd1",
-      "cat": "reanimacion",
-      "nom": "Desfibrilador con monitor y paletas externas",
-      "marca": "CU Medical",
-      "modelo": "CU-HD1",
-      "origen": "Corea",
-      "resumen": "Desfibrilador bifásico con monitor a color para emergencia, UCI y sala de operaciones.",
-      "caracteristicas": [
-        "Energía hasta 360 J",
-        "Paletas externas reutilizables",
-        "Marcapaso transcutáneo",
-        "Opción con SpO2 y presión no invasiva"
-      ],
-      "expediente": "DESFIBRILADOR CON MONITOR Y PALETAS EXTERNAS",
-      "clave": "D-447",
-      "areas": [
-        "Emergencia",
-        "Cuidados intensivos",
-        "Centro quirúrgico"
-      ],
-      "fotosSitio": [
-        "img/venta/cu-medical-hd1.jpg"
-      ]
-    },
-    {
-      "id": "cu-medical-dea",
-      "cat": "reanimacion",
-      "nom": "Desfibrilador externo automático (DEA)",
-      "marca": "CU Medical",
-      "modelo": "Serie i-PAD",
-      "origen": "Corea",
-      "resumen": "DEA de acceso público para centros de salud, empresas, colegios y ambulancias.",
-      "caracteristicas": [
-        "Uso automático con guía por voz",
-        "Versión con pantalla y batería recargable",
-        "Parches desechables adulto y pediátrico"
-      ],
-      "expediente": "DESFIBRILADOR EXTERNO AUTOMATICO",
-      "clave": "D-373",
-      "areas": [
-        "Emergencia",
-        "Ambulancias"
-      ],
-      "fotosSitio": [
-        "img/venta/cu-medical-dea.jpg"
-      ]
-    },
-    {
-      "id": "metro-lifeline-lec2",
-      "cat": "reanimacion",
-      "nom": "Coche de paro de 4 cajones",
-      "marca": "Metro",
-      "modelo": "Lifeline LEC2",
-      "origen": "EE.UU.",
-      "resumen": "Coche de paro con soportes para balón de oxígeno, suero, aspirador y desfibrilador.",
-      "caracteristicas": [
-        "4 cajones",
-        "Porta balón de oxígeno, porta suero, porta aspirador y porta desfibrilador"
-      ],
-      "expediente": "COCHE DE PARO EQUIPADO",
-      "clave": "D-109",
-      "areas": [
-        "Emergencia",
-        "Hospitalización",
-        "Cuidados intensivos"
-      ],
-      "fotosSitio": [
-        "img/venta/metro-lifeline-lec2.jpg"
-      ]
-    },
-    {
-      "id": "edan-se301",
-      "cat": "diagnostico",
-      "nom": "Electrocardiógrafo de 3 canales",
-      "marca": "Edan",
-      "modelo": "SE-301",
-      "origen": "China",
-      "resumen": "Electrocardiógrafo interpretativo para consulta, emergencia y hospitalización.",
-      "caracteristicas": [
-        "3 canales",
-        "Pantalla táctil a color de 5 pulgadas",
-        "Interpretación automática",
-        "Papel de 80 mm, puerto USB"
-      ],
-      "expediente": "ELECTROCARDIOGRAFO",
-      "clave": "D-1",
-      "areas": [
-        "Consulta externa",
-        "Emergencia",
-        "Hospitalización"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-se301.jpg"
-      ]
-    },
-    {
-      "id": "edan-se1200-express",
-      "cat": "diagnostico",
-      "nom": "Electrocardiógrafo de 12 canales",
-      "marca": "Edan",
-      "modelo": "SE-1200 Express",
-      "origen": "China",
-      "resumen": "Electrocardiógrafo de 12 canales para cardiología y hospitales.",
-      "caracteristicas": [
-        "12 canales",
-        "Pantalla táctil a color de 8 pulgadas",
-        "Interpretación automática",
-        "Papel de 210 mm"
-      ],
-      "expediente": "ELECTROCARDIOGRAFO",
-      "clave": "D-1",
-      "areas": [
-        "Consulta externa",
-        "Cardiología"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-se1200-express.jpg"
-      ]
-    },
-    {
-      "id": "heine-gamma-xxl-lf-s",
-      "cat": "diagnostico",
-      "nom": "Tensiómetro aneroide rodable",
-      "marca": "Heine",
-      "modelo": "Gamma XXL LF-S",
-      "origen": "Alemania",
-      "resumen": "Tensiómetro de pedestal con ruedas para consultorios y hospitalización.",
-      "caracteristicas": [
-        "Brazalete adulto con velcro",
-        "Base rodable"
-      ],
-      "expediente": "TENSIOMETRO ANEROIDE RODABLE ADULTO",
-      "clave": "D-135",
-      "areas": [
-        "Consulta externa",
-        "Hospitalización"
-      ],
-      "fotosSitio": [
-        "img/venta/heine-gamma-xxl-lf-s.jpg"
-      ]
-    },
-    {
-      "id": "riester-exacta",
-      "cat": "diagnostico",
-      "nom": "Tensiómetro aneroide de mano",
-      "marca": "Riester",
-      "modelo": "Exacta",
-      "origen": "Alemania",
-      "resumen": "Tensiómetro aneroide de mano para consulta y atención extramural.",
-      "caracteristicas": [
-        "Brazalete adulto con velcro, 2 tubos",
-        "También en versión pediátrica"
-      ],
-      "expediente": "TENSIOMETRO ANEROIDE ADULTO",
-      "areas": [
-        "Consulta externa"
-      ],
-      "fotosSitio": [
-        "img/venta/riester-exacta.jpg"
-      ]
-    },
-    {
-      "id": "riester-duplex-2",
-      "cat": "diagnostico",
-      "nom": "Estetoscopio de doble campana",
-      "marca": "Riester",
-      "modelo": "Duplex 2.0",
-      "origen": "Alemania",
-      "resumen": "Estetoscopio de cabezal de acero inoxidable para examen clínico.",
-      "caracteristicas": [
-        "Cabezal de acero inoxidable de doble campana",
-        "Versiones adulto, pediátrica y neonatal"
-      ],
-      "expediente": "ESTETOSCOPIO ADULTO",
-      "areas": [
-        "Consulta externa",
-        "Hospitalización"
-      ],
-      "fotosSitio": [
-        "img/venta/riester-duplex-2.jpg"
-      ]
-    },
-    {
-      "id": "david-hkn-93a",
-      "cat": "neonatal",
-      "nom": "Cuna de calor radiante",
-      "marca": "Ningbo David",
-      "modelo": "HKN-93A",
-      "origen": "China",
-      "resumen": "Servocuna térmica para recepción del recién nacido en sala de partos y neonatología.",
-      "caracteristicas": [
-        "Altura variable",
-        "Accesorios estándar incluidos",
-        "Opciones: lámpara UV, elevador eléctrico, balanza"
-      ],
-      "expediente": "CUNA DE CALOR RADIANTE",
-      "clave": "D-350",
-      "areas": [
-        "Centro obstétrico",
-        "Neonatología"
-      ],
-      "fotosSitio": [
-        "img/venta/david-hkn-93a.jpg"
-      ]
-    },
-    {
-      "id": "david-ti-2000",
-      "cat": "neonatal",
-      "nom": "Incubadora de transporte neonatal",
-      "marca": "Ningbo David",
-      "modelo": "TI-2000",
-      "origen": "China",
-      "resumen": "Incubadora para el traslado seguro de neonatos entre servicios y en ambulancia.",
-      "caracteristicas": [
-        "Pantalla LED",
-        "Batería para traslado",
-        "Opción de rango de temperatura hasta 38 °C"
-      ],
-      "expediente": "INCUBADORA DE TRANSPORTE",
-      "clave": "D-112",
-      "areas": [
-        "Neonatología",
-        "Emergencia",
-        "Ambulancias"
-      ],
-      "fotosSitio": [
-        "img/venta/david-ti-2000.jpg"
-      ]
-    },
-    {
-      "id": "edan-f3",
-      "cat": "neonatal",
-      "nom": "Monitor fetal gemelar",
-      "marca": "Edan",
-      "modelo": "F3",
-      "origen": "China",
-      "resumen": "Monitor fetal de sobremesa para control prenatal y sala de partos.",
-      "caracteristicas": [
-        "Pantalla a color de 5,6 pulgadas",
-        "Monitoreo de gemelos",
-        "Con batería",
-        "Versión con presión intrauterina"
-      ],
-      "expediente": "MONITOR FETAL GEMELAR",
-      "clave": "D-16",
-      "areas": [
-        "Centro obstétrico",
-        "Consulta externa"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-f3.jpg"
-      ]
-    },
-    {
-      "id": "edan-f9",
-      "cat": "neonatal",
-      "nom": "Monitor fetal-materno de 12 pulgadas",
-      "marca": "Edan",
-      "modelo": "F9",
-      "origen": "China",
-      "resumen": "Monitor fetal gemelar con parámetros maternos para centros obstétricos.",
-      "caracteristicas": [
-        "Pantalla a color de 12 pulgadas",
-        "Monitoreo de gemelos",
-        "Opción con ECG, PNI, SpO2 y temperatura materna"
-      ],
-      "expediente": "MONITOR FETAL",
-      "clave": "D-15",
-      "areas": [
-        "Centro obstétrico"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-f9.jpg"
-      ]
-    },
-    {
-      "id": "edan-sd3-plus",
-      "cat": "neonatal",
-      "nom": "Detector de latidos fetales portátil",
-      "marca": "Edan",
-      "modelo": "SD-3 Plus",
-      "origen": "China",
-      "resumen": "Doppler fetal de bolsillo para control prenatal.",
-      "caracteristicas": [
-        "Sonda de 2,0 MHz",
-        "Batería recargable"
-      ],
-      "expediente": "DETECTOR DE LATIDOS FETALES PORTATIL",
-      "clave": "D-97",
-      "areas": [
-        "Consulta externa",
-        "Centro obstétrico"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-sd3-plus.jpg"
-      ]
-    },
-    {
-      "id": "edan-sd5",
-      "cat": "neonatal",
-      "nom": "Detector de latidos fetales de sobremesa",
-      "marca": "Edan",
-      "modelo": "SD-5",
-      "origen": "China",
-      "resumen": "Doppler fetal de mesa para consultorios de obstetricia.",
-      "caracteristicas": [
-        "Sonda de 2,0 MHz alámbrica",
-        "Versión SD-6 con sonda inalámbrica"
-      ],
-      "expediente": "DETECTOR DE LATIDOS FETALES DE SOBREMESA",
-      "clave": "D-96",
-      "areas": [
-        "Consulta externa",
-        "Centro obstétrico"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-sd5.jpg"
-      ]
-    },
-    {
-      "id": "david-yp-2000",
-      "cat": "neonatal",
-      "nom": "Incubadora neonatal",
-      "marca": "Ningbo David",
-      "modelo": "YP-2000",
-      "origen": "China",
-      "resumen": "Incubadora cerrada para el cuidado del recién nacido en neonatología e intermedios.",
-      "caracteristicas": [
-        "Pantalla LCD a color de 7 pulgadas",
-        "Balanza incorporada",
-        "Lámpara de observación",
-        "Opción de sensor de oxígeno"
-      ],
-      "expediente": "INCUBADORA NEONATAL",
-      "areas": [
-        "Neonatología",
-        "Centro obstétrico"
-      ],
-      "destacado": 5,
-      "fotosSitio": [
-        "img/venta/david-yp-2000.jpg"
-      ]
-    },
-    {
-      "id": "medifa-6000",
-      "cat": "quirofano",
-      "nom": "Mesa de operaciones eléctrica",
-      "marca": "Medifa",
-      "modelo": "6000",
-      "origen": "Alemania",
-      "resumen": "Mesa quirúrgica universal de 4 secciones con accionamiento eléctrico.",
-      "caracteristicas": [
-        "4 secciones",
-        "Carga hasta 454 kg",
-        "Versión universal o traumatológica"
-      ],
-      "areas": [
-        "Centro quirúrgico"
-      ],
-      "fotosSitio": [
-        "img/venta/medifa-6000.jpg"
-      ]
-    },
-    {
-      "id": "kls-marled-e9i",
-      "cat": "quirofano",
-      "nom": "Lámpara quirúrgica LED rodable",
-      "marca": "KLS Martin",
-      "modelo": "marLED E9i",
-      "origen": "Alemania",
-      "resumen": "Lámpara quirúrgica LED móvil con batería para quirófanos, tópicos y salas de procedimientos.",
-      "caracteristicas": [
-        "160 000 lux",
-        "Base rodable",
-        "Con batería"
-      ],
-      "expediente": "LAMPARA QUIRURGICA RODABLE",
-      "clave": "D-34",
-      "areas": [
-        "Centro quirúrgico",
-        "Emergencia",
-        "Centro obstétrico"
-      ],
-      "destacado": 7,
-      "fotosSitio": [
-        "img/venta/kls-marled-e9i.jpg"
-      ]
-    },
-    {
-      "id": "kls-marled-x",
-      "cat": "quirofano",
-      "nom": "Lámpara quirúrgica LED de techo",
-      "marca": "KLS Martin",
-      "modelo": "marLED X",
-      "origen": "Alemania",
-      "resumen": "Lámpara quirúrgica LED de techo para sala de operaciones.",
-      "caracteristicas": [
-        "1 cabezal de 160 000 lux",
-        "También en versión de 2 cabezales"
-      ],
-      "expediente": "LAMPARA QUIRURGICA DE TECHO SIMPLE",
-      "clave": "D-33",
-      "areas": [
-        "Centro quirúrgico"
-      ],
-      "fotosSitio": [
-        "img/venta/kls-marled-x.jpg"
-      ]
-    },
-    {
-      "id": "ledspa-surtron-300",
-      "cat": "quirofano",
-      "nom": "Electrobisturí de alta potencia",
-      "marca": "LED SpA",
-      "modelo": "Surtron 300 HP",
-      "origen": "Italia",
-      "resumen": "Unidad electroquirúrgica monopolar y bipolar para cirugía general.",
-      "caracteristicas": [
-        "300 W",
-        "Monopolar y bipolar",
-        "Versión táctil y de 400 W"
-      ],
-      "areas": [
-        "Centro quirúrgico"
-      ],
-      "destacado": 8,
-      "fotosSitio": [
-        "img/venta/ledspa-surtron-300.jpg"
-      ]
-    },
-    {
-      "id": "comen-ax800",
-      "cat": "quirofano",
-      "nom": "Máquina de anestesia",
-      "marca": "Comen",
-      "modelo": "AX800",
-      "origen": "China",
-      "resumen": "Estación de anestesia con flujómetros electrónicos para sala de operaciones.",
-      "caracteristicas": [
-        "Flujómetros electrónicos",
-        "2 vaporizadores",
-        "Pantalla de 15 pulgadas"
-      ],
-      "areas": [
-        "Centro quirúrgico"
-      ],
-      "fotosSitio": [
-        "img/venta/comen-ax800.jpg"
-      ]
-    },
-    {
-      "id": "cami-new-hospivac-350",
-      "cat": "quirofano",
-      "nom": "Aspirador de secreciones rodable",
-      "marca": "CA-MI",
-      "modelo": "New Hospivac 350",
-      "origen": "Italia",
-      "resumen": "Aspirador rodable de alto flujo para quirófano, emergencia y UCI.",
-      "caracteristicas": [
-        "60 L/min",
-        "2 frascos de 5 L",
-        "Pedal de control"
-      ],
-      "expediente": "ASPIRADOR DE SECRECIONES RODABLE",
-      "clave": "D-88",
-      "areas": [
-        "Centro quirúrgico",
-        "Emergencia",
-        "Cuidados intensivos"
-      ],
-      "fotosSitio": [
-        "img/venta/cami-new-hospivac-350.jpg"
-      ]
-    },
-    {
-      "id": "cami-new-askir-30",
-      "cat": "quirofano",
-      "nom": "Aspirador de secreciones portátil",
-      "marca": "CA-MI",
-      "modelo": "New Askir 30",
-      "origen": "Italia",
-      "resumen": "Aspirador portátil para emergencia, tópico y atención domiciliaria.",
-      "caracteristicas": [
-        "40 L/min",
-        "Frasco de 1 L",
-        "Versión con batería: Askir 36 BR"
-      ],
-      "expediente": "ASPIRADOR DE SECRECION PORTATIL",
-      "areas": [
-        "Emergencia",
-        "Hospitalización"
-      ],
-      "fotosSitio": [
-        "img/venta/cami-new-askir-30.jpg"
-      ]
-    },
-    {
-      "id": "siare-aria-104",
-      "cat": "uci",
-      "nom": "Ventilador mecánico para UCI",
-      "marca": "Siare",
-      "modelo": "Aria 104",
-      "origen": "Italia",
-      "resumen": "Ventilador rodable con turbina para pacientes adultos y pediátricos.",
-      "caracteristicas": [
-        "Turbina incorporada",
-        "Pantalla táctil de 10 pulgadas",
-        "Adulto y pediátrico",
-        "Versión Aria 150 con pantalla de 15 pulgadas"
-      ],
-      "areas": [
-        "Cuidados intensivos",
-        "Emergencia"
-      ],
-      "destacado": 2,
-      "fotosSitio": [
-        "img/venta/siare-aria-104.jpg"
-      ]
-    },
-    {
-      "id": "medrena-vp50-pro",
-      "cat": "uci",
-      "nom": "Bomba de infusión volumétrica",
-      "marca": "Medrena",
-      "modelo": "VP50 Pro",
-      "origen": "China",
-      "resumen": "Bomba volumétrica apilable para hospitalización, emergencia y UCI.",
-      "caracteristicas": [
-        "1 canal (también de 2 y 3 canales)",
-        "Pantalla táctil a color",
-        "Wi-Fi e infrarrojo"
-      ],
-      "expediente": "BOMBA DE INFUSION",
-      "clave": "D-105",
-      "areas": [
-        "Cuidados intensivos",
-        "Hospitalización",
-        "Emergencia"
-      ],
-      "fotosSitio": [
-        "img/venta/medrena-vp50-pro.jpg"
-      ]
-    },
-    {
-      "id": "medrena-sp50",
-      "cat": "uci",
-      "nom": "Bomba de infusión de jeringa",
-      "marca": "Medrena",
-      "modelo": "SP-50",
-      "origen": "China",
-      "resumen": "Bomba de jeringa apilable para infusiones de precisión.",
-      "caracteristicas": [
-        "Apilable en rack",
-        "Versión SP-50 Pro con Wi-Fi"
-      ],
-      "areas": [
-        "Cuidados intensivos",
-        "Neonatología"
-      ],
-      "fotosSitio": [
-        "img/venta/medrena-sp50.jpg"
-      ]
-    },
-    {
-      "id": "edan-dus60",
-      "cat": "imagenes",
-      "nom": "Ecógrafo portátil",
-      "marca": "Edan",
-      "modelo": "DUS 60",
-      "origen": "China",
-      "resumen": "Ecógrafo portátil para consulta, obstetricia y atención primaria.",
-      "caracteristicas": [
-        "Pantalla LCD de 12 pulgadas",
-        "2 puertos",
-        "Incluye transductor convexo y lineal",
-        "Para Doppler color: modelos portátiles Edan y SIUI de 15 pulgadas"
-      ],
-      "expediente": "ECOGRAFO PORTATIL",
-      "clave": "D-103",
-      "areas": [
-        "Consulta externa",
-        "Centro obstétrico"
-      ],
-      "destacado": 3,
-      "fotosSitio": [
-        "img/venta/edan-dus60.jpg"
-      ]
-    },
-    {
-      "id": "perlove-rx-digital",
-      "cat": "imagenes",
-      "nom": "Equipo de rayos X digital estacionario",
-      "marca": "Perlove",
-      "modelo": "Mesa flotante, 1 detector",
-      "origen": "China",
-      "resumen": "Equipo de radiografía digital con detector plano para centros de salud y clínicas.",
-      "caracteristicas": [
-        "Generador de 65 kW",
-        "Detector plano de 17 x 17 pulgadas",
-        "Mesa flotante (también fija o elevada)",
-        "Versiones con 2 detectores"
-      ],
-      "expediente": "EQUIPO DE RAYOS X ESTACIONARIO DIGITAL",
-      "areas": [
-        "Diagnóstico por imágenes"
-      ],
-      "destacado": 6,
-      "fotosSitio": [
-        "img/venta/perlove-rx-digital.jpg"
-      ]
-    },
-    {
-      "id": "tuttnauer-t-top-11",
-      "cat": "esterilizacion",
-      "nom": "Autoclave de mesa de 25 litros clase B",
-      "marca": "Tuttnauer",
-      "modelo": "T-Top 11 P",
-      "origen": "Israel",
-      "resumen": "Autoclave de vapor clase B para consultorios, odontología y centros de salud.",
-      "caracteristicas": [
-        "25 litros",
-        "Clase B",
-        "Impresora incorporada"
-      ],
-      "expediente": "ESTERILIZADOR CON GENERADOR ELECTRICO DE VAPOR DE 20 LITROS",
-      "clave": "D-212",
-      "areas": [
-        "Central de esterilización",
-        "Odontología"
-      ],
-      "destacado": 1,
-      "fotosSitio": [
-        "img/venta/tuttnauer-t-top-11.jpg"
-      ]
-    },
-    {
-      "id": "baix-48l",
-      "cat": "esterilizacion",
-      "nom": "Autoclave de mesa de 48 litros clase B",
-      "marca": "Baix",
-      "modelo": "48 L clase B",
-      "origen": "China",
-      "resumen": "Autoclave de vapor clase B de mayor capacidad para centrales de esterilización.",
-      "caracteristicas": [
-        "48 litros",
-        "Clase B con bomba de vacío",
-        "Generador de vapor",
-        "220 V / 60 Hz"
-      ],
-      "expediente": "ESTERILIZADOR CON GENERADOR ELECTRICO DE VAPOR DE 50 LITROS",
-      "clave": "D-217",
-      "areas": [
-        "Central de esterilización"
-      ]
-    },
-    {
-      "id": "tuttnauer-3870-ea",
-      "cat": "esterilizacion",
-      "nom": "Autoclave automático de 85 litros",
-      "marca": "Tuttnauer",
-      "modelo": "3870 EA",
-      "origen": "Israel",
-      "resumen": "Autoclave automático para centrales de esterilización de mayor volumen.",
-      "caracteristicas": [
-        "85 litros",
-        "Clase N",
-        "Impresora incorporada"
-      ],
-      "areas": [
-        "Central de esterilización"
-      ],
-      "fotosSitio": [
-        "img/venta/tuttnauer-3870-ea.jpg"
-      ]
-    },
-    {
-      "id": "memmert-sn55",
-      "cat": "esterilizacion",
-      "nom": "Esterilizador por calor seco de 53 litros",
-      "marca": "Memmert",
-      "modelo": "SN-55",
-      "origen": "Alemania",
-      "resumen": "Esterilizador de aire caliente para centros de salud y laboratorios.",
-      "caracteristicas": [
-        "53 litros",
-        "Hasta 250 °C",
-        "Pantalla táctil a color",
-        "Convección natural (versión SF con ventilación forzada)"
-      ],
-      "expediente": "ESTERILIZADOR POR CALOR SECO 50 LITROS",
-      "areas": [
-        "Central de esterilización",
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/memmert-sn55.jpg"
-      ]
-    },
-    {
-      "id": "edan-h30-pro",
-      "cat": "laboratorio",
-      "nom": "Analizador hematológico de 3 diferenciales",
-      "marca": "Edan",
-      "modelo": "H30 Pro",
-      "origen": "China",
-      "resumen": "Analizador automático de hemograma para laboratorios de centros de salud y clínicas.",
-      "caracteristicas": [
-        "3 diferenciales",
-        "Pantalla táctil de 10,4 pulgadas",
-        "Versiones de 5 diferenciales: H60 y H80S"
-      ],
-      "expediente": "ANALIZADOR HEMATOLOGICO",
-      "areas": [
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/edan-h30-pro.jpg"
-      ]
-    },
-    {
-      "id": "mindray-ba88a",
-      "cat": "laboratorio",
-      "nom": "Analizador bioquímico semiautomático",
-      "marca": "Mindray",
-      "modelo": "BA-88A",
-      "origen": "China",
-      "resumen": "Analizador de química clínica semiautomático para laboratorios pequeños y medianos.",
-      "caracteristicas": [
-        "Semiautomático"
-      ],
-      "expediente": "ANALIZADOR BIOQUIMICO SEMI AUTOMATICO",
-      "areas": [
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/mindray-ba88a.jpg"
-      ]
-    },
-    {
-      "id": "boeco-bm-120",
-      "cat": "laboratorio",
-      "nom": "Microscopio binocular",
-      "marca": "Boeco",
-      "modelo": "BM-120",
-      "origen": "Alemania",
-      "resumen": "Microscopio de rutina para laboratorio clínico.",
-      "caracteristicas": [
-        "Cabezal binocular"
-      ],
-      "expediente": "MICROSCOPIO BINOCULAR ESTANDAR",
-      "clave": "D-60",
-      "areas": [
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/boeco-bm-120.jpg"
-      ]
-    },
-    {
-      "id": "boeco-hc-240",
-      "cat": "laboratorio",
-      "nom": "Centrífuga de microhematocrito",
-      "marca": "Boeco",
-      "modelo": "HC-240",
-      "origen": "Alemania",
-      "resumen": "Centrífuga para determinación de hematocrito en laboratorio.",
-      "caracteristicas": [
-        "Rotor para 24 capilares"
-      ],
-      "expediente": "CENTRIFUGA PARA MICROHEMATOCRITO",
-      "clave": "D-269",
-      "areas": [
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/boeco-hc-240.jpg"
-      ]
-    },
-    {
-      "id": "boeco-c-28a",
-      "cat": "laboratorio",
-      "nom": "Centrífuga de laboratorio de 12 y 16 tubos",
-      "marca": "Boeco",
-      "modelo": "C-28A",
-      "origen": "Alemania",
-      "resumen": "Centrífuga electrónica de mesa para tubos de 15 ml.",
-      "caracteristicas": [
-        "Rotor angular de 12 tubos y oscilante de 16 tubos",
-        "Tubos de 15 ml"
-      ],
-      "areas": [
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/boeco-c-28a.jpg"
-      ]
-    },
-    {
-      "id": "memmert-in55",
-      "cat": "laboratorio",
-      "nom": "Incubadora de cultivo de 53 litros",
-      "marca": "Memmert",
-      "modelo": "IN-55",
-      "origen": "Alemania",
-      "resumen": "Incubadora para microbiología y cultivos.",
-      "caracteristicas": [
-        "53 litros",
-        "Hasta 80 °C",
-        "Pantalla táctil a color"
-      ],
-      "expediente": "INCUBADORA PARA CULTIVO",
-      "clave": "D-369",
-      "areas": [
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/memmert-in55.jpg"
-      ]
-    },
-    {
-      "id": "biobase-bsc-4fa2",
-      "cat": "laboratorio",
-      "nom": "Cabina de flujo laminar vertical de 4 pies",
-      "marca": "Biobase",
-      "modelo": "BSC-4FA2",
-      "origen": "China",
-      "resumen": "Cabina de seguridad biológica para laboratorio y microbiología.",
-      "caracteristicas": [
-        "Flujo laminar vertical",
-        "Ancho de 4 pies"
-      ],
-      "expediente": "CABINA DE FLUJO LAMINAR VERTICAL (4 PIES TIPO A/B3)",
-      "areas": [
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/biobase-bsc-4fa2.jpg"
-      ]
-    },
-    {
-      "id": "boeco-s200",
-      "cat": "laboratorio",
-      "nom": "Espectrofotómetro visible",
-      "marca": "Boeco",
-      "modelo": "S-200 Vis",
-      "origen": "Alemania",
-      "resumen": "Espectrofotómetro para química clínica y docencia.",
-      "caracteristicas": [
-        "Rango de 320 a 1100 nm"
-      ],
-      "expediente": "ESPECTROFOTOMETRO",
-      "areas": [
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/boeco-s200.jpg"
-      ]
-    },
-    {
-      "id": "meling-yc-315l",
-      "cat": "cadena-frio",
-      "nom": "Refrigeradora de medicamentos y vacunas de 315 litros",
-      "marca": "Meling",
-      "modelo": "YC-315L",
-      "origen": "China",
-      "resumen": "Refrigeradora de +2 a +8 °C para farmacia, inmunizaciones y almacén de medicamentos.",
-      "caracteristicas": [
-        "Rango de +2 a +8 °C",
-        "315 litros (11 pies cúbicos)",
-        "También en 130 L (YC-130L) y 525 L (YC-525L)"
-      ],
-      "expediente": "REFRIGERADORA PARA MEDICAMENTOS",
-      "areas": [
-        "Farmacia",
-        "Inmunizaciones",
-        "Cadena de frío"
-      ],
-      "fotosSitio": [
-        "img/venta/meling-yc-315l.jpg"
-      ]
-    },
-    {
-      "id": "meling-xc-630l",
-      "cat": "cadena-frio",
-      "nom": "Refrigeradora para banco de sangre",
-      "marca": "Meling",
-      "modelo": "XC-630L",
-      "origen": "China",
-      "resumen": "Refrigeradora a +4 °C para conservación de hemocomponentes.",
-      "caracteristicas": [
-        "Temperatura de +4 °C",
-        "630 litros (22 pies cúbicos)"
-      ],
-      "areas": [
-        "Banco de sangre",
-        "Laboratorio"
-      ],
-      "fotosSitio": [
-        "img/venta/meling-xc-630l.jpg"
-      ]
-    },
-    {
-      "id": "meling-dw-fl528",
-      "cat": "cadena-frio",
-      "nom": "Congelador vertical para laboratorio",
-      "marca": "Meling",
-      "modelo": "DW-FL528",
-      "origen": "China",
-      "resumen": "Congelador vertical de -20 a -40 °C para muestras y reactivos.",
-      "caracteristicas": [
-        "Rango de -20 a -40 °C",
-        "528 litros",
-        "Versión ultracongelador -86 °C: DW-HL528S"
-      ],
-      "areas": [
-        "Laboratorio",
-        "Banco de sangre"
-      ],
-      "fotosSitio": [
-        "img/venta/meling-dw-fl528.jpg"
-      ]
-    },
-    {
-      "id": "hebei-pukang-b21-1",
-      "cat": "mobiliario",
-      "nom": "Cama clínica mecánica de 1 movimiento",
-      "marca": "Hebei Pukang",
-      "modelo": "B-21-1",
-      "origen": "China",
-      "resumen": "Cama clínica con barandas para hospitalización.",
-      "caracteristicas": [
-        "1 movimiento (semi-Fowler)",
-        "Barandas laterales",
-        "214 x 94 x 50 cm"
-      ],
-      "expediente": "CAMA CLINICA RODABLE PARA ADULTOS",
-      "clave": "M-75",
-      "areas": [
-        "Hospitalización"
-      ],
-      "fotosSitio": [
-        "img/venta/hebei-pukang-b21-1.jpg"
-      ]
-    },
-    {
-      "id": "detecto-solo",
-      "cat": "mobiliario",
-      "nom": "Balanza digital adulto con tallímetro",
-      "marca": "Detecto",
-      "modelo": "SOLO",
-      "origen": "EE.UU.",
-      "resumen": "Balanza de pie con tallímetro para consulta y triaje.",
-      "caracteristicas": [
-        "Capacidad 250 kg, división 100 g",
-        "Tallímetro mecánico"
-      ],
-      "expediente": "BALANZA DIGITAL CON TALLIMETRO ADULTO",
-      "areas": [
-        "Consulta externa",
-        "Triaje"
-      ],
-      "fotosSitio": [
-        "img/venta/detecto-solo.jpg"
-      ]
-    },
-    {
-      "id": "detecto-mb130",
-      "cat": "mobiliario",
-      "nom": "Balanza digital pediátrica con tallímetro",
-      "marca": "Detecto",
-      "modelo": "MB130",
-      "origen": "EE.UU.",
-      "resumen": "Balanza para lactantes y niños con tallímetro.",
-      "caracteristicas": [
-        "Hasta 20 kg (5 g hasta 10 kg)",
-        "Tallímetro incluido"
-      ],
-      "expediente": "BALANZA DIGITAL CON TALLIMETRO PEDIATRICA",
-      "areas": [
-        "Consulta externa",
-        "Neonatología"
-      ],
-      "fotosSitio": [
-        "img/venta/detecto-mb130.jpg"
-      ]
-    },
-    {
-      "id": "optium-emergeum",
-      "cat": "mobiliario",
-      "nom": "Camilla hidráulica de emergencia y trauma",
-      "marca": "Optium Medikal",
-      "modelo": "Emergeum",
-      "origen": "Turquía",
-      "resumen": "Camilla hidráulica radiolúcida para emergencia, trauma y UCI.",
-      "caracteristicas": [
-        "Accionamiento hidráulico",
-        "Radiolúcida",
-        "Posición Trendelenburg"
-      ],
-      "expediente": "CAMILLA",
-      "areas": [
-        "Emergencia",
-        "Cuidados intensivos"
-      ],
-      "fotosSitio": [
-        "img/venta/optium-emergeum.jpg"
-      ]
-    }
-  ],
-  "fotosFijas": {
-    "_nota": "Fotos que reemplazan a la del proveedor cuando la suya está equivocada (id de la fila → fotos).",
-    "cu-medical-cu-sp1-auto": [
-      "img/venta/cu-medical-cu-sp1-auto.jpg",
-      "img/venta/web-cu-sp1-auto-etiquetas.jpg",
-      "img/venta/web-cu-sp1-auto-prueba.jpg",
-      "img/venta/web-cu-sp1-auto-bateria.jpg"
+ "_nota": "Catálogo de VENTA. Cada producto lleva su categoría (cat), marca, modelo y, si aplica, el nombre y código con que aparece en los expedientes técnicos (expediente, clave). Las fotos van en img/venta/<id>-01.jpg (con versiones -m y .webp) y se listan en «fotosSitio» (respaldo: la foto del proveedor, la del modelo real, tiene prioridad). Lo que falte no se muestra.",
+ "equiposPropios": {
+  "_nota": "Equipos de stock PROPIO: no vienen de la hoja ni del portal del proveedor, se publican desde aquí. Llevan su precio y su stock tal cual (no se les aplica el porcentaje de stock de la hoja) y su foto sale de img/venta/<id>.jpg. Con «remate»: 1 salen en la ventana flotante y en la sección de la tienda; con «promoHasta» en AAAA-MM-DD, el remate termina solo ese día. Para dejar de publicar uno, bórralo de aquí o ponlo en noPublicar.",
+  "equipos": [
+   {
+    "id": "biobase-bkm-z60b",
+    "cat": "esterilizacion",
+    "nom": "Autoclave de mesa 60 L clase B",
+    "marca": "Biobase",
+    "modelo": "BKM-Z60B",
+    "origen": "China",
+    "resumen": "Autoclave de vapor clase B de 60 litros para centrales de esterilización y clínicas.",
+    "caracteristicas": [
+     "60 litros",
+     "Clase B con prevacío",
+     "Generador de vapor",
+     "Pantalla digital y manómetros",
+     "220 V"
     ],
-    "perlove-099414": [
-      "img/venta/perlove-rx-digital.jpg"
+    "areas": [
+     "Central de esterilización",
+     "Centro quirúrgico"
     ],
-    "edan-se301": [
-      "img/venta/edan-se301-real.jpg"
+    "aviso": "img/promos/biobase-bkm-z60b.jpg",
+    "fotos": [
+     "img/venta/biobase-bkm-z60b.jpg"
     ],
-    "cardioline-touchecg-tab7": [
-      "img/venta/web-cardioline-touchecg-tab7.jpg"
+    "precio": 29350,
+    "stock": 2,
+    "remate": 1
+   },
+   {
+    "id": "biobase-bkm-z45b",
+    "cat": "esterilizacion",
+    "nom": "Autoclave de mesa 45 L clase B",
+    "marca": "Biobase",
+    "modelo": "BKM-Z45B",
+    "origen": "China",
+    "resumen": "Autoclave de vapor clase B de 45 litros para centrales de esterilización y clínicas.",
+    "caracteristicas": [
+     "45 litros",
+     "Clase B con prevacío",
+     "Generador de vapor",
+     "Pantalla digital y manómetros",
+     "220 V"
     ],
-    "diagnostico-c6a": [
-      "img/venta/web-diagnostico-c6a.jpg"
+    "areas": [
+     "Central de esterilización",
+     "Centro quirúrgico"
     ],
-    "esterilizacion-tiva2-h": [
-      "img/venta/web-esterilizacion-tiva2-h.jpg"
+    "aviso": "img/promos/biobase-bkm-z45b.jpg",
+    "fotos": [
+     "img/venta/biobase-bkm-z45b.jpg"
     ],
-    "heine-beta-200-led-2": [
-      "img/venta/web-heine-beta-200-led-2.jpg"
+    "precio": 24050,
+    "stock": 2,
+    "remate": 1
+   },
+   {
+    "id": "biobase-bkm-zb",
+    "cat": "esterilizacion",
+    "nom": "Autoclave de mesa 23 L clase B",
+    "marca": "Biobase",
+    "modelo": "BKMZB",
+    "origen": "China",
+    "resumen": "Autoclave de vapor clase B de 23 litros para consultorios, odontología y centros de salud.",
+    "caracteristicas": [
+     "23 litros",
+     "Clase B con prevacío",
+     "Impresora incorporada",
+     "Puerto USB",
+     "220 V"
     ],
-    "heine-beta-200-led-4": [
-      "img/venta/web-heine-beta-200-led-4.jpg"
+    "areas": [
+     "Consulta externa",
+     "Odontología"
     ],
-    "heine-beta-200s-led-2": [
-      "img/venta/web-heine-beta-200s-led-2.jpg"
+    "aviso": "img/promos/biobase-bkm-zb.jpg",
+    "fotos": [
+     "img/venta/biobase-bkm-zb.jpg"
     ],
-    "hettich-haematokrit-200": [
-      "img/venta/web-hettich-haematokrit-200.jpg"
+    "precio": 10250,
+    "stock": 2,
+    "remate": 1
+   },
+   {
+    "id": "biobase-bkm-za",
+    "cat": "esterilizacion",
+    "nom": "Autoclave de mesa 18 L clase B",
+    "marca": "Biobase",
+    "modelo": "BKMZA",
+    "origen": "China",
+    "resumen": "Autoclave de vapor clase B de 18 litros para consultorios y odontología.",
+    "caracteristicas": [
+     "18 litros",
+     "Clase B con prevacío",
+     "Impresora incorporada",
+     "220 V"
     ],
-    "hettich-rotofix-32a": [
-      "img/venta/web-hettich-rotofix-32a.jpg"
+    "areas": [
+     "Consulta externa",
+     "Odontología"
     ],
-    "hugemed-097345": [
-      "img/venta/web-hugemed-097345.jpg"
+    "aviso": "img/promos/biobase-bkm-za.jpg",
+    "fotos": [
+     "img/venta/biobase-bkm-za.jpg"
     ],
-    "imagenes-hs40": [
-      "img/venta/web-imagenes-hs40.jpg"
-    ],
-    "imagenes-v5": [
-      "img/venta/web-imagenes-v5.jpg"
-    ],
-    "imagenes-v8": [
-      "img/venta/web-imagenes-v8.jpg"
-    ],
-    "keewell-ft2800": [
-      "img/venta/web-keewell-ft2800.jpg"
-    ],
-    "laboratorio-bc-60": [
-      "img/venta/web-laboratorio-bc-60.jpg"
-    ],
-    "laboratorio-h100-plus": [
-      "img/venta/web-laboratorio-h100-plus.jpg"
-    ],
-    "laboratorio-h60s": [
-      "img/venta/web-laboratorio-h60s.jpg"
-    ],
-    "meling-dw-hl530": [
-      "img/venta/web-meling-dw-hl530.jpg"
-    ],
-    "mindray-a7": [
-      "img/venta/web-mindray-a7.jpg"
-    ],
-    "mindray-bc-30s": [
-      "img/venta/web-mindray-bc-30s.jpg"
-    ],
-    "mindray-bs-240-pro": [
-      "img/venta/web-mindray-bs-240-pro.jpg"
-    ],
-    "mindray-c3510": [
-      "img/venta/web-mindray-c3510.jpg"
-    ],
-    "mindray-cl-900i": [
-      "img/venta/web-mindray-cl-900i.jpg"
-    ],
-    "mindray-hybase-6100-plus": [
-      "img/venta/web-mindray-hybase-6100-plus.jpg"
-    ],
-    "mindray-hyled-200m": [
-      "img/venta/web-mindray-hyled-200m.jpg"
-    ],
-    "mindray-tv50": [
-      "img/venta/web-mindray-tv50.jpg"
-    ],
-    "optika-b-290tb": [
-      "img/venta/web-optika-b-290tb.jpg"
-    ],
-    "optika-b-382pli-alc": [
-      "img/venta/web-optika-b-382pli-alc.jpg"
-    ],
-    "sonoscape-096501": [
-      "img/venta/web-sonoscape-096501.jpg"
-    ],
-    "tuttnauer-101144": [
-      "img/venta/web-tuttnauer-101144.jpg"
-    ],
-    "ugaiya-099169": [
-      "img/venta/web-ugaiya-099169.jpg"
-    ]
-  },
-  "primerosWeb": [
-    "edan-se301",
-    "edan-099004"
-  ],
-  "stockVisible": {
-    "_nota": "YA NO SE USA. Recortaba el stock al 30 % (minimo 1, maximo 10) antes de guardarlo, asi que el numero recortado era el que usaban tambien el cotizador y el resto de la web. Ahora el stock interno es el real y el recorte se hace solo al mostrarlo: hasta 3 se ve la cantidad exacta y de 4 en adelante «3+ unidades». Esta en scripts/generar_paginas_venta.py (stock_txt) y en js/12-venta.js (vStockTxt). Se deja esta nota para que nadie vuelva a activarlo sin saber que ya hay un tope."
-  },
-  "codigosNTS": {
-    "boeco-076898": "D-280",
-    "ca-mi-askir-36-br": "D-86",
-    "ca-mi-new-askir-230-12v-br": "D-86",
-    "ca-mi-new-emivac": "D-86",
-    "cami-094407": "D-88",
-    "cardioline-touchecg-tab7": "D-1",
-    "cu-medical-096614": "D-447",
-    "cu-medical-cu-sp1-auto": "D-373",
-    "edan-086825": "D-18",
-    "edan-092463": "D-18",
-    "edan-092796": "D-18",
-    "edan-092797": "D-18",
-    "edan-093683": "D-448",
-    "edan-094577": "D-1",
-    "edan-095443": "D-18",
-    "edan-096982": "D-1",
-    "edan-099004": "D-18",
-    "edan-099606": "D-1",
-    "edan-100806": "D-18",
-    "edan-100807": "D-18",
-    "edan-100808": "D-18",
-    "edan-elite-v5": "D-18",
-    "edan-elite-v6": "D-18",
-    "edan-elite-v8": "D-18",
-    "edan-f15": "D-16",
-    "edan-f9-express": "D-15",
-    "edan-h100b-2": "D-334",
-    "edan-h30-pro": "D-448",
-    "edan-h60": "D-448",
-    "edan-h80s": "D-448",
-    "edan-iv12": "D-18",
-    "edan-iv15": "D-18",
-    "edan-iv17": "D-18",
-    "edan-m3a": "D-17",
-    "edan-sd-6": "D-96",
-    "edan-sonotrax-ii-pro": "D-97",
-    "esterilizacion-tiva2-h": "E-208",
-    "gemmy-010542": "D-269",
-    "gemmy-076299": "D-268",
-    "heine-084117": "D-28",
-    "heine-beta-200-2": "D-131",
-    "heine-beta-200-beta-100": "D-131",
-    "heine-beta-200-led-4": "D-131",
-    "heine-gamma-g5": "D-133",
-    "heine-gamma-xxl-lf-w": "D-133",
-    "heine-mini-3000-led": "D-131",
-    "hettich-haematokrit-200": "D-269",
-    "keewell-ft2800": "D-91",
-    "kls-martin-095440": "D-33",
-    "laboratorio-bc-60": "D-368",
-    "laboratorio-h60s": "D-448",
-    "laboratorio-h99s": "D-448",
-    "meling-biomedi-100408": "D-288",
-    "memmert-070394": "D-369",
-    "mindray-ba88a": "D-245",
-    "mindray-bc-30s": "D-448",
-    "mindray-epm-15": "D-18",
-    "mindray-hyled-200m": "D-34",
-    "monitoreo-cx10": "D-18",
-    "monitoreo-cx12": "D-18",
-    "monitoreo-cx15": "D-18",
-    "ningbo-david-ti-3000b": "D-112",
-    "optika-b-290tb": "D-60",
-    "optika-b-382pli-alc": "D-60",
-    "perlove-099414": "D-20",
-    "quirofano-proled-h6m": "D-34",
-    "riester-big-ben": "D-136",
-    "riester-big-ben-2": "D-133",
-    "riester-big-ben-3": "D-133",
-    "riester-econom": "D-131",
-    "riester-exacta": "D-133"
-  },
-  "nombresNTS": {
-    "D-1": "ELECTROCARDIOGRAFO",
-    "D-112": "INCUBADORA DE TRANSPORTE",
-    "D-131": "PANTOSCOPIO",
-    "D-133": "TENSIOMETRO ANEROIDE ADULTO",
-    "D-135": "TENSIOMETRO ANEROIDE RODABLE ADULTO",
-    "D-136": "TENSIOMETRO ANEROIDE RODABLE PEDIATRICO - NEONATAL",
-    "D-15": "MONITOR FETAL",
-    "D-16": "MONITOR FETAL GEMELAR",
-    "D-17": "PULSIOXIMETRO",
-    "D-18": "MONITOR DE FUNCIONES VITALES DE 5 PARAMETROS",
-    "D-20": "EQUIPO DE RAYOS X ESTACIONARIO DIGITAL",
-    "D-212": "ESTERILIZADOR CON GENERADOR ELECTRICO DE VAPOR DE 20 LITROS",
-    "D-217": "ESTERILIZADOR CON GENERADOR ELECTRICO DE VAPOR DE 50 LITROS (1)",
-    "D-245": "ANALIZADOR BIOQUIMICO SEMI AUTOMATICO",
-    "D-268": "CENTRIFUGA PARA 24 TUBOS",
-    "D-269": "CENTRIFUGA PARA MICROHEMATOCRITO",
-    "D-28": "LAMPARA DE EXAMEN CLINICO",
-    "D-280": "BALANZA ANALITICA DE PRECISION",
-    "D-288": "REFRIGERADORA PARA MEDICAMENTOS",
-    "D-33": "LAMPARA QUIRURGICA DE TECHO SIMPLE",
-    "D-334": "PULSIOXIMETRO PORTATIL",
-    "D-34": "LAMPARA QUIRURGICA RODABLE",
-    "D-368": "ANALIZADOR AUTOMATICO DE HEMOCULTIVO",
-    "D-369": "INCUBADORA PARA CULTIVO",
-    "D-373": "DESFIBRILADOR EXTERNO AUTOMATICO",
-    "D-447": "DESFIBRILADOR CON MONITOR Y PALETAS EXTERNAS",
-    "D-448": "ANALIZADOR HEMATOLOGICO",
-    "D-60": "MICROSCOPIO BINOCULAR ESTANDAR",
-    "D-86": "ASPIRADOR DE SECRECION PORTATIL",
-    "D-88": "ASPIRADOR DE SECRECIONES RODABLE",
-    "D-91": "CALENTADOR PARA SANGRE/SOLUCIONES",
-    "D-96": "DETECTOR DE LATIDOS FETALES DE SOBREMESA",
-    "D-97": "DETECTOR DE LATIDOS FETALES PORTATIL",
-    "E-208": "LAVADOR DESINFECTOR"
-  },
-  "datosFijos": {
-    "_nota": "Marca u origen que la hoja no trae (buscados en la web del fabricante). Solo se usan si la hoja está vacía.",
-    "diagnostico-c6a": {
-      "marca": "Edan",
-      "origen": "China"
-    },
-    "esterilizacion-tiva2-h": {
-      "marca": "Tuttnauer",
-      "origen": "Italia"
-    },
-    "imagenes-hs40": {
-      "marca": "Samsung",
-      "origen": "Corea del Sur"
-    },
-    "imagenes-v5": {
-      "marca": "Samsung",
-      "origen": "Corea del Sur"
-    },
-    "imagenes-v8": {
-      "marca": "Samsung",
-      "origen": "Corea del Sur"
-    },
-    "keewell-ft2800": {
-      "origen": "China"
-    },
-    "laboratorio-bc-60": {
-      "marca": "Autobio",
-      "origen": "China"
-    },
-    "laboratorio-h100-plus": {
-      "marca": "Lifotronic",
-      "origen": "China"
-    },
-    "laboratorio-h60s": {
-      "marca": "Edan",
-      "origen": "China"
-    },
-    "monitoreo-cx10": {
-      "marca": "Edan",
-      "origen": "China"
-    },
-    "monitoreo-cx12": {
-      "marca": "Edan",
-      "origen": "China"
-    },
-    "monitoreo-cx15": {
-      "marca": "Edan",
-      "origen": "China"
-    }
-  },
-  "landings": {
-    "_nota": "Páginas de aterrizaje por categoría: una página por familia de equipos, pensada para lo que la gente escribe en Google («autoclave de vapor precio», «esterilizador clase B»), no para el modelo. La ficha de cada equipo sigue existiendo; esta es la puerta de entrada que las reúne, compara precios y explica cómo elegir. El cuadro de precios, el rango y la lista de equipos se arman solos con el catálogo: aquí solo va el texto. Para crear otra, copia este bloque con el id de la categoría (los ids están en «categorias»). «rangos» declara subconjuntos de la familia para las respuestas: {\"mesa\": \"autoclave de mesa\"} filtra por el nombre del equipo y deja usar {mesa_min}, {mesa_max}, {mesa_min_cap} y {mesa_max_cap}. Hace falta porque una familia junta equipos que el cliente no compara entre sí: en esterilización conviven autoclaves de consultorio y un horizontal de 430 L para central, y el rango de toda la familia no responde a ninguna pregunta. Las capacidades NUNCA se escriben a mano junto a un número calculado: se separan en cuanto cambia el stock.",
-    "esterilizacion": {
-      "foto": "biobase-bkm-za",
-      "slug": "autoclaves-y-esterilizadores",
-      "h1": "Autoclaves y esterilizadores",
-      "titulo": "Autoclaves de vapor clase B en Perú: precios y modelos",
-      "descripcion": "Autoclaves de vapor clase B de 18 a 430 litros, esterilizador de calor seco y lavador desinfector, con stock en Lima. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
-      "entrada": "Vendemos autoclaves de vapor clase B, esterilizadores de calor seco y equipos de apoyo para la central de esterilización. Aquí están los modelos que tenemos, con su capacidad y su precio con IGV, y después una guía corta para elegir sin equivocarse.",
-      "guia": [
-        {
-          "h": "¿Clase B, clase S o clase N? Esta es la diferencia que importa",
-          "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases según lo que son capaces de esterilizar.<br><br><b>Clase N</b> es la más básica: solo sirve para instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire no sale y el vapor no llega adentro.<br><b>Clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos: hay que leer la ficha de ese modelo en concreto.<br><b>Clase B</b> hace vacío fraccionado antes de inyectar el vapor, así que saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas, que es el caso de casi cualquier consultorio, clínica o central.<br><br>En la práctica: si vas a esterilizar en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Todos los autoclaves de vapor de esta página son clase B, salvo donde dice otra cosa."
-        },
-        {
-          "h": "¿Qué capacidad necesito?",
-          "p": "La capacidad se mide por el volumen de la cámara y manda el tamaño de tu carga por turno, no el tamaño del local. Como orientación:<br><br><b>18 a 23 litros</b> · consultorio dental, podología, medicina estética, curaciones. Una o dos bandejas por ciclo.<br><b>25 a 30 litros</b> · consultorio médico, tópico, laboratorio pequeño. Cabe instrumental empaquetado sin apretarlo.<br><b>45 a 60 litros</b> · clínica, centro odontológico de varios sillones, central de esterilización chica. Menos ciclos al día y menos desgaste.<br><b>85 litros o más</b> · central de esterilización de clínica u hospital, normalmente con generador de vapor propio y, desde cierto tamaño, con doble puerta para separar el lado sucio del limpio.<br><br>Un consejo que ahorra plata: si hoy llenas la cámara dos veces por turno, el modelo de arriba te sale más barato en el tiempo, porque cada ciclo gasta luz, agua y vida útil del equipo."
-        },
-        {
-          "h": "Vapor o calor seco",
-          "p": "El <b>autoclave de vapor</b> es el estándar para instrumental quirúrgico, textiles y material empaquetado: esteriliza a 121 °C o 134 °C en ciclos de minutos.<br><br>El <b>esterilizador de calor seco</b> (estufa) trabaja a 160–180 °C durante una o dos horas y se usa para vidrio de laboratorio, polvos, aceites y grasas, es decir donde el vapor no entra o estropea el material. No reemplaza al autoclave para instrumental empaquetado.<br><br>Si vas a esterilizar material termosensible que no aguanta 121 °C, lo que corresponde es un equipo de baja temperatura (peróxido de hidrógeno), no un autoclave."
-        },
-        {
-          "h": "Cómo se compra un esterilizador en el Estado",
-          "p": "Si el equipo es para un establecimiento público, lo más probable es que el expediente no pida «un autoclave de 45 litros»: pida un <b>código</b>. Entender eso ahorra mucho tiempo.<br><br>El Ministerio de Salud mantiene un listado de denominaciones de equipamiento, la <b>NTS N°113-MINSA/DGIEM-V.01</b>, donde cada tipo de equipo tiene su código, del estilo <i>D-212</i> o <i>D-217</i>. Ese código es una <b>partida del programa médico arquitectónico</b>: identifica qué equipo va en qué ambiente, igual que una partida de obra identifica un muro o una puerta. Por eso el comprador del Estado busca por código y no por marca: está armando un ambiente, no eligiendo un modelo.<br><br>Lo que mucha gente confunde: <b>la denominación no fija la capacidad mínima que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> —las especificaciones técnicas— de cada expediente, y cada entidad la redacta con su propio criterio. Dos hospitales pueden pedir la misma denominación y exigir cosas distintas. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, punto por punto, no contra el listado.<br><br>En nuestras fichas el código va como un dato más, junto a la marca, el modelo y la capacidad real en litros, para que lo ubiques rápido. <b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, línea por línea, con el modelo que ofertamos y lo que sí y lo que no cubre."
-        }
-      ],
-      "faq": [
-        {
-          "q": "¿Cuánto cuesta un autoclave de vapor en Perú?",
-          "r": "Depende de la capacidad. Un autoclave de mesa clase B, que es lo que usan consultorios y clínicas, cuesta entre {mesa_min} ({mesa_min_cap}) y {mesa_max} ({mesa_max_cap}), con IGV incluido: los de menor litraje para consultorio y los de mayor para clínica. Para central de esterilización hay equipos horizontales de mucha más capacidad, con precio según la instalación."
-        },
-        {
-          "q": "¿Qué significa que un autoclave sea clase B?",
-          "r": "Que hace vacío fraccionado antes de inyectar el vapor, según la norma EN 13060. Eso saca el aire de los instrumentos huecos y de los materiales porosos, así que puede esterilizar material empaquetado, textiles y lúmenes. Las clases N y S no pueden con todo eso."
-        },
-        {
-          "q": "¿Entregan en provincias?",
-          "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
-        },
-        {
-          "q": "¿Qué garantía tienen?",
-          "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
-        },
-        {
-          "q": "¿Puedo pedir una cotización formal?",
-          "r": "Sí, y la armas tú mismo en segundos: marca los equipos que te interesan, pon las cantidades y te sale el documento con el detalle, el IGV y el total, listo para adjuntarlo a tu expediente. También puedes escribirnos por WhatsApp y te la mandamos."
-        }
-      ],
-      "rangos": {
-        "mesa": "autoclave de mesa"
-      }
-    },
-    "monitoreo": {
-      "foto": "edan-100806",
-      "slug": "monitores-de-signos-vitales",
-      "h1": "Monitores de signos vitales",
-      "titulo": "Monitores de signos vitales: precios en Perú",
-      "descripcion": "Monitores multiparámetro, pulsioxímetros y monitores para UCI, con stock en Lima. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
-      "entrada": "Monitores de cabecera, de transporte y de UCI, pulsioxímetros de mesa y de mano. Aquí están los modelos que tenemos, con su precio con IGV. Lo que define el precio es el número de parámetros (ECG, SpO2, presión, temperatura, capnografía), el tamaño de la pantalla y si lleva impresora."
-    },
-    "reanimacion": {
-      "foto": "cu-medical-dea",
-      "slug": "desfibriladores-y-dea",
-      "h1": "Desfibriladores y reanimación",
-      "titulo": "Desfibriladores y DEA: precios en Perú",
-      "descripcion": "Desfibriladores con monitor, DEA de acceso público y coches de paro, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
-      "entrada": "Desfibriladores bifásicos con monitor para emergencia y UCI, desfibriladores externos automáticos (DEA) para ambulancias, colegios y empresas, y coches de paro equipados. El DEA es el de uso guiado por voz, pensado para que lo use personal no médico; el desfibrilador con monitor es el de uso hospitalario, con paletas y marcapaso."
-    },
-    "diagnostico": {
-      "slug": "equipos-de-diagnostico-clinico",
-      "h1": "Equipos de diagnóstico",
-      "titulo": "Electrocardiógrafos, tensiómetros y equipos de diagnóstico: precios en Perú",
-      "descripcion": "Electrocardiógrafos, espirómetros, MAPA, tensiómetros, estetoscopios y equipos de otorrino y oftalmología, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-      "entrada": "Es la familia más variada: desde un estetoscopio hasta un electrocardiógrafo de 12 canales o un oftalmoscopio indirecto. Aquí están todos los equipos con su precio con IGV, para que ubiques rápido lo que buscas."
-    },
-    "neonatal": {
-      "foto": "david-yp-2000",
-      "slug": "incubadoras-y-equipos-neonatales",
-      "h1": "Neonatología y obstetricia",
-      "titulo": "Incubadoras, cunas de calor radiante y monitores fetales: precios en Perú",
-      "descripcion": "Incubadoras, cunas de calor radiante, monitores fetales y detectores de latidos, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
-      "entrada": "Equipos para sala de partos, neonatología y control prenatal: incubadoras estándar y de transporte, cunas de calor radiante, monitores fetales de uno y dos bebés, y detectores de latidos de mano y de mesa."
-    },
-    "quirofano": {
-      "slug": "equipos-de-quirofano",
-      "h1": "Quirófano y aspiración",
-      "titulo": "Mesas de operaciones, lámparas quirúrgicas y electrobisturíes: precios en Perú",
-      "descripcion": "Mesas de operaciones, lámparas quirúrgicas, electrobisturíes, máquinas de anestesia y aspiradores de secreciones, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-      "entrada": "Todo lo que lleva una sala de operaciones: la mesa, la lámpara de techo o rodable, el electrobisturí, la máquina de anestesia y el aspirador. Si estás equipando un quirófano completo, arma la cotización con todo junto y te la mandamos en un solo documento."
-    },
-    "uci": {
-      "foto": "siare-aria-104",
-      "slug": "ventiladores-mecanicos-y-bombas-de-infusion",
-      "h1": "Ventilación e infusión",
-      "titulo": "Ventiladores mecánicos y bombas de infusión: precios en Perú",
-      "descripcion": "Ventiladores mecánicos de UCI y de transporte y bombas de infusión, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
-      "entrada": "Ventiladores mecánicos para cuidados intensivos y para traslado, y bombas de infusión volumétricas. Son equipos de soporte vital: la instalación, la capacitación del personal y el mantenimiento después de la venta van incluidos en la entrega."
-    },
-    "imagenes": {
-      "slug": "ecografos-y-rayos-x",
-      "h1": "Imagenología",
-      "titulo": "Ecógrafos y equipos de rayos X: precios en Perú",
-      "descripcion": "Ecógrafos Doppler color portátiles y rodables y equipos de rayos X digitales, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-      "entrada": "Ecógrafos Doppler color, portátiles y rodables, con sus transductores, y equipos de rayos X digitales. Lo que marca la diferencia de precio es el número y el tipo de transductores que incluye y las aplicaciones que trae cargadas. Dinos para qué especialidad es y te decimos qué configuración te conviene."
-    },
-    "laboratorio": {
-      "slug": "equipos-de-laboratorio-clinico",
-      "h1": "Equipos de laboratorio",
-      "titulo": "Analizadores, microscopios y centrífugas de laboratorio: precios en Perú",
-      "descripcion": "Analizadores hematológicos y bioquímicos, microscopios, centrífugas, balanzas, incubadoras de cultivo y cabinas de flujo laminar, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-      "entrada": "Equipamiento para laboratorio clínico y de investigación: analizadores de hematología, bioquímica y coagulación, microscopios binoculares y estereoscópicos, centrífugas, balanzas analíticas y de precisión, estufas, incubadoras y cabinas de flujo laminar. Es nuestra familia más grande."
-    },
-    "cadena-frio": {
-      "slug": "refrigeradoras-de-medicamentos-y-vacunas",
-      "h1": "Cadena de frío",
-      "titulo": "Refrigeradoras de medicamentos y vacunas: precios en Perú",
-      "descripcion": "Refrigeradoras de medicamentos y vacunas, congeladores de laboratorio y conservadoras de banco de sangre, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
-      "entrada": "Refrigeradoras y congeladores de uso médico, que no son lo mismo que una refrigeradora doméstica: mantienen la temperatura estable dentro del rango exigido, llevan registro y alarma de temperatura, y es lo que pide DIGEMID para conservar vacunas y medicamentos."
-    }
-  },
-  "codigosEquipo": {
-    "_nota": "Código del equipo, tal como lo indicó el dueño. Sale en el bloque de datos técnicos de la ficha, con la etiqueta «Código» y junto a la capacidad en litros. NO se cita ninguna norma ni listado, no va en el texto corrido ni en la meta-descripción, y no se infiere para ningún otro equipo: solo salen los que estén escritos aquí.",
-    "biobase-bkm-za": {
-      "codigo": "D-212",
-      "capacidad": "18 L"
-    },
-    "biobase-bkm-zb": {
-      "codigo": "D-212",
-      "capacidad": "23 L"
-    },
-    "biobase-bkm-z45b": {
-      "codigo": "D-217",
-      "capacidad": "45 L"
-    },
-    "biobase-bkm-z60b": {
-      "codigo": "D-217",
-      "capacidad": "60 L"
-    }
-  },
-  "textosFicha": {
-    "_nota": "Texto largo de la página de un equipo: va DEBAJO de las pestañas, con el mismo aspecto que la guía de las páginas de familia. «guia» son las secciones con título (h2) y «faq» las preguntas plegables, que además se publican como datos estructurados para Google. Los huecos entre llaves los rellena el generador al escribir la página, para que no se queden viejos: {precio}, {plazo}, {garantia}, {pago}, {codigo} y {capacidad}. Reglas que valen para todas: no se inventa ningún dato técnico; lo que no esté en los datos del repositorio no se escribe. La GUÍA de la familia explica el sistema de códigos; la ficha solo muestra el código como dato. La sección «Los parámetros completos del fabricante» solo va en los equipos SIN archivo en data/fichas-venta/: el día que entre el catálogo del ZA o el ZB, hay que quitarles esa sección.",
-    "biobase-bkm-za": {
-      "guia": [
-        {
-          "h": "Para qué sirve este autoclave",
-          "p": "El {modelo} esteriliza con vapor de agua a presión. Es de mesa, de 18 litros, la medida de un consultorio: dental, de podología, de medicina estética o de curaciones, donde entran una o dos bandejas de instrumental por ciclo.<br><br>La medida que decide no es el tamaño del local, sino cuánto instrumental sale por turno. Si llenas la cámara dos veces en el mismo turno, el modelo de arriba te sale más barato con el tiempo: cada ciclo gasta luz, agua y vida útil del equipo, y hacer el doble de ciclos es pagar el doble de todo eso. Es la cuenta que conviene hacer antes de elegir, y la hacemos contigo sin compromiso."
-        },
-        {
-          "h": "Qué significa que sea clase B",
-          "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases, según lo que son capaces de esterilizar. No es una etiqueta comercial: es lo que define si el equipo te sirve para lo que haces.<br><br>Un autoclave <b>clase N</b> solo esteriliza instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire que queda dentro no sale y el vapor no llega al interior. Un <b>clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos, así que hay que leer la ficha de ese modelo en concreto.<br><br>El <b>clase B</b> hace vacío antes de inyectar el vapor, y por eso saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas. En la práctica: si esterilizas en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Este equipo lo es, con prevacío."
-        },
-        {
-          "h": "Qué trae el equipo",
-          "p": "<b>Cámara de 18 litros</b> y ciclo de vapor clase B con prevacío.<br><b>Impresora incorporada</b>, para dejar impreso el resultado de cada ciclo.<br><b>Alimentación a 220 V</b>, la red común en el Perú."
-        },
-        {
-          "h": "Los parámetros completos del fabricante",
-          "p": "Los parámetros completos del fabricante están en la pestaña <b>Parámetros técnicos</b>, y puedes descargar la ficha en PDF desde el botón de arriba. Si necesitas algún dato que no esté ahí, escríbenos por WhatsApp."
-        },
-        {
-          "h": "Dónde se usa",
-          "p": "Está pensado para <b>consulta externa</b> y <b>odontología</b>. Por capacidad, 18 litros es la medida que suele corresponder a un consultorio dental, de podología, de medicina estética o de curaciones."
-        },
-        {
-          "h": "Entrega, garantía y forma de pago",
-          "pestana": "garantia",
-          "p": "Este equipo es de <b>stock propio</b>: no se pide al fabricante, ya está en nuestro almacén en Lima. La entrega es <b>{plazo}</b> desde la orden de compra, en Lima y en provincias.<br><br>La <b>garantía es de {garantia} meses</b>, y después de la venta seguimos haciendo el mantenimiento del equipo.<br><br>La forma de pago es <b>{pago}</b><br><br>Con el equipo va el <b>manual de usuario</b>, el <b>certificado de garantía</b> y la <b>capacitación de uso en la entrega</b>: quien lo va a operar aprende a cargar la cámara, elegir el programa y leer el resultado del ciclo. La capacitación no se cobra aparte. La instalación se cotiza aparte según la ciudad."
-        },
-        {
-          "h": "Si compras para el Estado",
-          "p": "Este equipo lleva el <b>Cod. {codigo}</b>, con capacidad de <b>{capacidad}</b>. Si nos mandas la especificación técnica de tu expediente, te devolvemos el cuadro de cumplimiento punto por punto con este modelo."
-        }
-      ],
-      "faq": [
-        {
-          "q": "¿Cuánto cuesta el autoclave {marca} {modelo} en Perú?",
-          "r": "Hoy está en <b>{precio}</b> con IGV incluido. Es un precio especial, válido hasta agotar el stock de esta promoción; se confirma por escrito en la cotización."
-        },
-        {
-          "q": "¿Sirve para esterilizar instrumental empaquetado y mangueras?",
-          "r": "Sí. Es clase B con prevacío, que es la clase que saca el aire de las bolsas, de los lúmenes y de las telas. Un clase N o un clase S no te garantizan eso."
-        },
-        {
-          "q": "¿En cuánto tiempo lo entregan y llega a provincias?",
-          "r": "De {plazo}, porque es stock nuestro. Entregamos en Lima y en todo el país; el envío a provincias se coordina al emitir la cotización."
-        },
-        {
-          "q": "¿Qué garantía tiene y qué pasa después?",
-          "r": "{garantia} meses de garantía. Terminada la garantía seguimos haciendo el mantenimiento del equipo."
-        },
-        {
-          "q": "¿Entra en una cotización para una licitación?",
-          "r": "Sí. Emitimos cotización formal con los datos de tu expediente, y si nos mandas la especificación técnica te devolvemos el cuadro de cumplimiento punto por punto."
-        }
-      ]
-    },
-    "biobase-bkm-zb": {
-      "guia": [
-        {
-          "h": "Para qué sirve este autoclave",
-          "p": "El {modelo} esteriliza con vapor de agua a presión. Es de mesa, de 23 litros: el escalón siguiente al de 18, para el consultorio que llena la cámara todos los días o que esteriliza cargas empaquetadas de forma seguida.<br><br>La medida que decide no es el tamaño del local, sino cuánto instrumental sale por turno. Si llenas la cámara dos veces en el mismo turno, el modelo de arriba te sale más barato con el tiempo: cada ciclo gasta luz, agua y vida útil del equipo, y hacer el doble de ciclos es pagar el doble de todo eso. Es la cuenta que conviene hacer antes de elegir, y la hacemos contigo sin compromiso."
-        },
-        {
-          "h": "Qué significa que sea clase B",
-          "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases, según lo que son capaces de esterilizar. No es una etiqueta comercial: es lo que define si el equipo te sirve para lo que haces.<br><br>Un autoclave <b>clase N</b> solo esteriliza instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire que queda dentro no sale y el vapor no llega al interior. Un <b>clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos, así que hay que leer la ficha de ese modelo en concreto.<br><br>El <b>clase B</b> hace vacío antes de inyectar el vapor, y por eso saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas. En la práctica: si esterilizas en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Este equipo lo es, con prevacío."
-        },
-        {
-          "h": "Qué trae el equipo",
-          "p": "<b>Cámara de 23 litros</b> y ciclo de vapor clase B con prevacío.<br><b>Impresora incorporada</b>, para dejar impreso el resultado de cada ciclo.<br><b>Puerto USB</b>.<br><b>Alimentación a 220 V</b>, la red común en el Perú."
-        },
-        {
-          "h": "Los parámetros completos del fabricante",
-          "p": "Los parámetros completos del fabricante están en la pestaña <b>Parámetros técnicos</b>, y puedes descargar la ficha en PDF desde el botón de arriba. Si necesitas algún dato que no esté ahí, escríbenos por WhatsApp."
-        },
-        {
-          "h": "Dónde se usa",
-          "p": "Está pensado para <b>consulta externa</b> y <b>odontología</b>. Por capacidad, 23 litros es la medida que suele corresponder a un consultorio dental de varios sillones, a un tópico o a un centro médico con sala de procedimientos."
-        },
-        {
-          "h": "Entrega, garantía y forma de pago",
-          "pestana": "garantia",
-          "p": "Este equipo es de <b>stock propio</b>: no se pide al fabricante, ya está en nuestro almacén en Lima. La entrega es <b>{plazo}</b> desde la orden de compra, en Lima y en provincias.<br><br>La <b>garantía es de {garantia} meses</b>, y después de la venta seguimos haciendo el mantenimiento del equipo.<br><br>La forma de pago es <b>{pago}</b><br><br>Con el equipo va el <b>manual de usuario</b>, el <b>certificado de garantía</b> y la <b>capacitación de uso en la entrega</b>: quien lo va a operar aprende a cargar la cámara, elegir el programa y leer el resultado del ciclo. La capacitación no se cobra aparte. La instalación se cotiza aparte según la ciudad."
-        },
-        {
-          "h": "Si compras para el Estado",
-          "p": "Este equipo lleva el <b>Cod. {codigo}</b>, con capacidad de <b>{capacidad}</b>. Si nos mandas la especificación técnica de tu expediente, te devolvemos el cuadro de cumplimiento punto por punto con este modelo."
-        }
-      ],
-      "faq": [
-        {
-          "q": "¿Cuánto cuesta el autoclave {marca} {modelo} en Perú?",
-          "r": "Hoy está en <b>{precio}</b> con IGV incluido. Es un precio especial, válido hasta agotar el stock de esta promoción; se confirma por escrito en la cotización."
-        },
-        {
-          "q": "¿Sirve para esterilizar instrumental empaquetado y mangueras?",
-          "r": "Sí. Es clase B con prevacío, que es la clase que saca el aire de las bolsas, de los lúmenes y de las telas. Un clase N o un clase S no te garantizan eso."
-        },
-        {
-          "q": "¿En cuánto tiempo lo entregan y llega a provincias?",
-          "r": "De {plazo}, porque es stock nuestro. Entregamos en Lima y en todo el país; el envío a provincias se coordina al emitir la cotización."
-        },
-        {
-          "q": "¿Qué garantía tiene y qué pasa después?",
-          "r": "{garantia} meses de garantía. Terminada la garantía seguimos haciendo el mantenimiento del equipo."
-        },
-        {
-          "q": "¿Entra en una cotización para una licitación?",
-          "r": "Sí. Emitimos cotización formal con los datos de tu expediente, y si nos mandas la especificación técnica te devolvemos el cuadro de cumplimiento punto por punto."
-        }
-      ]
-    },
-    "biobase-bkm-z45b": {
-      "guia": [
-        {
-          "h": "Para qué sirve este autoclave",
-          "p": "El {modelo} esteriliza con vapor de agua a presión. Es de mesa, de 45 litros, y cubre el salto entre el equipo de consultorio y la autoclave grande de central: una clínica, un centro odontológico de varios sillones o una central de esterilización chica.<br><br>La medida que decide no es el tamaño del local, sino cuánto instrumental sale por turno. Si llenas la cámara dos veces por turno, el modelo de arriba te sale más barato con el tiempo: cada ciclo gasta luz, agua y vida útil del equipo, y hacer el doble de ciclos es pagar el doble de todo eso."
-        },
-        {
-          "h": "Qué significa que sea clase B",
-          "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases, según lo que son capaces de esterilizar. No es una etiqueta comercial: es lo que define si el equipo te sirve para lo que haces.<br><br>Un autoclave <b>clase N</b> solo esteriliza instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire que queda dentro no sale y el vapor no llega al interior. Un <b>clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos, así que hay que leer la ficha de ese modelo en concreto.<br><br>El <b>clase B</b> hace vacío antes de inyectar el vapor, y por eso saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas. En la práctica: si esterilizas en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Este equipo lo es, con prevacío."
-        },
-        {
-          "h": "Qué trae el equipo",
-          "p": "<b>Cámara de 45 litros</b> en acero S30408, con rack de 3 bandejas.<br><b>Puerta automática</b> y <b>pantalla táctil LCD de 5 pulgadas</b>.<br><b>Generador de vapor</b>: el equipo produce su propio vapor.<br><b>Vacío de alta eficiencia</b>, con bomba de agua de alta presión y eyector.<br><b>Tanque de agua de 14 litros</b> en acero inoxidable, con filtros de desmontaje rápido y filtro de aire de 0,22 μm.<br><b>Impresora y puerto USB de serie</b>, y sonda móvil que mide la temperatura dentro del líquido.<br><b>Alimentación a 220 V</b>, la red común en el Perú.<br><br>La tabla completa, con presiones, temperaturas, medidas y pesos, está en la pestaña «Parámetros técnicos» de esta misma página, y también en la ficha técnica en PDF que puedes descargar arriba."
-        },
-        {
-          "h": "Si lo vas a instalar en altura",
-          "p": "El equipo estándar opera <b>hasta 2000 m sobre el nivel del mar</b>, que cubre Lima, la costa y buena parte de la sierra baja. Por encima de esa altura el fabricante hace una <b>versión de altura</b>, que se solicita al pedirlo: dinos la ciudad donde va a trabajar y lo verificamos antes de cotizar."
-        },
-        {
-          "h": "Dónde se usa",
-          "p": "Está pensado para <b>central de esterilización</b> y <b>centro quirúrgico</b>. Por capacidad, 45 litros es también la medida que suele corresponder a una clínica, a un centro odontológico de varios sillones y a una central de esterilización chica."
-        },
-        {
-          "h": "Entrega, garantía y forma de pago",
-          "pestana": "garantia",
-          "p": "Este equipo es de <b>stock propio</b>: no se pide al fabricante, ya está en nuestro almacén en Lima. La entrega es <b>{plazo}</b> desde la orden de compra, en Lima y en provincias.<br><br>La <b>garantía es de {garantia} meses</b>, y después de la venta seguimos haciendo el mantenimiento del equipo.<br><br>La forma de pago es <b>{pago}</b><br><br>Con el equipo va el <b>manual de usuario</b>, el <b>certificado de garantía</b> y la <b>capacitación de uso en la entrega</b>: quien lo va a operar aprende a cargar la cámara, elegir el programa y leer el resultado del ciclo. La capacitación no se cobra aparte. La instalación se cotiza aparte según la ciudad."
-        },
-        {
-          "h": "Si compras para el Estado",
-          "p": "Este equipo lleva el <b>Cod. {codigo}</b>, con capacidad de <b>{capacidad}</b>. Si nos mandas la especificación técnica de tu expediente, te devolvemos el cuadro de cumplimiento punto por punto con este modelo."
-        }
-      ],
-      "faq": [
-        {
-          "q": "¿Cuánto cuesta el autoclave {marca} {modelo} en Perú?",
-          "r": "Hoy está en <b>{precio}</b> con IGV incluido. Es un precio especial, válido hasta agotar el stock de esta promoción; se confirma por escrito en la cotización."
-        },
-        {
-          "q": "¿Sirve para esterilizar instrumental empaquetado y mangueras?",
-          "r": "Sí. Es clase B con prevacío, que es la clase que saca el aire de las bolsas, de los lúmenes y de las telas. Un clase N o un clase S no te garantizan eso."
-        },
-        {
-          "q": "¿Funciona en ciudades de altura?",
-          "r": "El equipo estándar opera hasta 2000 m sobre el nivel del mar. Por encima de esa altura el fabricante hace una versión de altura, que se solicita al pedirlo: dinos la ciudad donde va a trabajar y lo verificamos antes de cotizar."
-        },
-        {
-          "q": "¿En cuánto tiempo lo entregan y llega a provincias?",
-          "r": "De {plazo}, porque es stock nuestro. Entregamos en Lima y en todo el país; el envío a provincias se coordina al emitir la cotización."
-        },
-        {
-          "q": "¿Qué garantía tiene y qué pasa después?",
-          "r": "{garantia} meses de garantía. Terminada la garantía seguimos haciendo el mantenimiento del equipo."
-        },
-        {
-          "q": "¿Entra en una cotización para una licitación?",
-          "r": "Sí. Emitimos cotización formal con los datos de tu expediente, y si nos mandas la especificación técnica te devolvemos el cuadro de cumplimiento punto por punto."
-        }
-      ]
-    },
-    "biobase-bkm-z60b": {
-      "guia": [
-        {
-          "h": "Para qué sirve este autoclave",
-          "p": "El {modelo} esteriliza con vapor de agua a presión. Es de mesa, de 60 litros: el mayor de la serie y el que corresponde a una central de esterilización que trabaja todo el día, a una clínica con varias salas o a un centro quirúrgico.<br><br>La medida que decide no es el tamaño del local, sino cuánto instrumental sale por turno. Si llenas la cámara dos veces por turno con un equipo más chico, este te sale más barato con el tiempo: cada ciclo gasta luz, agua y vida útil del equipo, y hacer el doble de ciclos es pagar el doble de todo eso."
-        },
-        {
-          "h": "Qué significa que sea clase B",
-          "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases, según lo que son capaces de esterilizar. No es una etiqueta comercial: es lo que define si el equipo te sirve para lo que haces.<br><br>Un autoclave <b>clase N</b> solo esteriliza instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire que queda dentro no sale y el vapor no llega al interior. Un <b>clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos, así que hay que leer la ficha de ese modelo en concreto.<br><br>El <b>clase B</b> hace vacío antes de inyectar el vapor, y por eso saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas. En la práctica: si esterilizas en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Este equipo lo es, con prevacío."
-        },
-        {
-          "h": "Qué trae el equipo",
-          "p": "<b>Cámara de 60 litros</b> en acero S30408, con rack de 3 bandejas.<br><b>Puerta automática</b> y <b>pantalla táctil LCD de 7 pulgadas</b>.<br><b>Generador de vapor</b>: el equipo produce su propio vapor.<br><b>Vacío de alta eficiencia</b>, con bomba de agua de alta presión y eyector.<br><b>Tanque de agua de 14 litros</b> en acero inoxidable, con filtros de desmontaje rápido y filtro de aire de 0,22 μm.<br><b>Impresora y puerto USB de serie</b>, y sonda móvil que mide la temperatura dentro del líquido.<br><b>Alimentación a 220 V</b>, la red común en el Perú.<br><br>La tabla completa, con presiones, temperaturas, medidas y pesos, está en la pestaña «Parámetros técnicos» de esta misma página, y también en la ficha técnica en PDF que puedes descargar arriba."
-        },
-        {
-          "h": "Si lo vas a instalar en altura",
-          "p": "El equipo estándar opera <b>hasta 2000 m sobre el nivel del mar</b>, que cubre Lima, la costa y buena parte de la sierra baja. Por encima de esa altura el fabricante hace una <b>versión de altura</b>, que se solicita al pedirlo: dinos la ciudad donde va a trabajar y lo verificamos antes de cotizar."
-        },
-        {
-          "h": "Dónde se usa",
-          "p": "Está pensado para <b>central de esterilización</b> y <b>centro quirúrgico</b>. Por capacidad, 60 litros es la medida que suele corresponder a una central de esterilización de clínica, a un centro quirúrgico y a un centro odontológico grande."
-        },
-        {
-          "h": "Entrega, garantía y forma de pago",
-          "pestana": "garantia",
-          "p": "Este equipo es de <b>stock propio</b>: no se pide al fabricante, ya está en nuestro almacén en Lima. La entrega es <b>{plazo}</b> desde la orden de compra, en Lima y en provincias.<br><br>La <b>garantía es de {garantia} meses</b>, y después de la venta seguimos haciendo el mantenimiento del equipo.<br><br>La forma de pago es <b>{pago}</b><br><br>Con el equipo va el <b>manual de usuario</b>, el <b>certificado de garantía</b> y la <b>capacitación de uso en la entrega</b>: quien lo va a operar aprende a cargar la cámara, elegir el programa y leer el resultado del ciclo. La capacitación no se cobra aparte. La instalación se cotiza aparte según la ciudad."
-        },
-        {
-          "h": "Si compras para el Estado",
-          "p": "Este equipo lleva el <b>Cod. {codigo}</b>, con capacidad de <b>{capacidad}</b>. Si nos mandas la especificación técnica de tu expediente, te devolvemos el cuadro de cumplimiento punto por punto con este modelo."
-        }
-      ],
-      "faq": [
-        {
-          "q": "¿Cuánto cuesta el autoclave {marca} {modelo} en Perú?",
-          "r": "Hoy está en <b>{precio}</b> con IGV incluido. Es un precio especial, válido hasta agotar el stock de esta promoción; se confirma por escrito en la cotización."
-        },
-        {
-          "q": "¿Sirve para esterilizar instrumental empaquetado y mangueras?",
-          "r": "Sí. Es clase B con prevacío, que es la clase que saca el aire de las bolsas, de los lúmenes y de las telas. Un clase N o un clase S no te garantizan eso."
-        },
-        {
-          "q": "¿Funciona en ciudades de altura?",
-          "r": "El equipo estándar opera hasta 2000 m sobre el nivel del mar. Por encima de esa altura el fabricante hace una versión de altura, que se solicita al pedirlo: dinos la ciudad donde va a trabajar y lo verificamos antes de cotizar."
-        },
-        {
-          "q": "¿En cuánto tiempo lo entregan y llega a provincias?",
-          "r": "De {plazo}, porque es stock nuestro. Entregamos en Lima y en todo el país; el envío a provincias se coordina al emitir la cotización."
-        },
-        {
-          "q": "¿Qué garantía tiene y qué pasa después?",
-          "r": "{garantia} meses de garantía. Terminada la garantía seguimos haciendo el mantenimiento del equipo."
-        },
-        {
-          "q": "¿Entra en una cotización para una licitación?",
-          "r": "Sí. Emitimos cotización formal con los datos de tu expediente, y si nos mandas la especificación técnica te devolvemos el cuadro de cumplimiento punto por punto."
-        }
-      ]
-    }
+    "precio": 8000,
+    "stock": 2,
+    "remate": 1
+   }
+  ]
+ },
+ "promociones": {
+  "_nota": "PROMOCIONES cargadas desde aquí. Lo normal es manejarlas en la hoja de venta (columnas precio_promo, promo_hasta y remate); esto es el camino alterno, y si un equipo está en los dos sitios manda la hoja. Por equipo: «ahora» es el precio rebajado que paga el cliente, «hasta» el último día (AAAA-MM-DD) y «remate» true para que además salte en la ventana flotante de la tienda. El precio tachado sale solo de la hoja, no se escribe. Pasada la fecha, o si «ahora» no es menor que el precio de la hoja, la promoción desaparece sola.",
+  "_ejemplo": {
+   "ahora": 849,
+   "hasta": "2026-10-31",
+   "remate": true
   }
+ },
+ "noPublicar": {
+  "_nota": "Equipos que NO se publican aunque la hoja diga publicar = SI. Motivo: en Falabella se vende el mismo modelo más barato que nuestro propio costo de proveedor, así que no hay precio con el que competir (estudio del 4/10/2026 en docs/comparacion-falabella-2026-10-04.md). Para volver a publicar uno, borra su línea de aquí.",
+  "riester-exacta": "S/ 401; en Falabella hay 4 vendedores entre S/ 280 y S/ 340 y nuestro costo ya es S/ 297",
+  "riester-ri-champion-n": "S/ 740; en Falabella desde S/ 426 (el mismo 1725-145 a S/ 612) y nuestro costo es S/ 548"
+ },
+ "fotosLocales": [
+  "baix-100921",
+  "baix-48l",
+  "biobase-bsc-4fa2",
+  "boeco-010664",
+  "boeco-030203",
+  "boeco-075437",
+  "boeco-076505",
+  "boeco-076898",
+  "boeco-077612",
+  "boeco-077672",
+  "boeco-081262",
+  "boeco-082095",
+  "boeco-087895",
+  "boeco-091295",
+  "boeco-c-28a",
+  "ca-mi-askir-36-br",
+  "ca-mi-new-askir-230-12v-br",
+  "ca-mi-new-emivac",
+  "cami-094407",
+  "cami-new-askir-30",
+  "cami-new-hospivac-350",
+  "cardioline-walk400h",
+  "cu-medical-096614",
+  "cu-medical-cu-sp1-auto",
+  "cu-medical-dea",
+  "cu-medical-hd1",
+  "david-hkn-93a",
+  "david-ti-2000",
+  "david-yp-2000",
+  "edan-086825",
+  "edan-091592",
+  "edan-092463",
+  "edan-092796",
+  "edan-092797",
+  "edan-093683",
+  "edan-094577",
+  "edan-095443",
+  "edan-096982",
+  "edan-099004",
+  "edan-099606",
+  "edan-100806",
+  "edan-100807",
+  "edan-100808",
+  "edan-acclarix-lx3",
+  "edan-elite-v5",
+  "edan-elite-v6",
+  "edan-elite-v8",
+  "edan-f15",
+  "edan-f3",
+  "edan-f9",
+  "edan-f9-express",
+  "edan-h100b",
+  "edan-h100b-2",
+  "edan-h30-pro",
+  "edan-h60",
+  "edan-h80s",
+  "edan-im20",
+  "edan-im3s",
+  "edan-im50",
+  "edan-iv12",
+  "edan-iv15",
+  "edan-iv17",
+  "edan-m3",
+  "edan-m3a",
+  "edan-sa-10",
+  "edan-sd-6",
+  "edan-sd3-plus",
+  "edan-sd5",
+  "edan-se301",
+  "edan-sonotrax-ii-pro",
+  "gemmy-010542",
+  "gemmy-010762",
+  "gemmy-030070",
+  "gemmy-071351",
+  "gemmy-072210",
+  "gemmy-076299",
+  "gemmy-087719",
+  "heine-073492",
+  "heine-083007",
+  "heine-084116",
+  "heine-084117",
+  "heine-097596",
+  "heine-beta-200",
+  "heine-beta-200-2",
+  "heine-beta-200-beta-100",
+  "heine-beta-200-led",
+  "heine-beta-200s-led",
+  "heine-gamma-g5",
+  "heine-gamma-xxl-lf-s",
+  "heine-gamma-xxl-lf-w",
+  "heine-mini-3000-led",
+  "kls-marled-e9i",
+  "kls-marled-x",
+  "kls-martin-074705",
+  "kls-martin-084199",
+  "kls-martin-087352",
+  "kls-martin-095440",
+  "kls-martin-096941",
+  "led-spa-075336",
+  "led-spa-surtron-200",
+  "led-spa-surtron-50d",
+  "led-spa-surtron-80",
+  "led-spa-surtron-touch-200",
+  "ledspa-surtron-300",
+  "medifa-089727",
+  "medifa-6000",
+  "medrena-sp50",
+  "medrena-vp50-pro",
+  "meling-biomedi-100408",
+  "meling-dw-fl528",
+  "meling-xc-630l",
+  "meling-yc-315l",
+  "memmert-070394",
+  "memmert-089258",
+  "memmert-in55",
+  "memmert-sn-75",
+  "memmert-sn55",
+  "memmert-un-110",
+  "mindray-097070",
+  "mindray-ba88a",
+  "mindray-epm-15",
+  "mindray-mr-96a",
+  "monitoreo-cx10",
+  "monitoreo-cx12",
+  "monitoreo-cx15",
+  "ningbo-david-ti-3000b",
+  "perlove-099414",
+  "riester-008008",
+  "riester-big-ben",
+  "riester-big-ben-2",
+  "riester-big-ben-3",
+  "riester-econom",
+  "riester-ri-modul",
+  "riester-ri-standard",
+  "siare-094409",
+  "siare-aria-104",
+  "sibelmed-datospir-touch-diagnostic",
+  "sibelmed-sibelsound-duo",
+  "tuttnauer-087186",
+  "tuttnauer-3870-ea"
+ ],
+ "categorias": [
+  {
+   "id": "monitoreo",
+   "nombre": "Monitoreo de pacientes",
+   "ejemplos": "Monitores de signos vitales, pulsioxímetros y monitores para UCI"
+  },
+  {
+   "id": "reanimacion",
+   "nombre": "Desfibriladores y reanimación",
+   "ejemplos": "Desfibriladores, DEA y coches de paro"
+  },
+  {
+   "id": "diagnostico",
+   "nombre": "Diagnóstico",
+   "ejemplos": "Electrocardiógrafos, espirómetros, MAPA, tensiómetros y estetoscopios"
+  },
+  {
+   "id": "neonatal",
+   "nombre": "Neonatología y obstetricia",
+   "ejemplos": "Cunas de calor radiante, incubadoras de transporte, monitores fetales y detectores de latidos"
+  },
+  {
+   "id": "quirofano",
+   "nombre": "Quirófano y aspiración",
+   "ejemplos": "Mesas de operaciones, lámparas quirúrgicas, electrobisturíes, máquinas de anestesia y aspiradores"
+  },
+  {
+   "id": "uci",
+   "nombre": "Ventilación e infusión",
+   "ejemplos": "Ventiladores mecánicos y bombas de infusión"
+  },
+  {
+   "id": "imagenes",
+   "nombre": "Imagenología",
+   "ejemplos": "Ecógrafos y equipos de rayos X digitales"
+  },
+  {
+   "id": "esterilizacion",
+   "nombre": "Esterilización",
+   "ejemplos": "Autoclaves de vapor, esterilizadores por plasma y por calor seco"
+  },
+  {
+   "id": "laboratorio",
+   "nombre": "Laboratorio",
+   "ejemplos": "Analizadores, microscopios, centrífugas, incubadoras de cultivo y cabinas de flujo laminar"
+  },
+  {
+   "id": "cadena-frio",
+   "nombre": "Cadena de frío",
+   "ejemplos": "Refrigeradoras de medicamentos y vacunas, banco de sangre y congeladores de laboratorio"
+  },
+  {
+   "id": "mobiliario",
+   "nombre": "Mobiliario clínico y balanzas",
+   "ejemplos": "Camas clínicas y balanzas con tallímetro"
+  }
+ ],
+ "productos": [
+  {
+   "id": "edan-im20",
+   "cat": "monitoreo",
+   "nom": "Monitor de signos vitales de 5 parámetros",
+   "marca": "Edan",
+   "modelo": "iM20",
+   "origen": "China",
+   "resumen": "Monitor portátil y compacto para tópico, consulta, hospitalización y traslado.",
+   "caracteristicas": [
+    "Pantalla de 5 pulgadas",
+    "5 parámetros",
+    "ECG de 3, 5 o 10 derivaciones",
+    "Sin impresora"
+   ],
+   "expediente": "MONITOR DE FUNCIONES VITALES DE 5 PARAMETROS",
+   "clave": "D-18",
+   "areas": [
+    "Emergencia",
+    "Hospitalización",
+    "Consulta externa"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-im20.jpg"
+   ]
+  },
+  {
+   "id": "edan-im50",
+   "cat": "monitoreo",
+   "nom": "Monitor de signos vitales de 5 parámetros con impresora",
+   "marca": "Edan",
+   "modelo": "iM50",
+   "origen": "China",
+   "resumen": "Monitor multiparámetro con pantalla táctil para emergencia, hospitalización y recuperación.",
+   "caracteristicas": [
+    "Pantalla táctil de 8 pulgadas",
+    "5 parámetros",
+    "Impresora térmica incorporada"
+   ],
+   "expediente": "MONITOR DE FUNCIONES VITALES DE 5 PARAMETROS",
+   "clave": "D-18",
+   "areas": [
+    "Emergencia",
+    "Hospitalización",
+    "Centro quirúrgico"
+   ],
+   "destacado": 4,
+   "fotosSitio": [
+    "img/venta/edan-im50.jpg"
+   ]
+  },
+  {
+   "id": "edan-im70",
+   "cat": "monitoreo",
+   "nom": "Monitor multiparámetro de 12 pulgadas para UCI",
+   "marca": "Edan",
+   "modelo": "iM70",
+   "origen": "China",
+   "resumen": "Monitor de cabecera de pantalla grande para cuidados intensivos y sala de operaciones.",
+   "caracteristicas": [
+    "Pantalla táctil de 12 pulgadas",
+    "5 parámetros (configurable a 6 con etCO2 o PI)",
+    "Impresora térmica incorporada"
+   ],
+   "areas": [
+    "Cuidados intensivos",
+    "Centro quirúrgico"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-im70.jpg"
+   ]
+  },
+  {
+   "id": "edan-m3",
+   "cat": "monitoreo",
+   "nom": "Pulsioxímetro de sobremesa",
+   "marca": "Edan",
+   "modelo": "M3",
+   "origen": "China",
+   "resumen": "Pulsioxímetro de mesa con batería para hospitalización, emergencia y consulta.",
+   "caracteristicas": [
+    "Pantalla a color de 5,6 pulgadas",
+    "SpO2 y frecuencia de pulso",
+    "Batería de litio"
+   ],
+   "expediente": "PULSIOXIMETRO",
+   "clave": "D-17",
+   "areas": [
+    "Hospitalización",
+    "Emergencia"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-m3.jpg"
+   ]
+  },
+  {
+   "id": "edan-h100b",
+   "cat": "monitoreo",
+   "nom": "Pulsioxímetro de mano",
+   "marca": "Edan",
+   "modelo": "H100B",
+   "origen": "China",
+   "resumen": "Pulsioxímetro portátil para triaje, atención extramural y visitas domiciliarias.",
+   "caracteristicas": [
+    "SpO2 y frecuencia de pulso",
+    "Pantalla monocromática",
+    "Versión con baterías alcalinas o recargables"
+   ],
+   "expediente": "PULSIOXIMETRO PORTATIL",
+   "clave": "D-334",
+   "areas": [
+    "Consulta externa",
+    "Emergencia"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-h100b.jpg"
+   ]
+  },
+  {
+   "id": "cu-medical-hd1",
+   "cat": "reanimacion",
+   "nom": "Desfibrilador con monitor y paletas externas",
+   "marca": "CU Medical",
+   "modelo": "CU-HD1",
+   "origen": "Corea",
+   "resumen": "Desfibrilador bifásico con monitor a color para emergencia, UCI y sala de operaciones.",
+   "caracteristicas": [
+    "Energía hasta 360 J",
+    "Paletas externas reutilizables",
+    "Marcapaso transcutáneo",
+    "Opción con SpO2 y presión no invasiva"
+   ],
+   "expediente": "DESFIBRILADOR CON MONITOR Y PALETAS EXTERNAS",
+   "clave": "D-447",
+   "areas": [
+    "Emergencia",
+    "Cuidados intensivos",
+    "Centro quirúrgico"
+   ],
+   "fotosSitio": [
+    "img/venta/cu-medical-hd1.jpg"
+   ]
+  },
+  {
+   "id": "cu-medical-dea",
+   "cat": "reanimacion",
+   "nom": "Desfibrilador externo automático (DEA)",
+   "marca": "CU Medical",
+   "modelo": "Serie i-PAD",
+   "origen": "Corea",
+   "resumen": "DEA de acceso público para centros de salud, empresas, colegios y ambulancias.",
+   "caracteristicas": [
+    "Uso automático con guía por voz",
+    "Versión con pantalla y batería recargable",
+    "Parches desechables adulto y pediátrico"
+   ],
+   "expediente": "DESFIBRILADOR EXTERNO AUTOMATICO",
+   "clave": "D-373",
+   "areas": [
+    "Emergencia",
+    "Ambulancias"
+   ],
+   "fotosSitio": [
+    "img/venta/cu-medical-dea.jpg"
+   ]
+  },
+  {
+   "id": "metro-lifeline-lec2",
+   "cat": "reanimacion",
+   "nom": "Coche de paro de 4 cajones",
+   "marca": "Metro",
+   "modelo": "Lifeline LEC2",
+   "origen": "EE.UU.",
+   "resumen": "Coche de paro con soportes para balón de oxígeno, suero, aspirador y desfibrilador.",
+   "caracteristicas": [
+    "4 cajones",
+    "Porta balón de oxígeno, porta suero, porta aspirador y porta desfibrilador"
+   ],
+   "expediente": "COCHE DE PARO EQUIPADO",
+   "clave": "D-109",
+   "areas": [
+    "Emergencia",
+    "Hospitalización",
+    "Cuidados intensivos"
+   ],
+   "fotosSitio": [
+    "img/venta/metro-lifeline-lec2.jpg"
+   ]
+  },
+  {
+   "id": "edan-se301",
+   "cat": "diagnostico",
+   "nom": "Electrocardiógrafo de 3 canales",
+   "marca": "Edan",
+   "modelo": "SE-301",
+   "origen": "China",
+   "resumen": "Electrocardiógrafo interpretativo para consulta, emergencia y hospitalización.",
+   "caracteristicas": [
+    "3 canales",
+    "Pantalla táctil a color de 5 pulgadas",
+    "Interpretación automática",
+    "Papel de 80 mm, puerto USB"
+   ],
+   "expediente": "ELECTROCARDIOGRAFO",
+   "clave": "D-1",
+   "areas": [
+    "Consulta externa",
+    "Emergencia",
+    "Hospitalización"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-se301.jpg"
+   ]
+  },
+  {
+   "id": "edan-se1200-express",
+   "cat": "diagnostico",
+   "nom": "Electrocardiógrafo de 12 canales",
+   "marca": "Edan",
+   "modelo": "SE-1200 Express",
+   "origen": "China",
+   "resumen": "Electrocardiógrafo de 12 canales para cardiología y hospitales.",
+   "caracteristicas": [
+    "12 canales",
+    "Pantalla táctil a color de 8 pulgadas",
+    "Interpretación automática",
+    "Papel de 210 mm"
+   ],
+   "expediente": "ELECTROCARDIOGRAFO",
+   "clave": "D-1",
+   "areas": [
+    "Consulta externa",
+    "Cardiología"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-se1200-express.jpg"
+   ]
+  },
+  {
+   "id": "heine-gamma-xxl-lf-s",
+   "cat": "diagnostico",
+   "nom": "Tensiómetro aneroide rodable",
+   "marca": "Heine",
+   "modelo": "Gamma XXL LF-S",
+   "origen": "Alemania",
+   "resumen": "Tensiómetro de pedestal con ruedas para consultorios y hospitalización.",
+   "caracteristicas": [
+    "Brazalete adulto con velcro",
+    "Base rodable"
+   ],
+   "expediente": "TENSIOMETRO ANEROIDE RODABLE ADULTO",
+   "clave": "D-135",
+   "areas": [
+    "Consulta externa",
+    "Hospitalización"
+   ],
+   "fotosSitio": [
+    "img/venta/heine-gamma-xxl-lf-s.jpg"
+   ]
+  },
+  {
+   "id": "riester-exacta",
+   "cat": "diagnostico",
+   "nom": "Tensiómetro aneroide de mano",
+   "marca": "Riester",
+   "modelo": "Exacta",
+   "origen": "Alemania",
+   "resumen": "Tensiómetro aneroide de mano para consulta y atención extramural.",
+   "caracteristicas": [
+    "Brazalete adulto con velcro, 2 tubos",
+    "También en versión pediátrica"
+   ],
+   "expediente": "TENSIOMETRO ANEROIDE ADULTO",
+   "areas": [
+    "Consulta externa"
+   ],
+   "fotosSitio": [
+    "img/venta/riester-exacta.jpg"
+   ]
+  },
+  {
+   "id": "riester-duplex-2",
+   "cat": "diagnostico",
+   "nom": "Estetoscopio de doble campana",
+   "marca": "Riester",
+   "modelo": "Duplex 2.0",
+   "origen": "Alemania",
+   "resumen": "Estetoscopio de cabezal de acero inoxidable para examen clínico.",
+   "caracteristicas": [
+    "Cabezal de acero inoxidable de doble campana",
+    "Versiones adulto, pediátrica y neonatal"
+   ],
+   "expediente": "ESTETOSCOPIO ADULTO",
+   "areas": [
+    "Consulta externa",
+    "Hospitalización"
+   ],
+   "fotosSitio": [
+    "img/venta/riester-duplex-2.jpg"
+   ]
+  },
+  {
+   "id": "david-hkn-93a",
+   "cat": "neonatal",
+   "nom": "Cuna de calor radiante",
+   "marca": "Ningbo David",
+   "modelo": "HKN-93A",
+   "origen": "China",
+   "resumen": "Servocuna térmica para recepción del recién nacido en sala de partos y neonatología.",
+   "caracteristicas": [
+    "Altura variable",
+    "Accesorios estándar incluidos",
+    "Opciones: lámpara UV, elevador eléctrico, balanza"
+   ],
+   "expediente": "CUNA DE CALOR RADIANTE",
+   "clave": "D-350",
+   "areas": [
+    "Centro obstétrico",
+    "Neonatología"
+   ],
+   "fotosSitio": [
+    "img/venta/david-hkn-93a.jpg"
+   ]
+  },
+  {
+   "id": "david-ti-2000",
+   "cat": "neonatal",
+   "nom": "Incubadora de transporte neonatal",
+   "marca": "Ningbo David",
+   "modelo": "TI-2000",
+   "origen": "China",
+   "resumen": "Incubadora para el traslado seguro de neonatos entre servicios y en ambulancia.",
+   "caracteristicas": [
+    "Pantalla LED",
+    "Batería para traslado",
+    "Opción de rango de temperatura hasta 38 °C"
+   ],
+   "expediente": "INCUBADORA DE TRANSPORTE",
+   "clave": "D-112",
+   "areas": [
+    "Neonatología",
+    "Emergencia",
+    "Ambulancias"
+   ],
+   "fotosSitio": [
+    "img/venta/david-ti-2000.jpg"
+   ]
+  },
+  {
+   "id": "edan-f3",
+   "cat": "neonatal",
+   "nom": "Monitor fetal gemelar",
+   "marca": "Edan",
+   "modelo": "F3",
+   "origen": "China",
+   "resumen": "Monitor fetal de sobremesa para control prenatal y sala de partos.",
+   "caracteristicas": [
+    "Pantalla a color de 5,6 pulgadas",
+    "Monitoreo de gemelos",
+    "Con batería",
+    "Versión con presión intrauterina"
+   ],
+   "expediente": "MONITOR FETAL GEMELAR",
+   "clave": "D-16",
+   "areas": [
+    "Centro obstétrico",
+    "Consulta externa"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-f3.jpg"
+   ]
+  },
+  {
+   "id": "edan-f9",
+   "cat": "neonatal",
+   "nom": "Monitor fetal-materno de 12 pulgadas",
+   "marca": "Edan",
+   "modelo": "F9",
+   "origen": "China",
+   "resumen": "Monitor fetal gemelar con parámetros maternos para centros obstétricos.",
+   "caracteristicas": [
+    "Pantalla a color de 12 pulgadas",
+    "Monitoreo de gemelos",
+    "Opción con ECG, PNI, SpO2 y temperatura materna"
+   ],
+   "expediente": "MONITOR FETAL",
+   "clave": "D-15",
+   "areas": [
+    "Centro obstétrico"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-f9.jpg"
+   ]
+  },
+  {
+   "id": "edan-sd3-plus",
+   "cat": "neonatal",
+   "nom": "Detector de latidos fetales portátil",
+   "marca": "Edan",
+   "modelo": "SD-3 Plus",
+   "origen": "China",
+   "resumen": "Doppler fetal de bolsillo para control prenatal.",
+   "caracteristicas": [
+    "Sonda de 2,0 MHz",
+    "Batería recargable"
+   ],
+   "expediente": "DETECTOR DE LATIDOS FETALES PORTATIL",
+   "clave": "D-97",
+   "areas": [
+    "Consulta externa",
+    "Centro obstétrico"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-sd3-plus.jpg"
+   ]
+  },
+  {
+   "id": "edan-sd5",
+   "cat": "neonatal",
+   "nom": "Detector de latidos fetales de sobremesa",
+   "marca": "Edan",
+   "modelo": "SD-5",
+   "origen": "China",
+   "resumen": "Doppler fetal de mesa para consultorios de obstetricia.",
+   "caracteristicas": [
+    "Sonda de 2,0 MHz alámbrica",
+    "Versión SD-6 con sonda inalámbrica"
+   ],
+   "expediente": "DETECTOR DE LATIDOS FETALES DE SOBREMESA",
+   "clave": "D-96",
+   "areas": [
+    "Consulta externa",
+    "Centro obstétrico"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-sd5.jpg"
+   ]
+  },
+  {
+   "id": "david-yp-2000",
+   "cat": "neonatal",
+   "nom": "Incubadora neonatal",
+   "marca": "Ningbo David",
+   "modelo": "YP-2000",
+   "origen": "China",
+   "resumen": "Incubadora cerrada para el cuidado del recién nacido en neonatología e intermedios.",
+   "caracteristicas": [
+    "Pantalla LCD a color de 7 pulgadas",
+    "Balanza incorporada",
+    "Lámpara de observación",
+    "Opción de sensor de oxígeno"
+   ],
+   "expediente": "INCUBADORA NEONATAL",
+   "areas": [
+    "Neonatología",
+    "Centro obstétrico"
+   ],
+   "destacado": 5,
+   "fotosSitio": [
+    "img/venta/david-yp-2000.jpg"
+   ]
+  },
+  {
+   "id": "medifa-6000",
+   "cat": "quirofano",
+   "nom": "Mesa de operaciones eléctrica",
+   "marca": "Medifa",
+   "modelo": "6000",
+   "origen": "Alemania",
+   "resumen": "Mesa quirúrgica universal de 4 secciones con accionamiento eléctrico.",
+   "caracteristicas": [
+    "4 secciones",
+    "Carga hasta 454 kg",
+    "Versión universal o traumatológica"
+   ],
+   "areas": [
+    "Centro quirúrgico"
+   ],
+   "fotosSitio": [
+    "img/venta/medifa-6000.jpg"
+   ]
+  },
+  {
+   "id": "kls-marled-e9i",
+   "cat": "quirofano",
+   "nom": "Lámpara quirúrgica LED rodable",
+   "marca": "KLS Martin",
+   "modelo": "marLED E9i",
+   "origen": "Alemania",
+   "resumen": "Lámpara quirúrgica LED móvil con batería para quirófanos, tópicos y salas de procedimientos.",
+   "caracteristicas": [
+    "160 000 lux",
+    "Base rodable",
+    "Con batería"
+   ],
+   "expediente": "LAMPARA QUIRURGICA RODABLE",
+   "clave": "D-34",
+   "areas": [
+    "Centro quirúrgico",
+    "Emergencia",
+    "Centro obstétrico"
+   ],
+   "destacado": 7,
+   "fotosSitio": [
+    "img/venta/kls-marled-e9i.jpg"
+   ]
+  },
+  {
+   "id": "kls-marled-x",
+   "cat": "quirofano",
+   "nom": "Lámpara quirúrgica LED de techo",
+   "marca": "KLS Martin",
+   "modelo": "marLED X",
+   "origen": "Alemania",
+   "resumen": "Lámpara quirúrgica LED de techo para sala de operaciones.",
+   "caracteristicas": [
+    "1 cabezal de 160 000 lux",
+    "También en versión de 2 cabezales"
+   ],
+   "expediente": "LAMPARA QUIRURGICA DE TECHO SIMPLE",
+   "clave": "D-33",
+   "areas": [
+    "Centro quirúrgico"
+   ],
+   "fotosSitio": [
+    "img/venta/kls-marled-x.jpg"
+   ]
+  },
+  {
+   "id": "ledspa-surtron-300",
+   "cat": "quirofano",
+   "nom": "Electrobisturí de alta potencia",
+   "marca": "LED SpA",
+   "modelo": "Surtron 300 HP",
+   "origen": "Italia",
+   "resumen": "Unidad electroquirúrgica monopolar y bipolar para cirugía general.",
+   "caracteristicas": [
+    "300 W",
+    "Monopolar y bipolar",
+    "Versión táctil y de 400 W"
+   ],
+   "areas": [
+    "Centro quirúrgico"
+   ],
+   "destacado": 8,
+   "fotosSitio": [
+    "img/venta/ledspa-surtron-300.jpg"
+   ]
+  },
+  {
+   "id": "comen-ax800",
+   "cat": "quirofano",
+   "nom": "Máquina de anestesia",
+   "marca": "Comen",
+   "modelo": "AX800",
+   "origen": "China",
+   "resumen": "Estación de anestesia con flujómetros electrónicos para sala de operaciones.",
+   "caracteristicas": [
+    "Flujómetros electrónicos",
+    "2 vaporizadores",
+    "Pantalla de 15 pulgadas"
+   ],
+   "areas": [
+    "Centro quirúrgico"
+   ],
+   "fotosSitio": [
+    "img/venta/comen-ax800.jpg"
+   ]
+  },
+  {
+   "id": "cami-new-hospivac-350",
+   "cat": "quirofano",
+   "nom": "Aspirador de secreciones rodable",
+   "marca": "CA-MI",
+   "modelo": "New Hospivac 350",
+   "origen": "Italia",
+   "resumen": "Aspirador rodable de alto flujo para quirófano, emergencia y UCI.",
+   "caracteristicas": [
+    "60 L/min",
+    "2 frascos de 5 L",
+    "Pedal de control"
+   ],
+   "expediente": "ASPIRADOR DE SECRECIONES RODABLE",
+   "clave": "D-88",
+   "areas": [
+    "Centro quirúrgico",
+    "Emergencia",
+    "Cuidados intensivos"
+   ],
+   "fotosSitio": [
+    "img/venta/cami-new-hospivac-350.jpg"
+   ]
+  },
+  {
+   "id": "cami-new-askir-30",
+   "cat": "quirofano",
+   "nom": "Aspirador de secreciones portátil",
+   "marca": "CA-MI",
+   "modelo": "New Askir 30",
+   "origen": "Italia",
+   "resumen": "Aspirador portátil para emergencia, tópico y atención domiciliaria.",
+   "caracteristicas": [
+    "40 L/min",
+    "Frasco de 1 L",
+    "Versión con batería: Askir 36 BR"
+   ],
+   "expediente": "ASPIRADOR DE SECRECION PORTATIL",
+   "areas": [
+    "Emergencia",
+    "Hospitalización"
+   ],
+   "fotosSitio": [
+    "img/venta/cami-new-askir-30.jpg"
+   ]
+  },
+  {
+   "id": "siare-aria-104",
+   "cat": "uci",
+   "nom": "Ventilador mecánico para UCI",
+   "marca": "Siare",
+   "modelo": "Aria 104",
+   "origen": "Italia",
+   "resumen": "Ventilador rodable con turbina para pacientes adultos y pediátricos.",
+   "caracteristicas": [
+    "Turbina incorporada",
+    "Pantalla táctil de 10 pulgadas",
+    "Adulto y pediátrico",
+    "Versión Aria 150 con pantalla de 15 pulgadas"
+   ],
+   "areas": [
+    "Cuidados intensivos",
+    "Emergencia"
+   ],
+   "destacado": 2,
+   "fotosSitio": [
+    "img/venta/siare-aria-104.jpg"
+   ]
+  },
+  {
+   "id": "medrena-vp50-pro",
+   "cat": "uci",
+   "nom": "Bomba de infusión volumétrica",
+   "marca": "Medrena",
+   "modelo": "VP50 Pro",
+   "origen": "China",
+   "resumen": "Bomba volumétrica apilable para hospitalización, emergencia y UCI.",
+   "caracteristicas": [
+    "1 canal (también de 2 y 3 canales)",
+    "Pantalla táctil a color",
+    "Wi-Fi e infrarrojo"
+   ],
+   "expediente": "BOMBA DE INFUSION",
+   "clave": "D-105",
+   "areas": [
+    "Cuidados intensivos",
+    "Hospitalización",
+    "Emergencia"
+   ],
+   "fotosSitio": [
+    "img/venta/medrena-vp50-pro.jpg"
+   ]
+  },
+  {
+   "id": "medrena-sp50",
+   "cat": "uci",
+   "nom": "Bomba de infusión de jeringa",
+   "marca": "Medrena",
+   "modelo": "SP-50",
+   "origen": "China",
+   "resumen": "Bomba de jeringa apilable para infusiones de precisión.",
+   "caracteristicas": [
+    "Apilable en rack",
+    "Versión SP-50 Pro con Wi-Fi"
+   ],
+   "areas": [
+    "Cuidados intensivos",
+    "Neonatología"
+   ],
+   "fotosSitio": [
+    "img/venta/medrena-sp50.jpg"
+   ]
+  },
+  {
+   "id": "edan-dus60",
+   "cat": "imagenes",
+   "nom": "Ecógrafo portátil",
+   "marca": "Edan",
+   "modelo": "DUS 60",
+   "origen": "China",
+   "resumen": "Ecógrafo portátil para consulta, obstetricia y atención primaria.",
+   "caracteristicas": [
+    "Pantalla LCD de 12 pulgadas",
+    "2 puertos",
+    "Incluye transductor convexo y lineal",
+    "Para Doppler color: modelos portátiles Edan y SIUI de 15 pulgadas"
+   ],
+   "expediente": "ECOGRAFO PORTATIL",
+   "clave": "D-103",
+   "areas": [
+    "Consulta externa",
+    "Centro obstétrico"
+   ],
+   "destacado": 3,
+   "fotosSitio": [
+    "img/venta/edan-dus60.jpg"
+   ]
+  },
+  {
+   "id": "perlove-rx-digital",
+   "cat": "imagenes",
+   "nom": "Equipo de rayos X digital estacionario",
+   "marca": "Perlove",
+   "modelo": "Mesa flotante, 1 detector",
+   "origen": "China",
+   "resumen": "Equipo de radiografía digital con detector plano para centros de salud y clínicas.",
+   "caracteristicas": [
+    "Generador de 65 kW",
+    "Detector plano de 17 x 17 pulgadas",
+    "Mesa flotante (también fija o elevada)",
+    "Versiones con 2 detectores"
+   ],
+   "expediente": "EQUIPO DE RAYOS X ESTACIONARIO DIGITAL",
+   "areas": [
+    "Diagnóstico por imágenes"
+   ],
+   "destacado": 6,
+   "fotosSitio": [
+    "img/venta/perlove-rx-digital.jpg"
+   ]
+  },
+  {
+   "id": "tuttnauer-t-top-11",
+   "cat": "esterilizacion",
+   "nom": "Autoclave de mesa de 25 litros clase B",
+   "marca": "Tuttnauer",
+   "modelo": "T-Top 11 P",
+   "origen": "Israel",
+   "resumen": "Autoclave de vapor clase B para consultorios, odontología y centros de salud.",
+   "caracteristicas": [
+    "25 litros",
+    "Clase B",
+    "Impresora incorporada"
+   ],
+   "expediente": "ESTERILIZADOR CON GENERADOR ELECTRICO DE VAPOR DE 20 LITROS",
+   "clave": "D-212",
+   "areas": [
+    "Central de esterilización",
+    "Odontología"
+   ],
+   "destacado": 1,
+   "fotosSitio": [
+    "img/venta/tuttnauer-t-top-11.jpg"
+   ]
+  },
+  {
+   "id": "baix-48l",
+   "cat": "esterilizacion",
+   "nom": "Autoclave de mesa de 48 litros clase B",
+   "marca": "Baix",
+   "modelo": "48 L clase B",
+   "origen": "China",
+   "resumen": "Autoclave de vapor clase B de mayor capacidad para centrales de esterilización.",
+   "caracteristicas": [
+    "48 litros",
+    "Clase B con bomba de vacío",
+    "Generador de vapor",
+    "220 V / 60 Hz"
+   ],
+   "expediente": "ESTERILIZADOR CON GENERADOR ELECTRICO DE VAPOR DE 50 LITROS",
+   "clave": "D-217",
+   "areas": [
+    "Central de esterilización"
+   ]
+  },
+  {
+   "id": "tuttnauer-3870-ea",
+   "cat": "esterilizacion",
+   "nom": "Autoclave automático de 85 litros",
+   "marca": "Tuttnauer",
+   "modelo": "3870 EA",
+   "origen": "Israel",
+   "resumen": "Autoclave automático para centrales de esterilización de mayor volumen.",
+   "caracteristicas": [
+    "85 litros",
+    "Clase N",
+    "Impresora incorporada"
+   ],
+   "areas": [
+    "Central de esterilización"
+   ],
+   "fotosSitio": [
+    "img/venta/tuttnauer-3870-ea.jpg"
+   ]
+  },
+  {
+   "id": "memmert-sn55",
+   "cat": "esterilizacion",
+   "nom": "Esterilizador por calor seco de 53 litros",
+   "marca": "Memmert",
+   "modelo": "SN-55",
+   "origen": "Alemania",
+   "resumen": "Esterilizador de aire caliente para centros de salud y laboratorios.",
+   "caracteristicas": [
+    "53 litros",
+    "Hasta 250 °C",
+    "Pantalla táctil a color",
+    "Convección natural (versión SF con ventilación forzada)"
+   ],
+   "expediente": "ESTERILIZADOR POR CALOR SECO 50 LITROS",
+   "areas": [
+    "Central de esterilización",
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/memmert-sn55.jpg"
+   ]
+  },
+  {
+   "id": "edan-h30-pro",
+   "cat": "laboratorio",
+   "nom": "Analizador hematológico de 3 diferenciales",
+   "marca": "Edan",
+   "modelo": "H30 Pro",
+   "origen": "China",
+   "resumen": "Analizador automático de hemograma para laboratorios de centros de salud y clínicas.",
+   "caracteristicas": [
+    "3 diferenciales",
+    "Pantalla táctil de 10,4 pulgadas",
+    "Versiones de 5 diferenciales: H60 y H80S"
+   ],
+   "expediente": "ANALIZADOR HEMATOLOGICO",
+   "areas": [
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/edan-h30-pro.jpg"
+   ]
+  },
+  {
+   "id": "mindray-ba88a",
+   "cat": "laboratorio",
+   "nom": "Analizador bioquímico semiautomático",
+   "marca": "Mindray",
+   "modelo": "BA-88A",
+   "origen": "China",
+   "resumen": "Analizador de química clínica semiautomático para laboratorios pequeños y medianos.",
+   "caracteristicas": [
+    "Semiautomático"
+   ],
+   "expediente": "ANALIZADOR BIOQUIMICO SEMI AUTOMATICO",
+   "areas": [
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/mindray-ba88a.jpg"
+   ]
+  },
+  {
+   "id": "boeco-bm-120",
+   "cat": "laboratorio",
+   "nom": "Microscopio binocular",
+   "marca": "Boeco",
+   "modelo": "BM-120",
+   "origen": "Alemania",
+   "resumen": "Microscopio de rutina para laboratorio clínico.",
+   "caracteristicas": [
+    "Cabezal binocular"
+   ],
+   "expediente": "MICROSCOPIO BINOCULAR ESTANDAR",
+   "clave": "D-60",
+   "areas": [
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/boeco-bm-120.jpg"
+   ]
+  },
+  {
+   "id": "boeco-hc-240",
+   "cat": "laboratorio",
+   "nom": "Centrífuga de microhematocrito",
+   "marca": "Boeco",
+   "modelo": "HC-240",
+   "origen": "Alemania",
+   "resumen": "Centrífuga para determinación de hematocrito en laboratorio.",
+   "caracteristicas": [
+    "Rotor para 24 capilares"
+   ],
+   "expediente": "CENTRIFUGA PARA MICROHEMATOCRITO",
+   "clave": "D-269",
+   "areas": [
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/boeco-hc-240.jpg"
+   ]
+  },
+  {
+   "id": "boeco-c-28a",
+   "cat": "laboratorio",
+   "nom": "Centrífuga de laboratorio de 12 y 16 tubos",
+   "marca": "Boeco",
+   "modelo": "C-28A",
+   "origen": "Alemania",
+   "resumen": "Centrífuga electrónica de mesa para tubos de 15 ml.",
+   "caracteristicas": [
+    "Rotor angular de 12 tubos y oscilante de 16 tubos",
+    "Tubos de 15 ml"
+   ],
+   "areas": [
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/boeco-c-28a.jpg"
+   ]
+  },
+  {
+   "id": "memmert-in55",
+   "cat": "laboratorio",
+   "nom": "Incubadora de cultivo de 53 litros",
+   "marca": "Memmert",
+   "modelo": "IN-55",
+   "origen": "Alemania",
+   "resumen": "Incubadora para microbiología y cultivos.",
+   "caracteristicas": [
+    "53 litros",
+    "Hasta 80 °C",
+    "Pantalla táctil a color"
+   ],
+   "expediente": "INCUBADORA PARA CULTIVO",
+   "clave": "D-369",
+   "areas": [
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/memmert-in55.jpg"
+   ]
+  },
+  {
+   "id": "biobase-bsc-4fa2",
+   "cat": "laboratorio",
+   "nom": "Cabina de flujo laminar vertical de 4 pies",
+   "marca": "Biobase",
+   "modelo": "BSC-4FA2",
+   "origen": "China",
+   "resumen": "Cabina de seguridad biológica para laboratorio y microbiología.",
+   "caracteristicas": [
+    "Flujo laminar vertical",
+    "Ancho de 4 pies"
+   ],
+   "expediente": "CABINA DE FLUJO LAMINAR VERTICAL (4 PIES TIPO A/B3)",
+   "areas": [
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/biobase-bsc-4fa2.jpg"
+   ]
+  },
+  {
+   "id": "boeco-s200",
+   "cat": "laboratorio",
+   "nom": "Espectrofotómetro visible",
+   "marca": "Boeco",
+   "modelo": "S-200 Vis",
+   "origen": "Alemania",
+   "resumen": "Espectrofotómetro para química clínica y docencia.",
+   "caracteristicas": [
+    "Rango de 320 a 1100 nm"
+   ],
+   "expediente": "ESPECTROFOTOMETRO",
+   "areas": [
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/boeco-s200.jpg"
+   ]
+  },
+  {
+   "id": "meling-yc-315l",
+   "cat": "cadena-frio",
+   "nom": "Refrigeradora de medicamentos y vacunas de 315 litros",
+   "marca": "Meling",
+   "modelo": "YC-315L",
+   "origen": "China",
+   "resumen": "Refrigeradora de +2 a +8 °C para farmacia, inmunizaciones y almacén de medicamentos.",
+   "caracteristicas": [
+    "Rango de +2 a +8 °C",
+    "315 litros (11 pies cúbicos)",
+    "También en 130 L (YC-130L) y 525 L (YC-525L)"
+   ],
+   "expediente": "REFRIGERADORA PARA MEDICAMENTOS",
+   "areas": [
+    "Farmacia",
+    "Inmunizaciones",
+    "Cadena de frío"
+   ],
+   "fotosSitio": [
+    "img/venta/meling-yc-315l.jpg"
+   ]
+  },
+  {
+   "id": "meling-xc-630l",
+   "cat": "cadena-frio",
+   "nom": "Refrigeradora para banco de sangre",
+   "marca": "Meling",
+   "modelo": "XC-630L",
+   "origen": "China",
+   "resumen": "Refrigeradora a +4 °C para conservación de hemocomponentes.",
+   "caracteristicas": [
+    "Temperatura de +4 °C",
+    "630 litros (22 pies cúbicos)"
+   ],
+   "areas": [
+    "Banco de sangre",
+    "Laboratorio"
+   ],
+   "fotosSitio": [
+    "img/venta/meling-xc-630l.jpg"
+   ]
+  },
+  {
+   "id": "meling-dw-fl528",
+   "cat": "cadena-frio",
+   "nom": "Congelador vertical para laboratorio",
+   "marca": "Meling",
+   "modelo": "DW-FL528",
+   "origen": "China",
+   "resumen": "Congelador vertical de -20 a -40 °C para muestras y reactivos.",
+   "caracteristicas": [
+    "Rango de -20 a -40 °C",
+    "528 litros",
+    "Versión ultracongelador -86 °C: DW-HL528S"
+   ],
+   "areas": [
+    "Laboratorio",
+    "Banco de sangre"
+   ],
+   "fotosSitio": [
+    "img/venta/meling-dw-fl528.jpg"
+   ]
+  },
+  {
+   "id": "hebei-pukang-b21-1",
+   "cat": "mobiliario",
+   "nom": "Cama clínica mecánica de 1 movimiento",
+   "marca": "Hebei Pukang",
+   "modelo": "B-21-1",
+   "origen": "China",
+   "resumen": "Cama clínica con barandas para hospitalización.",
+   "caracteristicas": [
+    "1 movimiento (semi-Fowler)",
+    "Barandas laterales",
+    "214 x 94 x 50 cm"
+   ],
+   "expediente": "CAMA CLINICA RODABLE PARA ADULTOS",
+   "clave": "M-75",
+   "areas": [
+    "Hospitalización"
+   ],
+   "fotosSitio": [
+    "img/venta/hebei-pukang-b21-1.jpg"
+   ]
+  },
+  {
+   "id": "detecto-solo",
+   "cat": "mobiliario",
+   "nom": "Balanza digital adulto con tallímetro",
+   "marca": "Detecto",
+   "modelo": "SOLO",
+   "origen": "EE.UU.",
+   "resumen": "Balanza de pie con tallímetro para consulta y triaje.",
+   "caracteristicas": [
+    "Capacidad 250 kg, división 100 g",
+    "Tallímetro mecánico"
+   ],
+   "expediente": "BALANZA DIGITAL CON TALLIMETRO ADULTO",
+   "areas": [
+    "Consulta externa",
+    "Triaje"
+   ],
+   "fotosSitio": [
+    "img/venta/detecto-solo.jpg"
+   ]
+  },
+  {
+   "id": "detecto-mb130",
+   "cat": "mobiliario",
+   "nom": "Balanza digital pediátrica con tallímetro",
+   "marca": "Detecto",
+   "modelo": "MB130",
+   "origen": "EE.UU.",
+   "resumen": "Balanza para lactantes y niños con tallímetro.",
+   "caracteristicas": [
+    "Hasta 20 kg (5 g hasta 10 kg)",
+    "Tallímetro incluido"
+   ],
+   "expediente": "BALANZA DIGITAL CON TALLIMETRO PEDIATRICA",
+   "areas": [
+    "Consulta externa",
+    "Neonatología"
+   ],
+   "fotosSitio": [
+    "img/venta/detecto-mb130.jpg"
+   ]
+  },
+  {
+   "id": "optium-emergeum",
+   "cat": "mobiliario",
+   "nom": "Camilla hidráulica de emergencia y trauma",
+   "marca": "Optium Medikal",
+   "modelo": "Emergeum",
+   "origen": "Turquía",
+   "resumen": "Camilla hidráulica radiolúcida para emergencia, trauma y UCI.",
+   "caracteristicas": [
+    "Accionamiento hidráulico",
+    "Radiolúcida",
+    "Posición Trendelenburg"
+   ],
+   "expediente": "CAMILLA",
+   "areas": [
+    "Emergencia",
+    "Cuidados intensivos"
+   ],
+   "fotosSitio": [
+    "img/venta/optium-emergeum.jpg"
+   ]
+  }
+ ],
+ "fotosFijas": {
+  "_nota": "Fotos que reemplazan a la del proveedor cuando la suya está equivocada (id de la fila → fotos).",
+  "cu-medical-cu-sp1-auto": [
+   "img/venta/cu-medical-cu-sp1-auto.jpg",
+   "img/venta/web-cu-sp1-auto-etiquetas.jpg",
+   "img/venta/web-cu-sp1-auto-prueba.jpg",
+   "img/venta/web-cu-sp1-auto-bateria.jpg"
+  ],
+  "perlove-099414": [
+   "img/venta/perlove-rx-digital.jpg"
+  ],
+  "edan-se301": [
+   "img/venta/edan-se301-real.jpg"
+  ],
+  "cardioline-touchecg-tab7": [
+   "img/venta/web-cardioline-touchecg-tab7.jpg"
+  ],
+  "diagnostico-c6a": [
+   "img/venta/web-diagnostico-c6a.jpg"
+  ],
+  "esterilizacion-tiva2-h": [
+   "img/venta/web-esterilizacion-tiva2-h.jpg"
+  ],
+  "heine-beta-200-led-2": [
+   "img/venta/web-heine-beta-200-led-2.jpg"
+  ],
+  "heine-beta-200-led-4": [
+   "img/venta/web-heine-beta-200-led-4.jpg"
+  ],
+  "heine-beta-200s-led-2": [
+   "img/venta/web-heine-beta-200s-led-2.jpg"
+  ],
+  "hettich-haematokrit-200": [
+   "img/venta/web-hettich-haematokrit-200.jpg"
+  ],
+  "hettich-rotofix-32a": [
+   "img/venta/web-hettich-rotofix-32a.jpg"
+  ],
+  "hugemed-097345": [
+   "img/venta/web-hugemed-097345.jpg"
+  ],
+  "imagenes-hs40": [
+   "img/venta/web-imagenes-hs40.jpg"
+  ],
+  "imagenes-v5": [
+   "img/venta/web-imagenes-v5.jpg"
+  ],
+  "imagenes-v8": [
+   "img/venta/web-imagenes-v8.jpg"
+  ],
+  "keewell-ft2800": [
+   "img/venta/web-keewell-ft2800.jpg"
+  ],
+  "laboratorio-bc-60": [
+   "img/venta/web-laboratorio-bc-60.jpg"
+  ],
+  "laboratorio-h100-plus": [
+   "img/venta/web-laboratorio-h100-plus.jpg"
+  ],
+  "laboratorio-h60s": [
+   "img/venta/web-laboratorio-h60s.jpg"
+  ],
+  "meling-dw-hl530": [
+   "img/venta/web-meling-dw-hl530.jpg"
+  ],
+  "mindray-a7": [
+   "img/venta/web-mindray-a7.jpg"
+  ],
+  "mindray-bc-30s": [
+   "img/venta/web-mindray-bc-30s.jpg"
+  ],
+  "mindray-bs-240-pro": [
+   "img/venta/web-mindray-bs-240-pro.jpg"
+  ],
+  "mindray-c3510": [
+   "img/venta/web-mindray-c3510.jpg"
+  ],
+  "mindray-cl-900i": [
+   "img/venta/web-mindray-cl-900i.jpg"
+  ],
+  "mindray-hybase-6100-plus": [
+   "img/venta/web-mindray-hybase-6100-plus.jpg"
+  ],
+  "mindray-hyled-200m": [
+   "img/venta/web-mindray-hyled-200m.jpg"
+  ],
+  "mindray-tv50": [
+   "img/venta/web-mindray-tv50.jpg"
+  ],
+  "optika-b-290tb": [
+   "img/venta/web-optika-b-290tb.jpg"
+  ],
+  "optika-b-382pli-alc": [
+   "img/venta/web-optika-b-382pli-alc.jpg"
+  ],
+  "sonoscape-096501": [
+   "img/venta/web-sonoscape-096501.jpg"
+  ],
+  "tuttnauer-101144": [
+   "img/venta/web-tuttnauer-101144.jpg"
+  ],
+  "ugaiya-099169": [
+   "img/venta/web-ugaiya-099169.jpg"
+  ]
+ },
+ "primerosWeb": [
+  "edan-se301",
+  "edan-099004"
+ ],
+ "stockVisible": {
+  "_nota": "YA NO SE USA. Recortaba el stock al 30 % (minimo 1, maximo 10) antes de guardarlo, asi que el numero recortado era el que usaban tambien el cotizador y el resto de la web. Ahora el stock interno es el real y el recorte se hace solo al mostrarlo: hasta 3 se ve la cantidad exacta y de 4 en adelante «3+ unidades». Esta en scripts/generar_paginas_venta.py (stock_txt) y en js/12-venta.js (vStockTxt). Se deja esta nota para que nadie vuelva a activarlo sin saber que ya hay un tope."
+ },
+ "codigosNTS": {
+  "boeco-076898": "D-280",
+  "ca-mi-askir-36-br": "D-86",
+  "ca-mi-new-askir-230-12v-br": "D-86",
+  "ca-mi-new-emivac": "D-86",
+  "cami-094407": "D-88",
+  "cardioline-touchecg-tab7": "D-1",
+  "cu-medical-096614": "D-447",
+  "cu-medical-cu-sp1-auto": "D-373",
+  "edan-086825": "D-18",
+  "edan-092463": "D-18",
+  "edan-092796": "D-18",
+  "edan-092797": "D-18",
+  "edan-093683": "D-448",
+  "edan-094577": "D-1",
+  "edan-095443": "D-18",
+  "edan-096982": "D-1",
+  "edan-099004": "D-18",
+  "edan-099606": "D-1",
+  "edan-100806": "D-18",
+  "edan-100807": "D-18",
+  "edan-100808": "D-18",
+  "edan-elite-v5": "D-18",
+  "edan-elite-v6": "D-18",
+  "edan-elite-v8": "D-18",
+  "edan-f15": "D-16",
+  "edan-f9-express": "D-15",
+  "edan-h100b-2": "D-334",
+  "edan-h30-pro": "D-448",
+  "edan-h60": "D-448",
+  "edan-h80s": "D-448",
+  "edan-iv12": "D-18",
+  "edan-iv15": "D-18",
+  "edan-iv17": "D-18",
+  "edan-m3a": "D-17",
+  "edan-sd-6": "D-96",
+  "edan-sonotrax-ii-pro": "D-97",
+  "esterilizacion-tiva2-h": "E-208",
+  "gemmy-010542": "D-269",
+  "gemmy-076299": "D-268",
+  "heine-084117": "D-28",
+  "heine-beta-200-2": "D-131",
+  "heine-beta-200-beta-100": "D-131",
+  "heine-beta-200-led-4": "D-131",
+  "heine-gamma-g5": "D-133",
+  "heine-gamma-xxl-lf-w": "D-133",
+  "heine-mini-3000-led": "D-131",
+  "hettich-haematokrit-200": "D-269",
+  "keewell-ft2800": "D-91",
+  "kls-martin-095440": "D-33",
+  "laboratorio-bc-60": "D-368",
+  "laboratorio-h60s": "D-448",
+  "laboratorio-h99s": "D-448",
+  "meling-biomedi-100408": "D-288",
+  "memmert-070394": "D-369",
+  "mindray-ba88a": "D-245",
+  "mindray-bc-30s": "D-448",
+  "mindray-epm-15": "D-18",
+  "mindray-hyled-200m": "D-34",
+  "monitoreo-cx10": "D-18",
+  "monitoreo-cx12": "D-18",
+  "monitoreo-cx15": "D-18",
+  "ningbo-david-ti-3000b": "D-112",
+  "optika-b-290tb": "D-60",
+  "optika-b-382pli-alc": "D-60",
+  "perlove-099414": "D-20",
+  "quirofano-proled-h6m": "D-34",
+  "riester-big-ben": "D-136",
+  "riester-big-ben-2": "D-133",
+  "riester-big-ben-3": "D-133",
+  "riester-econom": "D-131",
+  "riester-exacta": "D-133"
+ },
+ "nombresNTS": {
+  "D-1": "ELECTROCARDIOGRAFO",
+  "D-112": "INCUBADORA DE TRANSPORTE",
+  "D-131": "PANTOSCOPIO",
+  "D-133": "TENSIOMETRO ANEROIDE ADULTO",
+  "D-135": "TENSIOMETRO ANEROIDE RODABLE ADULTO",
+  "D-136": "TENSIOMETRO ANEROIDE RODABLE PEDIATRICO - NEONATAL",
+  "D-15": "MONITOR FETAL",
+  "D-16": "MONITOR FETAL GEMELAR",
+  "D-17": "PULSIOXIMETRO",
+  "D-18": "MONITOR DE FUNCIONES VITALES DE 5 PARAMETROS",
+  "D-20": "EQUIPO DE RAYOS X ESTACIONARIO DIGITAL",
+  "D-212": "ESTERILIZADOR CON GENERADOR ELECTRICO DE VAPOR DE 20 LITROS",
+  "D-217": "ESTERILIZADOR CON GENERADOR ELECTRICO DE VAPOR DE 50 LITROS (1)",
+  "D-245": "ANALIZADOR BIOQUIMICO SEMI AUTOMATICO",
+  "D-268": "CENTRIFUGA PARA 24 TUBOS",
+  "D-269": "CENTRIFUGA PARA MICROHEMATOCRITO",
+  "D-28": "LAMPARA DE EXAMEN CLINICO",
+  "D-280": "BALANZA ANALITICA DE PRECISION",
+  "D-288": "REFRIGERADORA PARA MEDICAMENTOS",
+  "D-33": "LAMPARA QUIRURGICA DE TECHO SIMPLE",
+  "D-334": "PULSIOXIMETRO PORTATIL",
+  "D-34": "LAMPARA QUIRURGICA RODABLE",
+  "D-368": "ANALIZADOR AUTOMATICO DE HEMOCULTIVO",
+  "D-369": "INCUBADORA PARA CULTIVO",
+  "D-373": "DESFIBRILADOR EXTERNO AUTOMATICO",
+  "D-447": "DESFIBRILADOR CON MONITOR Y PALETAS EXTERNAS",
+  "D-448": "ANALIZADOR HEMATOLOGICO",
+  "D-60": "MICROSCOPIO BINOCULAR ESTANDAR",
+  "D-86": "ASPIRADOR DE SECRECION PORTATIL",
+  "D-88": "ASPIRADOR DE SECRECIONES RODABLE",
+  "D-91": "CALENTADOR PARA SANGRE/SOLUCIONES",
+  "D-96": "DETECTOR DE LATIDOS FETALES DE SOBREMESA",
+  "D-97": "DETECTOR DE LATIDOS FETALES PORTATIL",
+  "E-208": "LAVADOR DESINFECTOR"
+ },
+ "datosFijos": {
+  "_nota": "Marca u origen que la hoja no trae (buscados en la web del fabricante). Solo se usan si la hoja está vacía.",
+  "diagnostico-c6a": {
+   "marca": "Edan",
+   "origen": "China"
+  },
+  "esterilizacion-tiva2-h": {
+   "marca": "Tuttnauer",
+   "origen": "Italia"
+  },
+  "imagenes-hs40": {
+   "marca": "Samsung",
+   "origen": "Corea del Sur"
+  },
+  "imagenes-v5": {
+   "marca": "Samsung",
+   "origen": "Corea del Sur"
+  },
+  "imagenes-v8": {
+   "marca": "Samsung",
+   "origen": "Corea del Sur"
+  },
+  "keewell-ft2800": {
+   "origen": "China"
+  },
+  "laboratorio-bc-60": {
+   "marca": "Autobio",
+   "origen": "China"
+  },
+  "laboratorio-h100-plus": {
+   "marca": "Lifotronic",
+   "origen": "China"
+  },
+  "laboratorio-h60s": {
+   "marca": "Edan",
+   "origen": "China"
+  },
+  "monitoreo-cx10": {
+   "marca": "Edan",
+   "origen": "China"
+  },
+  "monitoreo-cx12": {
+   "marca": "Edan",
+   "origen": "China"
+  },
+  "monitoreo-cx15": {
+   "marca": "Edan",
+   "origen": "China"
+  }
+ },
+ "landings": {
+  "_nota": "Páginas de aterrizaje por categoría: una página por familia de equipos, pensada para lo que la gente escribe en Google («autoclave de vapor precio», «esterilizador clase B»), no para el modelo. La ficha de cada equipo sigue existiendo; esta es la puerta de entrada que las reúne, compara precios y explica cómo elegir. El cuadro de precios, el rango y la lista de equipos se arman solos con el catálogo: aquí solo va el texto. Para crear otra, copia este bloque con el id de la categoría (los ids están en «categorias»). «rangos» declara subconjuntos de la familia para las respuestas: {\"mesa\": \"autoclave de mesa\"} filtra por el nombre del equipo y deja usar {mesa_min}, {mesa_max}, {mesa_min_cap} y {mesa_max_cap}. Hace falta porque una familia junta equipos que el cliente no compara entre sí: en esterilización conviven autoclaves de consultorio y un horizontal de 430 L para central, y el rango de toda la familia no responde a ninguna pregunta. Las capacidades NUNCA se escriben a mano junto a un número calculado: se separan en cuanto cambia el stock.",
+  "esterilizacion": {
+   "foto": "biobase-bkm-za",
+   "slug": "autoclaves-y-esterilizadores",
+   "h1": "Autoclaves y esterilizadores",
+   "titulo": "Autoclaves de vapor clase B en Perú: precios y modelos",
+   "descripcion": "Autoclaves de vapor clase B de 18 a 430 litros, esterilizador de calor seco y lavador desinfector, con stock en Lima. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
+   "entrada": "Vendemos autoclaves de vapor clase B, esterilizadores de calor seco y equipos de apoyo para la central de esterilización. Aquí están los modelos que tenemos, con su capacidad y su precio con IGV, y después una guía corta para elegir sin equivocarse.",
+   "guia": [
+    {
+     "h": "¿Clase B, clase S o clase N? Esta es la diferencia que importa",
+     "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases según lo que son capaces de esterilizar.<br><br><b>Clase N</b> es la más básica: solo sirve para instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire no sale y el vapor no llega adentro.<br><b>Clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos: hay que leer la ficha de ese modelo en concreto.<br><b>Clase B</b> hace vacío fraccionado antes de inyectar el vapor, así que saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas, que es el caso de casi cualquier consultorio, clínica o central.<br><br>En la práctica: si vas a esterilizar en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Todos los autoclaves de vapor de esta página son clase B, salvo donde dice otra cosa."
+    },
+    {
+     "h": "¿Qué capacidad necesito?",
+     "p": "La capacidad se mide por el volumen de la cámara y manda el tamaño de tu carga por turno, no el tamaño del local. Como orientación:<br><br><b>18 a 23 litros</b> · consultorio dental, podología, medicina estética, curaciones. Una o dos bandejas por ciclo.<br><b>25 a 30 litros</b> · consultorio médico, tópico, laboratorio pequeño. Cabe instrumental empaquetado sin apretarlo.<br><b>45 a 60 litros</b> · clínica, centro odontológico de varios sillones, central de esterilización chica. Menos ciclos al día y menos desgaste.<br><b>85 litros o más</b> · central de esterilización de clínica u hospital, normalmente con generador de vapor propio y, desde cierto tamaño, con doble puerta para separar el lado sucio del limpio.<br><br>Un consejo que ahorra plata: si hoy llenas la cámara dos veces por turno, el modelo de arriba te sale más barato en el tiempo, porque cada ciclo gasta luz, agua y vida útil del equipo."
+    },
+    {
+     "h": "Vapor o calor seco",
+     "p": "El <b>autoclave de vapor</b> es el estándar para instrumental quirúrgico, textiles y material empaquetado: esteriliza a 121 °C o 134 °C en ciclos de minutos.<br><br>El <b>esterilizador de calor seco</b> (estufa) trabaja a 160–180 °C durante una o dos horas y se usa para vidrio de laboratorio, polvos, aceites y grasas, es decir donde el vapor no entra o estropea el material. No reemplaza al autoclave para instrumental empaquetado.<br><br>Si vas a esterilizar material termosensible que no aguanta 121 °C, lo que corresponde es un equipo de baja temperatura (peróxido de hidrógeno), no un autoclave."
+    },
+    {
+     "h": "Cómo se compra un esterilizador en el Estado",
+     "p": "Si el equipo es para un establecimiento público, lo más probable es que el expediente no pida «un autoclave de 45 litros»: pida un <b>código</b>. Entender eso ahorra mucho tiempo.<br><br>El Ministerio de Salud mantiene un listado de denominaciones de equipamiento, la <b>NTS N°113-MINSA/DGIEM-V.01</b>, donde cada tipo de equipo tiene su código, del estilo <i>D-212</i> o <i>D-217</i>. Ese código es una <b>partida del programa médico arquitectónico</b>: identifica qué equipo va en qué ambiente, igual que una partida de obra identifica un muro o una puerta. Por eso el comprador del Estado busca por código y no por marca: está armando un ambiente, no eligiendo un modelo.<br><br>Lo que mucha gente confunde: <b>la denominación no fija la capacidad mínima que debe tener tu equipo</b>. Eso lo fija la <b>EETT</b> —las especificaciones técnicas— de cada expediente, y cada entidad la redacta con su propio criterio. Dos hospitales pueden pedir la misma denominación y exigir cosas distintas. Por eso nunca verás aquí que un equipo nuestro «cumple» un código: el cumplimiento se determina contra la EETT de tu expediente, punto por punto, no contra el listado.<br><br>En nuestras fichas el código va como un dato más, junto a la marca, el modelo y la capacidad real en litros, para que lo ubiques rápido. <b>Mándanos la ficha técnica de tu expediente y te devolvemos el cuadro de cumplimiento</b>, línea por línea, con el modelo que ofertamos y lo que sí y lo que no cubre."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta un autoclave de vapor en Perú?",
+     "r": "Depende de la capacidad. Un autoclave de mesa clase B, que es lo que usan consultorios y clínicas, cuesta entre {mesa_min} ({mesa_min_cap}) y {mesa_max} ({mesa_max_cap}), con IGV incluido: los de menor litraje para consultorio y los de mayor para clínica. Para central de esterilización hay equipos horizontales de mucha más capacidad, con precio según la instalación."
+    },
+    {
+     "q": "¿Qué significa que un autoclave sea clase B?",
+     "r": "Que hace vacío fraccionado antes de inyectar el vapor, según la norma EN 13060. Eso saca el aire de los instrumentos huecos y de los materiales porosos, así que puede esterilizar material empaquetado, textiles y lúmenes. Las clases N y S no pueden con todo eso."
+    },
+    {
+     "q": "¿Entregan en provincias?",
+     "r": "Sí. Entregamos en Lima y en provincias. Los equipos con stock salen en {plazo} desde la orden de compra; los que van por pedido al fabricante se confirman al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tienen?",
+     "r": "Garantía de {garantia} meses del fabricante. La entrega incluye manual de usuario, certificado de garantía y capacitación de uso, y hacemos el mantenimiento después de la venta."
+    },
+    {
+     "q": "¿Puedo pedir una cotización formal?",
+     "r": "Sí, y la armas tú mismo en segundos: marca los equipos que te interesan, pon las cantidades y te sale el documento con el detalle, el IGV y el total, listo para adjuntarlo a tu expediente. También puedes escribirnos por WhatsApp y te la mandamos."
+    }
+   ],
+   "rangos": {
+    "mesa": "autoclave de mesa"
+   }
+  },
+  "monitoreo": {
+   "foto": "edan-100806",
+   "slug": "monitores-de-signos-vitales",
+   "h1": "Monitores de signos vitales",
+   "titulo": "Monitores de signos vitales: precios en Perú",
+   "descripcion": "Monitores multiparámetro, pulsioxímetros y monitores para UCI, con stock en Lima. Precios con IGV, código NTS para licitaciones, garantía de 12 meses y entrega en Lima y provincias.",
+   "entrada": "Monitores de cabecera, de transporte y de UCI, pulsioxímetros de mesa y de mano. Aquí están los modelos que tenemos, con su precio con IGV. Lo que define el precio es el número de parámetros (ECG, SpO2, presión, temperatura, capnografía), el tamaño de la pantalla y si lleva impresora."
+  },
+  "reanimacion": {
+   "foto": "cu-medical-dea",
+   "slug": "desfibriladores-y-dea",
+   "h1": "Desfibriladores y reanimación",
+   "titulo": "Desfibriladores y DEA: precios en Perú",
+   "descripcion": "Desfibriladores con monitor, DEA de acceso público y coches de paro, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
+   "entrada": "Desfibriladores bifásicos con monitor para emergencia y UCI, desfibriladores externos automáticos (DEA) para ambulancias, colegios y empresas, y coches de paro equipados. El DEA es el de uso guiado por voz, pensado para que lo use personal no médico; el desfibrilador con monitor es el de uso hospitalario, con paletas y marcapaso."
+  },
+  "diagnostico": {
+   "slug": "equipos-de-diagnostico-clinico",
+   "h1": "Equipos de diagnóstico",
+   "titulo": "Electrocardiógrafos, tensiómetros y equipos de diagnóstico: precios en Perú",
+   "descripcion": "Electrocardiógrafos, espirómetros, MAPA, tensiómetros, estetoscopios y equipos de otorrino y oftalmología, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
+   "entrada": "Es la familia más variada: desde un estetoscopio hasta un electrocardiógrafo de 12 canales o un oftalmoscopio indirecto. Aquí están todos los equipos con su precio con IGV, para que ubiques rápido lo que buscas."
+  },
+  "neonatal": {
+   "foto": "david-yp-2000",
+   "slug": "incubadoras-y-equipos-neonatales",
+   "h1": "Neonatología y obstetricia",
+   "titulo": "Incubadoras, cunas de calor radiante y monitores fetales: precios en Perú",
+   "descripcion": "Incubadoras, cunas de calor radiante, monitores fetales y detectores de latidos, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
+   "entrada": "Equipos para sala de partos, neonatología y control prenatal: incubadoras estándar y de transporte, cunas de calor radiante, monitores fetales de uno y dos bebés, y detectores de latidos de mano y de mesa."
+  },
+  "quirofano": {
+   "slug": "equipos-de-quirofano",
+   "h1": "Quirófano y aspiración",
+   "titulo": "Mesas de operaciones, lámparas quirúrgicas y electrobisturíes: precios en Perú",
+   "descripcion": "Mesas de operaciones, lámparas quirúrgicas, electrobisturíes, máquinas de anestesia y aspiradores de secreciones, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
+   "entrada": "Todo lo que lleva una sala de operaciones: la mesa, la lámpara de techo o rodable, el electrobisturí, la máquina de anestesia y el aspirador. Si estás equipando un quirófano completo, arma la cotización con todo junto y te la mandamos en un solo documento."
+  },
+  "uci": {
+   "foto": "siare-aria-104",
+   "slug": "ventiladores-mecanicos-y-bombas-de-infusion",
+   "h1": "Ventilación e infusión",
+   "titulo": "Ventiladores mecánicos y bombas de infusión: precios en Perú",
+   "descripcion": "Ventiladores mecánicos de UCI y de transporte y bombas de infusión, con stock en Lima. Precios con IGV, código NTS para licitaciones y entrega en Lima y provincias.",
+   "entrada": "Ventiladores mecánicos para cuidados intensivos y para traslado, y bombas de infusión volumétricas. Son equipos de soporte vital: la instalación, la capacitación del personal y el mantenimiento después de la venta van incluidos en la entrega."
+  },
+  "imagenes": {
+   "slug": "ecografos-y-rayos-x",
+   "h1": "Imagenología",
+   "titulo": "Ecógrafos y equipos de rayos X: precios en Perú",
+   "descripcion": "Ecógrafos Doppler color portátiles y rodables y equipos de rayos X digitales, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
+   "entrada": "Ecógrafos Doppler color, portátiles y rodables, con sus transductores, y equipos de rayos X digitales. Lo que marca la diferencia de precio es el número y el tipo de transductores que incluye y las aplicaciones que trae cargadas. Dinos para qué especialidad es y te decimos qué configuración te conviene."
+  },
+  "laboratorio": {
+   "slug": "equipos-de-laboratorio-clinico",
+   "h1": "Equipos de laboratorio",
+   "titulo": "Analizadores, microscopios y centrífugas de laboratorio: precios en Perú",
+   "descripcion": "Analizadores hematológicos y bioquímicos, microscopios, centrífugas, balanzas, incubadoras de cultivo y cabinas de flujo laminar, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
+   "entrada": "Equipamiento para laboratorio clínico y de investigación: analizadores de hematología, bioquímica y coagulación, microscopios binoculares y estereoscópicos, centrífugas, balanzas analíticas y de precisión, estufas, incubadoras y cabinas de flujo laminar. Es nuestra familia más grande."
+  },
+  "cadena-frio": {
+   "slug": "refrigeradoras-de-medicamentos-y-vacunas",
+   "h1": "Cadena de frío",
+   "titulo": "Refrigeradoras de medicamentos y vacunas: precios en Perú",
+   "descripcion": "Refrigeradoras de medicamentos y vacunas, congeladores de laboratorio y conservadoras de banco de sangre, con stock en Lima. Precios con IGV y entrega en Lima y provincias.",
+   "entrada": "Refrigeradoras y congeladores de uso médico, que no son lo mismo que una refrigeradora doméstica: mantienen la temperatura estable dentro del rango exigido, llevan registro y alarma de temperatura, y es lo que pide DIGEMID para conservar vacunas y medicamentos."
+  }
+ },
+ "codigosEquipo": {
+  "_nota": "Código del equipo, tal como lo indicó el dueño. Sale en el bloque de datos técnicos de la ficha, con la etiqueta «Código» y junto a la capacidad en litros. NO se cita ninguna norma ni listado, no va en el texto corrido ni en la meta-descripción, y no se infiere para ningún otro equipo: solo salen los que estén escritos aquí.",
+  "biobase-bkm-za": {
+   "codigo": "D-212",
+   "capacidad": "18 L"
+  },
+  "biobase-bkm-zb": {
+   "codigo": "D-212",
+   "capacidad": "23 L"
+  },
+  "biobase-bkm-z45b": {
+   "codigo": "D-217",
+   "capacidad": "45 L"
+  },
+  "biobase-bkm-z60b": {
+   "codigo": "D-217",
+   "capacidad": "60 L"
+  }
+ },
+ "textosFicha": {
+  "_nota": "Texto largo de la página de un equipo: va DEBAJO de las pestañas, con el mismo aspecto que la guía de las páginas de familia. «guia» son las secciones con título (h2) y «faq» las preguntas plegables, que además se publican como datos estructurados para Google. Los huecos entre llaves los rellena el generador al escribir la página, para que no se queden viejos: {precio}, {plazo}, {garantia}, {pago}, {codigo} y {capacidad}. Reglas que valen para todas: no se inventa ningún dato técnico; lo que no esté en los datos del repositorio no se escribe. La GUÍA de la familia explica el sistema de códigos; la ficha solo muestra el código como dato. La sección «Los parámetros completos del fabricante» solo va en los equipos SIN archivo en data/fichas-venta/: el día que entre el catálogo del ZA o el ZB, hay que quitarles esa sección.",
+  "biobase-bkm-za": {
+   "guia": [
+    {
+     "h": "Para qué sirve este autoclave",
+     "p": "El {modelo} esteriliza con vapor de agua a presión. Es de mesa, de 18 litros, la medida de un consultorio: dental, de podología, de medicina estética o de curaciones, donde entran una o dos bandejas de instrumental por ciclo.<br><br>La medida que decide no es el tamaño del local, sino cuánto instrumental sale por turno. Si llenas la cámara dos veces en el mismo turno, el modelo de arriba te sale más barato con el tiempo: cada ciclo gasta luz, agua y vida útil del equipo, y hacer el doble de ciclos es pagar el doble de todo eso. Es la cuenta que conviene hacer antes de elegir, y la hacemos contigo sin compromiso."
+    },
+    {
+     "h": "Qué significa que sea clase B",
+     "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases, según lo que son capaces de esterilizar. No es una etiqueta comercial: es lo que define si el equipo te sirve para lo que haces.<br><br>Un autoclave <b>clase N</b> solo esteriliza instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire que queda dentro no sale y el vapor no llega al interior. Un <b>clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos, así que hay que leer la ficha de ese modelo en concreto.<br><br>El <b>clase B</b> hace vacío antes de inyectar el vapor, y por eso saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas. En la práctica: si esterilizas en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Este equipo lo es, con prevacío."
+    },
+    {
+     "h": "Qué trae el equipo",
+     "p": "<b>Cámara de 18 litros</b> y ciclo de vapor clase B con prevacío.<br><b>Impresora incorporada</b>, para dejar impreso el resultado de cada ciclo.<br><b>Alimentación a 220 V</b>, la red común en el Perú."
+    },
+    {
+     "h": "Los parámetros completos del fabricante",
+     "p": "Los parámetros completos del fabricante están en la pestaña <b>Parámetros técnicos</b>, y puedes descargar la ficha en PDF desde el botón de arriba. Si necesitas algún dato que no esté ahí, escríbenos por WhatsApp."
+    },
+    {
+     "h": "Dónde se usa",
+     "p": "Está pensado para <b>consulta externa</b> y <b>odontología</b>. Por capacidad, 18 litros es la medida que suele corresponder a un consultorio dental, de podología, de medicina estética o de curaciones."
+    },
+    {
+     "h": "Entrega, garantía y forma de pago",
+     "pestana": "garantia",
+     "p": "Este equipo es de <b>stock propio</b>: no se pide al fabricante, ya está en nuestro almacén en Lima. La entrega es <b>{plazo}</b> desde la orden de compra, en Lima y en provincias.<br><br>La <b>garantía es de {garantia} meses</b>, y después de la venta seguimos haciendo el mantenimiento del equipo.<br><br>La forma de pago es <b>{pago}</b><br><br>Con el equipo va el <b>manual de usuario</b>, el <b>certificado de garantía</b> y la <b>capacitación de uso en la entrega</b>: quien lo va a operar aprende a cargar la cámara, elegir el programa y leer el resultado del ciclo. La capacitación no se cobra aparte. La instalación se cotiza aparte según la ciudad."
+    },
+    {
+     "h": "Si compras para el Estado",
+     "p": "Este equipo lleva el <b>Cod. {codigo}</b>, con capacidad de <b>{capacidad}</b>. Si nos mandas la especificación técnica de tu expediente, te devolvemos el cuadro de cumplimiento punto por punto con este modelo."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta el autoclave {marca} {modelo} en Perú?",
+     "r": "Hoy está en <b>{precio}</b> con IGV incluido. Es un precio especial, válido hasta agotar el stock de esta promoción; se confirma por escrito en la cotización."
+    },
+    {
+     "q": "¿Sirve para esterilizar instrumental empaquetado y mangueras?",
+     "r": "Sí. Es clase B con prevacío, que es la clase que saca el aire de las bolsas, de los lúmenes y de las telas. Un clase N o un clase S no te garantizan eso."
+    },
+    {
+     "q": "¿En cuánto tiempo lo entregan y llega a provincias?",
+     "r": "De {plazo}, porque es stock nuestro. Entregamos en Lima y en todo el país; el envío a provincias se coordina al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tiene y qué pasa después?",
+     "r": "{garantia} meses de garantía. Terminada la garantía seguimos haciendo el mantenimiento del equipo."
+    },
+    {
+     "q": "¿Entra en una cotización para una licitación?",
+     "r": "Sí. Emitimos cotización formal con los datos de tu expediente, y si nos mandas la especificación técnica te devolvemos el cuadro de cumplimiento punto por punto."
+    }
+   ]
+  },
+  "biobase-bkm-zb": {
+   "guia": [
+    {
+     "h": "Para qué sirve este autoclave",
+     "p": "El {modelo} esteriliza con vapor de agua a presión. Es de mesa, de 23 litros: el escalón siguiente al de 18, para el consultorio que llena la cámara todos los días o que esteriliza cargas empaquetadas de forma seguida.<br><br>La medida que decide no es el tamaño del local, sino cuánto instrumental sale por turno. Si llenas la cámara dos veces en el mismo turno, el modelo de arriba te sale más barato con el tiempo: cada ciclo gasta luz, agua y vida útil del equipo, y hacer el doble de ciclos es pagar el doble de todo eso. Es la cuenta que conviene hacer antes de elegir, y la hacemos contigo sin compromiso."
+    },
+    {
+     "h": "Qué significa que sea clase B",
+     "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases, según lo que son capaces de esterilizar. No es una etiqueta comercial: es lo que define si el equipo te sirve para lo que haces.<br><br>Un autoclave <b>clase N</b> solo esteriliza instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire que queda dentro no sale y el vapor no llega al interior. Un <b>clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos, así que hay que leer la ficha de ese modelo en concreto.<br><br>El <b>clase B</b> hace vacío antes de inyectar el vapor, y por eso saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas. En la práctica: si esterilizas en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Este equipo lo es, con prevacío."
+    },
+    {
+     "h": "Qué trae el equipo",
+     "p": "<b>Cámara de 23 litros</b> y ciclo de vapor clase B con prevacío.<br><b>Impresora incorporada</b>, para dejar impreso el resultado de cada ciclo.<br><b>Puerto USB</b>.<br><b>Alimentación a 220 V</b>, la red común en el Perú."
+    },
+    {
+     "h": "Los parámetros completos del fabricante",
+     "p": "Los parámetros completos del fabricante están en la pestaña <b>Parámetros técnicos</b>, y puedes descargar la ficha en PDF desde el botón de arriba. Si necesitas algún dato que no esté ahí, escríbenos por WhatsApp."
+    },
+    {
+     "h": "Dónde se usa",
+     "p": "Está pensado para <b>consulta externa</b> y <b>odontología</b>. Por capacidad, 23 litros es la medida que suele corresponder a un consultorio dental de varios sillones, a un tópico o a un centro médico con sala de procedimientos."
+    },
+    {
+     "h": "Entrega, garantía y forma de pago",
+     "pestana": "garantia",
+     "p": "Este equipo es de <b>stock propio</b>: no se pide al fabricante, ya está en nuestro almacén en Lima. La entrega es <b>{plazo}</b> desde la orden de compra, en Lima y en provincias.<br><br>La <b>garantía es de {garantia} meses</b>, y después de la venta seguimos haciendo el mantenimiento del equipo.<br><br>La forma de pago es <b>{pago}</b><br><br>Con el equipo va el <b>manual de usuario</b>, el <b>certificado de garantía</b> y la <b>capacitación de uso en la entrega</b>: quien lo va a operar aprende a cargar la cámara, elegir el programa y leer el resultado del ciclo. La capacitación no se cobra aparte. La instalación se cotiza aparte según la ciudad."
+    },
+    {
+     "h": "Si compras para el Estado",
+     "p": "Este equipo lleva el <b>Cod. {codigo}</b>, con capacidad de <b>{capacidad}</b>. Si nos mandas la especificación técnica de tu expediente, te devolvemos el cuadro de cumplimiento punto por punto con este modelo."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta el autoclave {marca} {modelo} en Perú?",
+     "r": "Hoy está en <b>{precio}</b> con IGV incluido. Es un precio especial, válido hasta agotar el stock de esta promoción; se confirma por escrito en la cotización."
+    },
+    {
+     "q": "¿Sirve para esterilizar instrumental empaquetado y mangueras?",
+     "r": "Sí. Es clase B con prevacío, que es la clase que saca el aire de las bolsas, de los lúmenes y de las telas. Un clase N o un clase S no te garantizan eso."
+    },
+    {
+     "q": "¿En cuánto tiempo lo entregan y llega a provincias?",
+     "r": "De {plazo}, porque es stock nuestro. Entregamos en Lima y en todo el país; el envío a provincias se coordina al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tiene y qué pasa después?",
+     "r": "{garantia} meses de garantía. Terminada la garantía seguimos haciendo el mantenimiento del equipo."
+    },
+    {
+     "q": "¿Entra en una cotización para una licitación?",
+     "r": "Sí. Emitimos cotización formal con los datos de tu expediente, y si nos mandas la especificación técnica te devolvemos el cuadro de cumplimiento punto por punto."
+    }
+   ]
+  },
+  "biobase-bkm-z45b": {
+   "guia": [
+    {
+     "h": "Para qué sirve este autoclave",
+     "p": "El {modelo} esteriliza con vapor de agua a presión. Es de mesa, de 45 litros, y cubre el salto entre el equipo de consultorio y la autoclave grande de central: una clínica, un centro odontológico de varios sillones o una central de esterilización chica.<br><br>La medida que decide no es el tamaño del local, sino cuánto instrumental sale por turno. Si llenas la cámara dos veces por turno, el modelo de arriba te sale más barato con el tiempo: cada ciclo gasta luz, agua y vida útil del equipo, y hacer el doble de ciclos es pagar el doble de todo eso."
+    },
+    {
+     "h": "Qué significa que sea clase B",
+     "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases, según lo que son capaces de esterilizar. No es una etiqueta comercial: es lo que define si el equipo te sirve para lo que haces.<br><br>Un autoclave <b>clase N</b> solo esteriliza instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire que queda dentro no sale y el vapor no llega al interior. Un <b>clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos, así que hay que leer la ficha de ese modelo en concreto.<br><br>El <b>clase B</b> hace vacío antes de inyectar el vapor, y por eso saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas. En la práctica: si esterilizas en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Este equipo lo es, con prevacío."
+    },
+    {
+     "h": "Qué trae el equipo",
+     "p": "<b>Cámara de 45 litros</b> en acero S30408, con rack de 3 bandejas.<br><b>Puerta automática</b> y <b>pantalla táctil LCD de 5 pulgadas</b>.<br><b>Generador de vapor</b>: el equipo produce su propio vapor.<br><b>Vacío de alta eficiencia</b>, con bomba de agua de alta presión y eyector.<br><b>Tanque de agua de 14 litros</b> en acero inoxidable, con filtros de desmontaje rápido y filtro de aire de 0,22 μm.<br><b>Impresora y puerto USB de serie</b>, y sonda móvil que mide la temperatura dentro del líquido.<br><b>Alimentación a 220 V</b>, la red común en el Perú.<br><br>La tabla completa, con presiones, temperaturas, medidas y pesos, está en la pestaña «Parámetros técnicos» de esta misma página, y también en la ficha técnica en PDF que puedes descargar arriba."
+    },
+    {
+     "h": "Si lo vas a instalar en altura",
+     "p": "El equipo estándar opera <b>hasta 2000 m sobre el nivel del mar</b>, que cubre Lima, la costa y buena parte de la sierra baja. Por encima de esa altura el fabricante hace una <b>versión de altura</b>, que se solicita al pedirlo: dinos la ciudad donde va a trabajar y lo verificamos antes de cotizar."
+    },
+    {
+     "h": "Dónde se usa",
+     "p": "Está pensado para <b>central de esterilización</b> y <b>centro quirúrgico</b>. Por capacidad, 45 litros es también la medida que suele corresponder a una clínica, a un centro odontológico de varios sillones y a una central de esterilización chica."
+    },
+    {
+     "h": "Entrega, garantía y forma de pago",
+     "pestana": "garantia",
+     "p": "Este equipo es de <b>stock propio</b>: no se pide al fabricante, ya está en nuestro almacén en Lima. La entrega es <b>{plazo}</b> desde la orden de compra, en Lima y en provincias.<br><br>La <b>garantía es de {garantia} meses</b>, y después de la venta seguimos haciendo el mantenimiento del equipo.<br><br>La forma de pago es <b>{pago}</b><br><br>Con el equipo va el <b>manual de usuario</b>, el <b>certificado de garantía</b> y la <b>capacitación de uso en la entrega</b>: quien lo va a operar aprende a cargar la cámara, elegir el programa y leer el resultado del ciclo. La capacitación no se cobra aparte. La instalación se cotiza aparte según la ciudad."
+    },
+    {
+     "h": "Si compras para el Estado",
+     "p": "Este equipo lleva el <b>Cod. {codigo}</b>, con capacidad de <b>{capacidad}</b>. Si nos mandas la especificación técnica de tu expediente, te devolvemos el cuadro de cumplimiento punto por punto con este modelo."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta el autoclave {marca} {modelo} en Perú?",
+     "r": "Hoy está en <b>{precio}</b> con IGV incluido. Es un precio especial, válido hasta agotar el stock de esta promoción; se confirma por escrito en la cotización."
+    },
+    {
+     "q": "¿Sirve para esterilizar instrumental empaquetado y mangueras?",
+     "r": "Sí. Es clase B con prevacío, que es la clase que saca el aire de las bolsas, de los lúmenes y de las telas. Un clase N o un clase S no te garantizan eso."
+    },
+    {
+     "q": "¿Funciona en ciudades de altura?",
+     "r": "El equipo estándar opera hasta 2000 m sobre el nivel del mar. Por encima de esa altura el fabricante hace una versión de altura, que se solicita al pedirlo: dinos la ciudad donde va a trabajar y lo verificamos antes de cotizar."
+    },
+    {
+     "q": "¿En cuánto tiempo lo entregan y llega a provincias?",
+     "r": "De {plazo}, porque es stock nuestro. Entregamos en Lima y en todo el país; el envío a provincias se coordina al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tiene y qué pasa después?",
+     "r": "{garantia} meses de garantía. Terminada la garantía seguimos haciendo el mantenimiento del equipo."
+    },
+    {
+     "q": "¿Entra en una cotización para una licitación?",
+     "r": "Sí. Emitimos cotización formal con los datos de tu expediente, y si nos mandas la especificación técnica te devolvemos el cuadro de cumplimiento punto por punto."
+    }
+   ]
+  },
+  "biobase-bkm-z60b": {
+   "guia": [
+    {
+     "h": "Para qué sirve este autoclave",
+     "p": "El {modelo} esteriliza con vapor de agua a presión. Es de mesa, de 60 litros: el mayor de la serie y el que corresponde a una central de esterilización que trabaja todo el día, a una clínica con varias salas o a un centro quirúrgico.<br><br>La medida que decide no es el tamaño del local, sino cuánto instrumental sale por turno. Si llenas la cámara dos veces por turno con un equipo más chico, este te sale más barato con el tiempo: cada ciclo gasta luz, agua y vida útil del equipo, y hacer el doble de ciclos es pagar el doble de todo eso."
+    },
+    {
+     "h": "Qué significa que sea clase B",
+     "p": "La norma europea EN 13060 separa los autoclaves de mesa en tres clases, según lo que son capaces de esterilizar. No es una etiqueta comercial: es lo que define si el equipo te sirve para lo que haces.<br><br>Un autoclave <b>clase N</b> solo esteriliza instrumental sólido y sin empaquetar. Si metes una bolsa o una manguera, el aire que queda dentro no sale y el vapor no llega al interior. Un <b>clase S</b> esteriliza lo que el fabricante declare en su ficha, ni más ni menos, así que hay que leer la ficha de ese modelo en concreto.<br><br>El <b>clase B</b> hace vacío antes de inyectar el vapor, y por eso saca el aire de los lúmenes y de las telas. Es la única clase que esteriliza material poroso, instrumental hueco y cargas empaquetadas. En la práctica: si esterilizas en bolsa, o tienes turbinas, cánulas, mangueras o campos de tela, necesitas clase B. Este equipo lo es, con prevacío."
+    },
+    {
+     "h": "Qué trae el equipo",
+     "p": "<b>Cámara de 60 litros</b> en acero S30408, con rack de 3 bandejas.<br><b>Puerta automática</b> y <b>pantalla táctil LCD de 7 pulgadas</b>.<br><b>Generador de vapor</b>: el equipo produce su propio vapor.<br><b>Vacío de alta eficiencia</b>, con bomba de agua de alta presión y eyector.<br><b>Tanque de agua de 14 litros</b> en acero inoxidable, con filtros de desmontaje rápido y filtro de aire de 0,22 μm.<br><b>Impresora y puerto USB de serie</b>, y sonda móvil que mide la temperatura dentro del líquido.<br><b>Alimentación a 220 V</b>, la red común en el Perú.<br><br>La tabla completa, con presiones, temperaturas, medidas y pesos, está en la pestaña «Parámetros técnicos» de esta misma página, y también en la ficha técnica en PDF que puedes descargar arriba."
+    },
+    {
+     "h": "Si lo vas a instalar en altura",
+     "p": "El equipo estándar opera <b>hasta 2000 m sobre el nivel del mar</b>, que cubre Lima, la costa y buena parte de la sierra baja. Por encima de esa altura el fabricante hace una <b>versión de altura</b>, que se solicita al pedirlo: dinos la ciudad donde va a trabajar y lo verificamos antes de cotizar."
+    },
+    {
+     "h": "Dónde se usa",
+     "p": "Está pensado para <b>central de esterilización</b> y <b>centro quirúrgico</b>. Por capacidad, 60 litros es la medida que suele corresponder a una central de esterilización de clínica, a un centro quirúrgico y a un centro odontológico grande."
+    },
+    {
+     "h": "Entrega, garantía y forma de pago",
+     "pestana": "garantia",
+     "p": "Este equipo es de <b>stock propio</b>: no se pide al fabricante, ya está en nuestro almacén en Lima. La entrega es <b>{plazo}</b> desde la orden de compra, en Lima y en provincias.<br><br>La <b>garantía es de {garantia} meses</b>, y después de la venta seguimos haciendo el mantenimiento del equipo.<br><br>La forma de pago es <b>{pago}</b><br><br>Con el equipo va el <b>manual de usuario</b>, el <b>certificado de garantía</b> y la <b>capacitación de uso en la entrega</b>: quien lo va a operar aprende a cargar la cámara, elegir el programa y leer el resultado del ciclo. La capacitación no se cobra aparte. La instalación se cotiza aparte según la ciudad."
+    },
+    {
+     "h": "Si compras para el Estado",
+     "p": "Este equipo lleva el <b>Cod. {codigo}</b>, con capacidad de <b>{capacidad}</b>. Si nos mandas la especificación técnica de tu expediente, te devolvemos el cuadro de cumplimiento punto por punto con este modelo."
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta el autoclave {marca} {modelo} en Perú?",
+     "r": "Hoy está en <b>{precio}</b> con IGV incluido. Es un precio especial, válido hasta agotar el stock de esta promoción; se confirma por escrito en la cotización."
+    },
+    {
+     "q": "¿Sirve para esterilizar instrumental empaquetado y mangueras?",
+     "r": "Sí. Es clase B con prevacío, que es la clase que saca el aire de las bolsas, de los lúmenes y de las telas. Un clase N o un clase S no te garantizan eso."
+    },
+    {
+     "q": "¿Funciona en ciudades de altura?",
+     "r": "El equipo estándar opera hasta 2000 m sobre el nivel del mar. Por encima de esa altura el fabricante hace una versión de altura, que se solicita al pedirlo: dinos la ciudad donde va a trabajar y lo verificamos antes de cotizar."
+    },
+    {
+     "q": "¿En cuánto tiempo lo entregan y llega a provincias?",
+     "r": "De {plazo}, porque es stock nuestro. Entregamos en Lima y en todo el país; el envío a provincias se coordina al emitir la cotización."
+    },
+    {
+     "q": "¿Qué garantía tiene y qué pasa después?",
+     "r": "{garantia} meses de garantía. Terminada la garantía seguimos haciendo el mantenimiento del equipo."
+    },
+    {
+     "q": "¿Entra en una cotización para una licitación?",
+     "r": "Sí. Emitimos cotización formal con los datos de tu expediente, y si nos mandas la especificación técnica te devolvemos el cuadro de cumplimiento punto por punto."
+    }
+   ]
+  }
+ }
 }

@@ -65,6 +65,21 @@
     <g:google_product_category>2496</g:google_product_category>
   </item>
   <item>
+    <g:id>ca-mi-new-emivac</g:id>
+    <title>Aspirador portátil a pedal CA-MI New Emivac</title>
+    <description>Aspirador manual accionado con el pie, sin electricidad, para emergencias y traslados. Funciona sin energía eléctrica Frasco de 400 ml Cod. D-86.</description>
+    <link>https://sinergiabiomedica.pe/venta/ca-mi-new-emivac/</link>
+    <g:image_link>https://sinergiabiomedica.pe/img/venta/ca-mi-new-emivac.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>636.00 PEN</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>CA-MI</g:brand>
+    <g:mpn>New Emivac</g:mpn>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Quirófano y aspiración</g:product_type>
+    <g:google_product_category>2496</g:google_product_category>
+  </item>
+  <item>
     <g:id>ca-mi-new-askir-230-12v-br</g:id>
     <title>Aspirador portátil con batería 16 L/min CA-MI New Askir 230 12V BR</title>
     <description>Aspirador de secreciones con batería y corriente para atención domiciliaria y traslado. 16 L/min Frasco de 1 L Batería y corriente Cod. D-86.</description>
@@ -827,6 +842,21 @@
     <g:mpn>SD-6</g:mpn>
     <g:identifier_exists>no</g:identifier_exists>
     <g:product_type>Neonatología y obstetricia</g:product_type>
+    <g:google_product_category>2496</g:google_product_category>
+  </item>
+  <item>
+    <g:id>memmert-070394</g:id>
+    <title>Incubadora de cultivo de 32 L Memmert INB-200</title>
+    <description>Incubadora básica para cultivos microbiológicos. 32 L Hasta 70 °C Cod. D-369.</description>
+    <link>https://sinergiabiomedica.pe/venta/memmert-070394/</link>
+    <g:image_link>https://sinergiabiomedica.pe/img/venta/memmert-070394.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>5248.00 PEN</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Memmert</g:brand>
+    <g:mpn>INB-200</g:mpn>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Laboratorio</g:product_type>
     <g:google_product_category>2496</g:google_product_category>
   </item>
   <item>
@@ -1770,6 +1800,21 @@
     <g:condition>new</g:condition>
     <g:brand>Edan</g:brand>
     <g:mpn>iM80</g:mpn>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Monitoreo de pacientes</g:product_type>
+    <g:google_product_category>2496</g:google_product_category>
+  </item>
+  <item>
+    <g:id>mindray-epm-15</g:id>
+    <title>Monitor de signos vitales de 15&quot; Mindray ePM 15</title>
+    <description>Monitor multiparámetro preconfigurado para UCI, emergencia y quirófano. Pantalla de 15&quot; Preconfigurado Cod. D-18.</description>
+    <link>https://sinergiabiomedica.pe/venta/mindray-epm-15/</link>
+    <g:image_link>https://sinergiabiomedica.pe/img/venta/mindray-epm-15.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>27722.00 PEN</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Mindray</g:brand>
+    <g:mpn>ePM 15</g:mpn>
     <g:identifier_exists>no</g:identifier_exists>
     <g:product_type>Monitoreo de pacientes</g:product_type>
     <g:google_product_category>2496</g:google_product_category>

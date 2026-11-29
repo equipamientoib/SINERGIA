@@ -10,7 +10,7 @@
      cuando en la primera el texto empieza a 13,9 mm. El relleno de un
      bloque no se repite cuando el bloque se parte de página; el margen
      de @page sí. */
-  @page{size:A4;margin:14mm 14mm 12mm}
+  @page{size:A4;margin:13mm 14mm 10mm}
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Titillium Web',system-ui,sans-serif;color:#17191D;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .hoja{margin:0;background:#fff;display:flex;flex-direction:column}
@@ -38,18 +38,37 @@
   h1{font-family:'Chakra Petch',sans-serif;font-size:17pt;line-height:1.15}
   .marca{color:#6E727A;font-size:10pt;margin-top:1mm}
   .resumen{font-size:9.5pt;line-height:1.5;margin-top:3mm}
-  .grupos{columns:2;column-gap:7mm;margin-top:6mm}
-  .g{break-inside:avoid;margin-bottom:4.5mm}
+  /* Espaciado apretado a propósito. Con 6 mm arriba y 4,5 mm entre bloques, una
+     ficha larga se pasaba por dos centímetros y arrastraba una tercera hoja con
+     el recuadro de «Se usa en» y nada más. Un milímetro menos por bloque, sobre
+     nueve o diez bloques, es una hoja menos. */
+  .grupos{columns:2;column-gap:7mm;margin-top:4mm}
+  .g{break-inside:avoid;margin-bottom:2.8mm}
   h4{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#fff;background:#17191D;padding:1.6mm 2.5mm;border-radius:1.5mm 1.5mm 0 0}
   table{width:100%;border-collapse:collapse;font-size:8.6pt}
-  th,td{padding:1.5mm 2.5mm;border-bottom:1px solid #ebe8e1;vertical-align:top;text-align:left}
+  /* 1,3 mm en vez de 1,5. Sobre una ficha de cincuenta filas son doce
+     milímetros, que es justo lo que hacía falta para que el pie entrara en la
+     última hoja en vez de arrastrar una nueva. */
+  th,td{padding:1.3mm 2.5mm;border-bottom:1px solid #ebe8e1;vertical-align:top;text-align:left}
   th{font-weight:400;color:#6E727A}td{font-weight:600}
   .g:first-child th{width:44%}
   tr:nth-child(even) th,tr:nth-child(even) td{background:#FBFAF6}
-  .incluye{margin-top:2mm;border:1px solid #e3e0d8;border-radius:2mm;padding:3mm 4mm;font-size:9pt}
+  /* El recuadro entero pasa a la hoja siguiente antes que partirse. Sin esto,
+     el título «Se usa en» se quedaba al pie de una hoja y la lista caía en la
+     siguiente, que salía casi vacía: una hoja de más por dos renglones. */
+  /* El recuadro va DENTRO del flujo de dos columnas, como un bloque más: así
+     se acomoda en la columna que tenga sitio en vez de ocupar todo el ancho al
+     final y empujar el pie a una hoja nueva. */
+  .incluye{break-inside:avoid;page-break-inside:avoid;border:1px solid #e3e0d8;border-radius:2mm;padding:2.2mm 3.5mm;font-size:9pt;margin-bottom:2.8mm}
   .incluye b{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#9A7F4E}
-  .incluye ul{columns:2;margin-top:1.5mm;padding-left:4mm}
-  footer{margin-top:auto;padding-top:5mm;border-top:1px solid #e3e0d8;display:flex;justify-content:space-between;gap:6mm;font-size:8pt;color:#6E727A}
+  .incluye ul{margin-top:1.5mm;padding-left:4mm}
+  /* En pantalla el pie se va al fondo de la hoja, que es como se ve bien.
+     Al imprimir NO: con margin-top:auto el pie se empujaba al fondo del
+     contenedor entero —que mide todas las páginas— y se llevaba una hoja
+     nueva para él solo. El Aria 150 salía en tres páginas y la tercera era
+     el pie y nada más. Al imprimir, el pie va detrás del contenido. */
+  footer{margin-top:3mm;padding-top:3.5mm;border-top:1px solid #e3e0d8;display:flex;justify-content:space-between;gap:6mm;font-size:8pt;color:#6E727A}
+  @media screen{footer{margin-top:auto}}
   footer b{color:#17191D}
   .gen{color:#8A8E96}
   .boton{position:fixed;right:20px;bottom:20px;font-family:'Chakra Petch',sans-serif;font-weight:600;background:#17191D;color:#fff;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}
@@ -71,8 +90,7 @@
       <p class="resumen">Monitor multiparámetro de 12,1 pulgadas con pantalla táctil, siete parámetros, dos canales de temperatura y WiFi incorporado.</p>
     </div>
   </div>
-  <div class="grupos"><div class="g"><h4>Identificación</h4><table><tr><th>Marca</th><td>Edan</td></tr><tr><th>Modelo</th><td>X12</td></tr><tr><th>Origen</th><td>China</td></tr><tr><th>Código</th><td>D-18</td></tr></table></div><div class="g"><h4>Pantalla y uso previsto</h4><table><tr><th>Pantalla</th><td>Táctil de 12,1 pulgadas, de diseño ultradelgado</td></tr><tr><th>Pacientes</th><td>De neonato a adulto</td></tr><tr><th>Áreas</th><td>Emergencia, hospitalización, rehabilitación, unidades cardiacas y traslado interno</td></tr><tr><th>Ventilación</th><td>Diseño sin ventilador</td></tr></table></div><div class="g"><h4>Parámetros estándar</h4><table><tr><th>ECG</th><td>3 y 5 derivaciones</td></tr><tr><th>Respiración</th><td>Incluida</td></tr><tr><th>SpO2</th><td>Módulo EDAN</td></tr><tr><th>Presión no invasiva</th><td>Módulo EDAN</td></tr><tr><th>Temperatura</th><td>2 canales</td></tr></table></div><div class="g"><h4>Parámetros opcionales</h4><table><tr><th>ECG</th><td>6 y 12 derivaciones</td></tr><tr><th>Presión invasiva</th><td>2 canales</td></tr><tr><th>Gasto cardiaco</th><td>Disponible en el X12</td></tr><tr><th>CO₂</th><td>EDAN G2 sidestream</td></tr></table></div><div class="g"><h4>Algoritmos del fabricante</h4><table><tr><th>ECG</th><td>Colocación personalizable de 6 derivaciones · detección automática del tipo de cable</td></tr><tr><th>Arritmias</th><td>Algoritmo iSEAP, con autodetección de 33 tipos</td></tr><tr><th>Interpretación</th><td>Algoritmo SEMIP con 208 tipos de resultado de ECG, por edad y género</td></tr><tr><th>Presión no invasiva</th><td>Algoritmo iCUFS con deflación inteligente y doble filtro de polvo</td></tr><tr><th>SpO2</th><td>Algoritmo iMAT, resistente al movimiento y a la baja perfusión, con índice de perfusión de 0 a 10</td></tr><tr><th>Medición simultánea</th><td>SpO2 y presión no invasiva en la misma extremidad</td></tr><tr><th>CO₂ (opcional)</th><td>EDAN G2 sidestream, con algoritmo iCARB y muestreo bajo, hasta 50 mL/min</td></tr></table></div><div class="g"><h4>Almacenamiento y conectividad</h4><table><tr><th>Mediciones de presión no invasiva</th><td>1200</td></tr><tr><th>Tendencias</th><td>240 horas</td></tr><tr><th>Alarmas</th><td>200</td></tr><tr><th>Ondas</th><td>48 horas</td></tr><tr><th>WiFi</th><td>Incorporado</td></tr><tr><th>Conexión a central</th><td>MFM-CMS</td></tr><tr><th>Almacenamiento externo</th><td>Sí, con 8 horas de registro</td></tr><tr><th>Impresora</th><td>Por Ethernet</td></tr><tr><th>Otras salidas</th><td>Llamada a enfermera, salida VGA y sincronización aprobada para desfibrilación</td></tr><tr><th>Otras funciones</th><td>Lector de código de barras, luces de alarma duales, modo privado y modo nocturno</td></tr></table></div></div>
-  <div class="incluye"><b>Se usa en</b><ul><li>Cuidados intensivos</li><li>Emergencia</li></ul></div>
+  <div class="grupos"><div class="g"><h4>Identificación</h4><table><tr><th>Marca</th><td>Edan</td></tr><tr><th>Modelo</th><td>X12</td></tr><tr><th>Origen</th><td>China</td></tr><tr><th>Código</th><td>D-18</td></tr></table></div><div class="g"><h4>Pantalla y uso previsto</h4><table><tr><th>Pantalla</th><td>Táctil de 12,1 pulgadas, de diseño ultradelgado</td></tr><tr><th>Pacientes</th><td>De neonato a adulto</td></tr><tr><th>Áreas</th><td>Emergencia, hospitalización, rehabilitación, unidades cardiacas y traslado interno</td></tr><tr><th>Ventilación</th><td>Diseño sin ventilador</td></tr></table></div><div class="g"><h4>Parámetros estándar</h4><table><tr><th>ECG</th><td>3 y 5 derivaciones</td></tr><tr><th>Respiración</th><td>Incluida</td></tr><tr><th>SpO2</th><td>Módulo EDAN</td></tr><tr><th>Presión no invasiva</th><td>Módulo EDAN</td></tr><tr><th>Temperatura</th><td>2 canales</td></tr></table></div><div class="g"><h4>Parámetros opcionales</h4><table><tr><th>ECG</th><td>6 y 12 derivaciones</td></tr><tr><th>Presión invasiva</th><td>2 canales</td></tr><tr><th>Gasto cardiaco</th><td>Disponible en el X12</td></tr><tr><th>CO₂</th><td>EDAN G2 sidestream</td></tr></table></div><div class="g"><h4>Algoritmos del fabricante</h4><table><tr><th>ECG</th><td>Colocación personalizable de 6 derivaciones · detección automática del tipo de cable</td></tr><tr><th>Arritmias</th><td>Algoritmo iSEAP, con autodetección de 33 tipos</td></tr><tr><th>Interpretación</th><td>Algoritmo SEMIP con 208 tipos de resultado de ECG, por edad y género</td></tr><tr><th>Presión no invasiva</th><td>Algoritmo iCUFS con deflación inteligente y doble filtro de polvo</td></tr><tr><th>SpO2</th><td>Algoritmo iMAT, resistente al movimiento y a la baja perfusión, con índice de perfusión de 0 a 10</td></tr><tr><th>Medición simultánea</th><td>SpO2 y presión no invasiva en la misma extremidad</td></tr><tr><th>CO₂ (opcional)</th><td>EDAN G2 sidestream, con algoritmo iCARB y muestreo bajo, hasta 50 mL/min</td></tr></table></div><div class="g"><h4>Almacenamiento y conectividad</h4><table><tr><th>Mediciones de presión no invasiva</th><td>1200</td></tr><tr><th>Tendencias</th><td>240 horas</td></tr><tr><th>Alarmas</th><td>200</td></tr><tr><th>Ondas</th><td>48 horas</td></tr><tr><th>WiFi</th><td>Incorporado</td></tr><tr><th>Conexión a central</th><td>MFM-CMS</td></tr><tr><th>Almacenamiento externo</th><td>Sí, con 8 horas de registro</td></tr><tr><th>Impresora</th><td>Por Ethernet</td></tr><tr><th>Otras salidas</th><td>Llamada a enfermera, salida VGA y sincronización aprobada para desfibrilación</td></tr><tr><th>Otras funciones</th><td>Lector de código de barras, luces de alarma duales, modo privado y modo nocturno</td></tr></table></div><div class="incluye"><b>Se usa en</b><ul><li>Cuidados intensivos</li><li>Emergencia</li></ul></div></div>
   <footer>
     <div><b>Sinergia Biomédica</b> · Servicios Integrales Sinergia S.A.C. · RUC 20615862682<br>Pueblo Libre, Lima — Perú · logistica@sinergiabiomedica.pe · <a href="https://wa.me/51908704131?text=Hola%2C%20vi%20la%20ficha%20t%C3%A9cnica%20del%20Monitor%20multipar%C3%A1metro%20de%2012%22%20de%207%20par%C3%A1metros%20Edan%20X12%20en%20su%20p%C3%A1gina%20y%20quisiera%20cotizarlo." target="_blank" rel="noopener" style="white-space:nowrap">+51 908 704 131</a></div>
     <div style="text-align:right">sinergiabiomedica.pe<br>Precio y disponibilidad: consultar</div>

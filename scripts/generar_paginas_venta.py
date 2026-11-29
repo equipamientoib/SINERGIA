@@ -1338,7 +1338,7 @@ def ficha_a4_venta(p, cfg, base, fijas, locales):
      cuando en la primera el texto empieza a 13,9 mm. El relleno de un
      bloque no se repite cuando el bloque se parte de página; el margen
      de @page sí. */
-  @page{{size:A4;margin:14mm 14mm 12mm}}
+  @page{{size:A4;margin:13mm 14mm 10mm}}
   *{{box-sizing:border-box;margin:0;padding:0}}
   body{{font-family:'Titillium Web',system-ui,sans-serif;color:#17191D;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
   .hoja{{margin:0;background:#fff;display:flex;flex-direction:column}}
@@ -1366,18 +1366,37 @@ def ficha_a4_venta(p, cfg, base, fijas, locales):
   h1{{font-family:'Chakra Petch',sans-serif;font-size:17pt;line-height:1.15}}
   .marca{{color:#6E727A;font-size:10pt;margin-top:1mm}}
   .resumen{{font-size:9.5pt;line-height:1.5;margin-top:3mm}}
-  .grupos{{columns:2;column-gap:7mm;margin-top:6mm}}
-  .g{{break-inside:avoid;margin-bottom:4.5mm}}
+  /* Espaciado apretado a propósito. Con 6 mm arriba y 4,5 mm entre bloques, una
+     ficha larga se pasaba por dos centímetros y arrastraba una tercera hoja con
+     el recuadro de «Se usa en» y nada más. Un milímetro menos por bloque, sobre
+     nueve o diez bloques, es una hoja menos. */
+  .grupos{{columns:2;column-gap:7mm;margin-top:4mm}}
+  .g{{break-inside:avoid;margin-bottom:2.8mm}}
   h4{{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#fff;background:#17191D;padding:1.6mm 2.5mm;border-radius:1.5mm 1.5mm 0 0}}
   table{{width:100%;border-collapse:collapse;font-size:8.6pt}}
-  th,td{{padding:1.5mm 2.5mm;border-bottom:1px solid #ebe8e1;vertical-align:top;text-align:left}}
+  /* 1,3 mm en vez de 1,5. Sobre una ficha de cincuenta filas son doce
+     milímetros, que es justo lo que hacía falta para que el pie entrara en la
+     última hoja en vez de arrastrar una nueva. */
+  th,td{{padding:1.3mm 2.5mm;border-bottom:1px solid #ebe8e1;vertical-align:top;text-align:left}}
   th{{font-weight:400;color:#6E727A}}td{{font-weight:600}}
   .g:first-child th{{width:44%}}
   tr:nth-child(even) th,tr:nth-child(even) td{{background:#FBFAF6}}
-  .incluye{{margin-top:2mm;border:1px solid #e3e0d8;border-radius:2mm;padding:3mm 4mm;font-size:9pt}}
+  /* El recuadro entero pasa a la hoja siguiente antes que partirse. Sin esto,
+     el título «Se usa en» se quedaba al pie de una hoja y la lista caía en la
+     siguiente, que salía casi vacía: una hoja de más por dos renglones. */
+  /* El recuadro va DENTRO del flujo de dos columnas, como un bloque más: así
+     se acomoda en la columna que tenga sitio en vez de ocupar todo el ancho al
+     final y empujar el pie a una hoja nueva. */
+  .incluye{{break-inside:avoid;page-break-inside:avoid;border:1px solid #e3e0d8;border-radius:2mm;padding:2.2mm 3.5mm;font-size:9pt;margin-bottom:2.8mm}}
   .incluye b{{font-family:'Chakra Petch',sans-serif;font-size:9pt;letter-spacing:1px;text-transform:uppercase;color:#9A7F4E}}
-  .incluye ul{{columns:2;margin-top:1.5mm;padding-left:4mm}}
-  footer{{margin-top:auto;padding-top:5mm;border-top:1px solid #e3e0d8;display:flex;justify-content:space-between;gap:6mm;font-size:8pt;color:#6E727A}}
+  .incluye ul{{margin-top:1.5mm;padding-left:4mm}}
+  /* En pantalla el pie se va al fondo de la hoja, que es como se ve bien.
+     Al imprimir NO: con margin-top:auto el pie se empujaba al fondo del
+     contenedor entero —que mide todas las páginas— y se llevaba una hoja
+     nueva para él solo. El Aria 150 salía en tres páginas y la tercera era
+     el pie y nada más. Al imprimir, el pie va detrás del contenido. */
+  footer{{margin-top:3mm;padding-top:3.5mm;border-top:1px solid #e3e0d8;display:flex;justify-content:space-between;gap:6mm;font-size:8pt;color:#6E727A}}
+  @media screen{{footer{{margin-top:auto}}}}
   footer b{{color:#17191D}}
   .gen{{color:#8A8E96}}
   .boton{{position:fixed;right:20px;bottom:20px;font-family:'Chakra Petch',sans-serif;font-weight:600;background:#17191D;color:#fff;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}}
@@ -1394,8 +1413,7 @@ def ficha_a4_venta(p, cfg, base, fijas, locales):
       <p class="resumen">{e((fch.get('resumen') if fch else '') or p.get('resumen') or '')}</p>
     </div>
   </div>
-  <div class="grupos">{grupos}</div>
-  {f'<div class="incluye"><b>Se usa en</b><ul>{areas}</ul></div>' if areas else ''}
+  <div class="grupos">{grupos}{f'<div class="incluye"><b>Se usa en</b><ul>{areas}</ul></div>' if areas else ''}</div>
   <footer>
     <div><b>Sinergia Biomédica</b> · Servicios Integrales Sinergia S.A.C. · RUC 20615862682<br>Pueblo Libre, Lima — Perú · {e(cfg['email'])} · <a href="{wa_hoja}" target="_blank" rel="noopener" style="white-space:nowrap">{e(cfg['telefono'])}</a></div>
     <div style="text-align:right">sinergiabiomedica.pe<br>Precio y disponibilidad: consultar</div>
