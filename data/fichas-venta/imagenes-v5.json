@@ -2,19 +2,237 @@
   "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
   "id": "imagenes-v5",
   "titulo": "Ecógrafo rodable Samsung V5",
-  "resumen": "Ecógrafo de carro de gama alta para imagen general, salud de la mujer, cardiovascular y musculoesquelético, con monitor de hasta 23,8 pulgadas y pantalla táctil de 14 pulgadas.",
-  "fuente": "catálogo oficial del fabricante Samsung Medison «V5 ultrasound system product catalog» y ficha del producto en samsunghealthcare.com",
+  "resumen": "Ecógrafo de carro con monitor LCD de 20,5 pulgadas con retroiluminación LED, pantalla táctil de 14 pulgadas, disco de estado sólido de 512 GB, profundidad de 2 a 55 cm y funciones asistidas por inteligencia artificial.",
+  "fuente": "hoja de especificaciones técnicas oficial del fabricante «V5 Technical Specifications» (1-V5-102rev01, v1.07) y «V5 Transducer Guide» (1-V5-100rev01), de Samsung / Boston Imaging, más el expediente 510(k) K250999 de la FDA",
   "secciones": [
     {
-      "titulo": "Pantallas",
+      "titulo": "Medidas, peso y alimentación",
+      "filas": [
+        [
+          "Altura",
+          "54 a 67 pulgadas (1372 a 1702 mm)"
+        ],
+        [
+          "Ancho",
+          "22 pulgadas (559 mm)"
+        ],
+        [
+          "Profundidad",
+          "29 pulgadas (737 mm)"
+        ],
+        [
+          "Peso",
+          "126 libras (57 kg aproximadamente)"
+        ],
+        [
+          "Regulación de altura del panel",
+          "7 pulgadas (178 mm)"
+        ],
+        [
+          "Alimentación",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Consumo",
+          "700 VA como máximo, con periféricos"
+        ],
+        [
+          "Ruido",
+          "52 dB"
+        ]
+      ]
+    },
+    {
+      "titulo": "Pantallas y ergonomía",
       "filas": [
         [
           "Monitor",
-          "21,5 pulgadas de serie; 23,8 pulgadas como opción"
+          "LCD de 20,5 pulgadas con retroiluminación LED"
+        ],
+        [
+          "Inclinación del monitor",
+          "−90° a +10°"
+        ],
+        [
+          "Rotación del monitor",
+          "−360° a +360°"
         ],
         [
           "Pantalla táctil",
-          "14 pulgadas"
+          "14 pulgadas, de posición fija"
+        ],
+        [
+          "Teclado",
+          "Digital en pantalla y teclado físico externo"
+        ],
+        [
+          "Panel de control",
+          "Teclas agrupadas por función con retroiluminación interactiva, de altura regulable, con guía de cables integrada"
+        ]
+      ]
+    },
+    {
+      "titulo": "Almacenamiento y conexiones",
+      "filas": [
+        [
+          "Disco",
+          "SSD de 512 GB integrado; 1 TB opcional"
+        ],
+        [
+          "Salidas de video",
+          "2 puertos HDMI"
+        ],
+        [
+          "Red",
+          "1 puerto Ethernet Gigabit 1000BASE-T"
+        ],
+        [
+          "USB",
+          "5 puertos USB 3.0"
+        ],
+        [
+          "Puertos de sonda",
+          "3 activos"
+        ],
+        [
+          "DICOM",
+          "3.0, con verificación (SCU y SCP), lista de trabajo, consulta y recuperación, almacenamiento de imagen (SCU y SCP), reporte estructurado, MPPS, captura secundaria e impresión"
+        ]
+      ]
+    },
+    {
+      "titulo": "Seguridad informática",
+      "filas": [
+        [
+          "Sistema operativo",
+          "Windows 10"
+        ],
+        [
+          "Control de acceso",
+          "Gestión de usuarios y registros de auditoría"
+        ],
+        [
+          "Antivirus",
+          "Windows Defender"
+        ],
+        [
+          "Transmisión",
+          "EMR y DICOM cifrados (DICOM TLS)"
+        ],
+        [
+          "Datos del paciente",
+          "Borrado seguro de datos personales"
+        ],
+        [
+          "Cifrado del disco",
+          "BitLocker"
+        ]
+      ]
+    },
+    {
+      "titulo": "Imagen",
+      "filas": [
+        [
+          "Rango de profundidad",
+          "2 a 55 cm, según la sonda y el preajuste"
+        ],
+        [
+          "Modos de serie",
+          "2D, M, M anatómico, M color, Doppler color, Doppler de potencia, Doppler pulsado, armónica y S-Harmonic, S-Flow, ShadowHDR, QuickScan, ClearVision con ganancia automática de color, MultiVision y presentación simple, dual y cuádruple"
+        ],
+        [
+          "Herramientas de serie",
+          "BiometryAssist, EzExam, EzExam+, EzCompare, EzPrep, EzTrainer, plano de ángulo libre, medición de suelo pélvico y posprocesamiento de imagen y mediciones"
+        ],
+        [
+          "Modos y funciones opcionales",
+          "CW, ElastoScan+, E-Strain, MV-Flow, LumiFlow, Panoramic+, AutoEF, CEUS+, ADVR, ArterialAnalysis, Auto IMT+, HeartAssist Adult, HQ-Vision, NeedleMate+, NerveTrack, S-Detect para tiroides, StressEcho, Strain+, SonoSync, S-hub, Uterine Assist, IOTA-ADNEX y paquete de medición cardiaca"
+        ],
+        [
+          "Modos según la FDA",
+          "2D, Doppler color, Doppler de potencia, M, PW, CW, TDI, TDW, ElastoScan, modos combinados, multiimagen (dual y cuádruple), 3D/4D y MV-Flow"
+        ]
+      ]
+    },
+    {
+      "titulo": "Batería opcional",
+      "filas": [
+        [
+          "En espera",
+          "Cerca de 84 horas"
+        ],
+        [
+          "Tiempo de barrido",
+          "60 minutos como mínimo, 80 minutos en promedio"
+        ],
+        [
+          "Salida de reposo",
+          "23 segundos como máximo"
+        ]
+      ]
+    },
+    {
+      "titulo": "Transductores (banda y campo de visión)",
+      "filas": [
+        [
+          "Convexo CA1-7SD",
+          "1 a 7 MHz · 66° · abdomen, ginecología, musculoesquelético, obstetricia, pediatría y vascular"
+        ],
+        [
+          "Convexo CA2-8AD",
+          "3 a 10 MHz · 58° · abdomen, ginecología, musculoesquelético, obstetricia, pediatría y vascular"
+        ],
+        [
+          "Convexo CA4-10M",
+          "3 a 12 MHz · 91° · abdomen, pediatría y vascular"
+        ],
+        [
+          "Lineal LA2-9S",
+          "2 a 12 MHz · 44 mm · abdomen, pediatría, musculoesquelético, vascular y partes pequeñas"
+        ],
+        [
+          "Lineal LA3-14AD",
+          "3 a 14 MHz · 50 mm"
+        ],
+        [
+          "Lineal L3-22",
+          "3 a 22 MHz · 25,5 mm · musculoesquelético, pediatría, vascular, partes pequeñas, intraoperatorio y dermatología"
+        ],
+        [
+          "Lineal LA3-22AI",
+          "3 a 22 MHz · 25,5 mm"
+        ],
+        [
+          "Sectorial PA1-5AE",
+          "1 a 5 MHz · 90° · abdomen, cardiología, Doppler transcraneal, tórax, vascular y pediatría"
+        ],
+        [
+          "Sectorial PA3-9B",
+          "3 a 9 MHz · 90° · cardiología (uso veterinario)"
+        ],
+        [
+          "Endocavitario EA2-11ARE / AVE",
+          "2 a 11 MHz · 150° a 180° · ginecología, obstetricia y urología"
+        ],
+        [
+          "Endocavitario miniER7",
+          "2 a 12 MHz · 180° · cabezal 63 % más pequeño que el EA2-11AR"
+        ],
+        [
+          "Transesofágico MMPT3-7",
+          "3 a 7 MHz · 90° · cardiología"
+        ],
+        [
+          "Transesofágico TA2-9",
+          "2 a 9 MHz · 90° · cardiología"
+        ],
+        [
+          "Lápiz DP2B",
+          "2 MHz · Doppler continuo, cardiología y vascular"
+        ],
+        [
+          "Tecnología S-Vue",
+          "Cristal único, banda más ancha, mejor penetración y resolución"
         ]
       ]
     },
@@ -22,24 +240,48 @@
       "titulo": "Aplicaciones",
       "filas": [
         [
-          "Áreas",
-          "Imagen general, salud de la mujer, cardiovascular y musculoesquelético"
+          "Del fabricante",
+          "Abdomen, mama, cardiología, ginecología, musculoesquelético, neonatal, obstetricia, pediatría, partes pequeñas, Doppler transcraneal, urología y vascular"
         ],
         [
-          "Fertilidad",
-          "El fabricante publica un catálogo específico para fertilización in vitro: seguimiento de la actividad ovárica y del endometrio"
+          "Según la FDA (K250999)",
+          "Fetal y obstetricia, abdomen, ginecología, intraoperatorio, pediatría, órganos pequeños, cefálica neonatal, cefálica en adultos, transrectal, transvaginal, musculoesquelético convencional y superficial, urología, cardiología adulta y pediátrica, tórax, transesofágico cardiaco, vaso periférico y dermatología"
         ],
         [
-          "Herramientas de diagnóstico",
-          "Funciones asistidas por inteligencia artificial, según el catálogo del fabricante"
+          "Clase de riesgo (FDA)",
+          "Clase II, códigos IYN, IYO, ITX, LLZ y QIH; 21 CFR 892.1550, 892.1560, 892.1570 y 892.2050"
+        ]
+      ]
+    },
+    {
+      "titulo": "Accesorios y periféricos opcionales",
+      "filas": [
+        [
+          "Accesorios",
+          "Portasonda endocavitaria, calentador de gel, almacenamiento lateral, canastilla y ganchos de goma para cables"
+        ],
+        [
+          "Periféricos",
+          "Pedal de 3 pulsadores e impresora en blanco y negro o a color con bandeja montada"
         ]
       ]
     }
   ],
+  "incluye": [
+    "Abdomen y partes pequeñas",
+    "Obstetricia y ginecología",
+    "Mama y tiroides",
+    "Cardiología adulta",
+    "Vascular y musculoesquelético",
+    "Urología",
+    "Neonatal y pediatría",
+    "Dermatología"
+  ],
   "revisar": [
-    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este equipo: su catálogo es de prestaciones y transductores. Faltan los datos duros —canales, rango de frecuencias, profundidad, medidas, peso y consumo—. Para una licitación hay que pedirlos al fabricante o al asesor de A. Jaime Rojas.",
-    "De los tres Samsung que vendemos, este es del que menos publica el fabricante. Hace falta su hoja de especificaciones para poder presentarlo en una licitación.",
-    "Confirmar con el proveedor si el monitor que se entrega es el de 21,5 o el de 23,8 pulgadas, porque uno es opcional.",
-    "Los transductores se cotizan aparte."
+    "El fabricante advierte en la hoja que es un resumen general de las funciones disponibles y que el producto final varía según la configuración y las opciones que se elijan.",
+    "La hoja oficial da monitor de 20,5 pulgadas; el catálogo europeo y algunos distribuidores publican 21,5 pulgadas de serie con 23,8 opcional. Es la misma plataforma en configuraciones distintas: confirmar con el proveedor qué monitor entra en el precio.",
+    "Buena parte de lo que luce el equipo es opcional y se cobra aparte: CW, ElastoScan+, MV-Flow, LumiFlow, Panoramic+, AutoEF, CEUS+, S-Detect, StressEcho, NerveTrack, SonoSync, la batería, el módulo WiFi y el puerto de sonda lápiz.",
+    "Los transductores se cotizan aparte y definen las aplicaciones. El PA3-9B es de uso veterinario.",
+    "El disco de 1 TB es opcional; el de serie es de 512 GB."
   ]
 }

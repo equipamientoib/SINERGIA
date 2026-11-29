@@ -2,116 +2,372 @@
   "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
   "id": "sonoscape-096501",
   "titulo": "Ecógrafo Doppler color rodable SonoScape P20",
-  "resumen": "Ecógrafo Doppler color de carro con plataforma de amplio rango de frecuencia, imagen compuesta espacial, elastografía y aplicaciones 4D para obstetricia y ginecología.",
-  "fuente": "catálogo oficial del fabricante SonoScape «P20 — Valor y Significado» (U-P2020190617), versión en español",
+  "resumen": "Ecógrafo Doppler color de carro con monitor LED de 21,5 pulgadas, pantalla táctil de 1920 × 1080, cuatro puertos de sonda activos, profundidad de hasta 40 cm, elastografía, contraste y 3D/4D.",
+  "fuente": "hoja de especificaciones técnicas oficial del fabricante SonoScape, documento 901-04620-A01, 12 páginas, complementada con el catálogo «P20 — Valor y Significado» en español",
   "secciones": [
     {
-      "titulo": "Tecnologías de imagen",
+      "titulo": "Medidas, peso y alimentación",
       "filas": [
         [
-          "Plataforma",
-          "De amplio rango de frecuencia, con sondas avanzadas, para mayor resolución en profundidad"
+          "Ancho",
+          "751 mm aproximadamente"
         ],
         [
-          "Imagen compuesta espacial",
-          "Varias líneas de visión: mejor contraste, menos manchas y mejor detección de bordes"
+          "Profundidad",
+          "518 mm aproximadamente"
         ],
         [
-          "µ-Scan+",
-          "Reduce el ruido, mejora la intensidad de la señal y la visualización"
+          "Altura",
+          "1110 a 1680 mm"
         ],
         [
-          "Color dinámico",
-          "Captura más clara del flujo y visualización de venas pequeñas a baja velocidad"
+          "Peso",
+          "86 kg aproximadamente"
         ],
         [
-          "Color panorámico en tiempo real",
-          "Flujo de color y panorama a la vez, en una vena o arteria completa"
+          "Alimentación",
+          "100 a 240 V~, 2,7 a 1,1 A, 50/60 Hz"
+        ],
+        [
+          "Consumo máximo",
+          "270 VA"
+        ],
+        [
+          "Batería (opcional)",
+          "Cerca de 1,5 horas de trabajo continuo en modo B"
+        ],
+        [
+          "Ruido del sistema",
+          "Menor o igual a 44 dB"
+        ],
+        [
+          "Ruedas",
+          "4 de 5 pulgadas, cada una con freno independiente"
         ]
       ]
     },
     {
-      "titulo": "Aplicaciones clínicas",
+      "titulo": "Pantallas y panel de control",
       "filas": [
         [
-          "C-xlasto",
-          "Elastografía cuantitativa, compatible con varias sondas"
+          "Monitor",
+          "LED de 1920 × 1080, ángulo de visión 178° horizontal y 178° vertical"
         ],
         [
-          "Imagen C-xlasto para ginecología",
-          "Análisis de la rigidez del tejido, para detección y visualización de tumores"
+          "Giro y altura del monitor",
+          "±45° de giro, −25° a 90° de inclinación, 0 a 100 mm de altura"
         ],
         [
-          "S-Live",
-          "Visualización 3D en tiempo real de características anatómicas sutiles"
+          "Pantalla táctil",
+          "LCD de 1920 × 1080, ángulo de visión 80°, con distribución de parámetros configurable"
         ],
         [
-          "S-Depth",
-          "Codificación de color que muestra la relación de cercanía y lejanía desde el transductor"
+          "Panel de control",
+          "Retroiluminado, teclado extraíble, TGC de 8 niveles por deslizadores, sensibilidad del trackball ajustable"
         ],
         [
-          "Suelo pélvico 4D",
-          "Ecografía transperineal para evaluar el impacto del parto vaginal"
+          "Regulación de altura del panel",
+          "0 a 230 mm"
         ],
         [
-          "Modo M anatómico",
-          "Movimiento del miocardio en distintas fases, con líneas de muestra libres"
-        ],
-        [
-          "Doppler tisular",
-          "Velocidades e información clínica de la función del miocardio"
-        ],
-        [
-          "Diagnóstico 4D",
-          "Con rendimiento destacado en obstetricia y ginecología"
+          "Parlante",
+          "Hi-Fi"
         ]
       ]
     },
     {
-      "titulo": "Automatización",
+      "titulo": "Puertos de sonda y conexiones",
       "filas": [
         [
-          "Auto EF",
-          "Reconoce la íntima miocárdica y calcula la fracción de eyección"
+          "Puertos de sonda",
+          "5 en total: 4 activos e intercambiables y 1 inactivo"
         ],
         [
-          "Auto IMT",
-          "Mide el grosor íntima-media de los vasos"
+          "Puerto de sonda lápiz",
+          "Sí"
         ],
         [
-          "Auto NT",
-          "Calcula el grosor de la translucencia nucal"
+          "Portasondas y portagel",
+          "4 portasondas y 2 portagel, con guía de cables"
         ],
         [
-          "Auto Face",
-          "Elimina los tejidos que cubren la cara del feto"
+          "Salidas de video",
+          "7: HDMI, DVI, VGA, RGB, 2 VIDEO OUT y S-VIDEO OUT"
         ],
         [
-          "AVC Follicle",
-          "Mide el volumen de hasta 20 folículos a la vez"
+          "Puertos USB",
+          "2 USB 3.0, 4 USB 2.0 y 1 de servicio técnico"
         ],
         [
-          "Auto Color",
-          "Ajusta la posición y el ángulo de la región de interés"
+          "Otras conexiones",
+          "Entrada y salida de audio, entrada de video, 1 entrada de señal fisiológica, 1 pedal, 1 Ethernet y 2 de impresión de video"
+        ],
+        [
+          "Red",
+          "Cableada e inalámbrica, con las mismas funciones"
+        ],
+        [
+          "DICOM 3.0",
+          "Almacenamiento, compromiso de almacenamiento, reporte estructurado (ginecología, obstetricia, cardiología y vascular), lista de trabajo, MPPS, impresión y consulta/recuperación"
         ]
       ]
     },
     {
-      "titulo": "Calidad del fabricante",
+      "titulo": "Imagen general",
       "filas": [
+        [
+          "Cuadros por segundo",
+          "Mayor o igual a 1493 fps"
+        ],
+        [
+          "Escala de grises",
+          "256 niveles"
+        ],
+        [
+          "Encendido del sistema",
+          "Cerca de 60 segundos"
+        ],
+        [
+          "Canales",
+          "128 físicos"
+        ],
+        [
+          "Modos de imagen",
+          "B, THI/PHI, M, M anatómico, M color, CFM, PDI/DPDI, PW, CW, TDI, TDI+PW, TDI+M y 3D/4D"
+        ]
+      ]
+    },
+    {
+      "titulo": "Modo B",
+      "filas": [
+        [
+          "Profundidad de barrido",
+          "Hasta 40 cm, según la sonda"
+        ],
+        [
+          "Ganancia",
+          "1 a 255"
+        ],
+        [
+          "Frecuencia",
+          "5 bandas en onda fundamental y 5 en armónica"
+        ],
+        [
+          "Rango dinámico",
+          "20 a 280"
+        ],
+        [
+          "Focos",
+          "12, con amplitud de foco ajustable"
+        ],
+        [
+          "µ-Scan",
+          "Apagado y 1 a 8, 9 niveles"
+        ],
+        [
+          "Imagen compuesta",
+          "Apagado, 1 y 2"
+        ],
+        [
+          "Mapa de grises",
+          "15 opciones"
+        ],
+        [
+          "Croma",
+          "13 tipos"
+        ],
+        [
+          "Fusión adaptativa de imagen",
+          "16 tipos"
+        ],
+        [
+          "Densidad de línea",
+          "Alta, media y baja"
+        ],
+        [
+          "Velocidad acústica del tejido",
+          "1400 a 1700"
+        ],
+        [
+          "TGC",
+          "8 niveles por deslizadores; LGC de 2 bandas"
+        ],
+        [
+          "Potencia",
+          "1 a 100 %"
+        ]
+      ]
+    },
+    {
+      "titulo": "Doppler",
+      "filas": [
+        [
+          "CFM: cuadros por segundo",
+          "Mayor o igual a 160 fps"
+        ],
+        [
+          "CFM: PRF",
+          "0,5 a 8 kHz"
+        ],
+        [
+          "CFM: filtro de pared",
+          "25 a 750"
+        ],
+        [
+          "CFM: dirección de la ROI",
+          "5 niveles en sondas lineales"
+        ],
+        [
+          "PW: volumen de muestra",
+          "0,7 a 21 mm"
+        ],
+        [
+          "PW: PRF",
+          "1 a 16 kHz, con HPRF"
+        ],
+        [
+          "PW: corrección de ángulo",
+          "0 a 72°, con rápidos de 0°, 60° y −60°"
+        ],
+        [
+          "PW: ángulo de dirección",
+          "0, ±16 y ±20"
+        ],
+        [
+          "CW: PRF",
+          "1 a 48 kHz"
+        ],
+        [
+          "Trazado automático",
+          "En tiempo real y en imagen congelada"
+        ]
+      ]
+    },
+    {
+      "titulo": "Aplicaciones y funciones",
+      "filas": [
+        [
+          "Aplicaciones",
+          "Abdomen, vascular, cardiología, obstetricia y ginecología, urología, musculoesquelético, ecografía intervencionista, partes pequeñas, anestesiología, pediatría, ortopedia y cefálica"
+        ],
+        [
+          "Funciones de serie",
+          "5 bandas de frecuencia en modo B, µ-Scan, imagen compuesta, LGC, índice de característica tisular, rotación de imagen, HPRF, Dual Live, Simult, trazado automático, Auto IMT, Auto NT, Auto EF, Scr-Zoom, guía de biopsia, S-Guide, índice de Tei, DICOM y WiFi"
+        ],
+        [
+          "Funciones opcionales",
+          "ECG, batería interna, DVD interno, teclado extendido, quinto puerto activo, CW, M color, M anatómico, TDI, trapezoidal, panorámico 2D y color, Vis-Needle, 3D libre, 3D/4D, Auto Face, S-Live, S-Live Silhouette, S-Depth, Multi-Slice, AVC Follicle, C-xlasto, imagen con contraste con TIC y eco de estrés"
+        ],
+        [
+          "Elastografía C-xlasto",
+          "Sondas lineal, convexa y endocavitaria; mapa de deformación 0 a 7, vista simple y dual, relación de deformación"
+        ],
+        [
+          "Panorámico",
+          "Longitud máxima de barrido 1 m, rotación 0 a 360°, zoom 2×"
+        ],
+        [
+          "Zoom",
+          "0,8 a 10,0 veces, más Scr-Zoom de pantalla completa"
+        ],
+        [
+          "Marcas corporales",
+          "122 seleccionables, clasificadas por tipo de examen"
+        ],
+        [
+          "Idiomas",
+          "Programa y teclado en español, inglés, chino simplificado, ruso, francés, italiano, alemán, noruego y portugués"
+        ]
+      ]
+    },
+    {
+      "titulo": "Sondas que admite (frecuencia)",
+      "filas": [
+        [
+          "Convexas",
+          "3C-A de 1,0 a 7,0 MHz · C1-6 de 1,0 a 8,0 MHz · C613 de 4,0 a 13,0 MHz"
+        ],
+        [
+          "Endocavitarias",
+          "6V1, 6V3 y 6V7 de 3,0 a 15,0 MHz · 6V3A de 3,0 a 15,0 MHz · BCL10-5 de 4,0 a 16,0 MHz"
+        ],
+        [
+          "Lineales",
+          "L741, L752 y L742 de 4,0 a 16,0 MHz · 12L-A y 12L-B de 3,0 a 17,0 MHz"
+        ],
+        [
+          "Sectoriales",
+          "3P-A y S1-5 de 1,0 a 7,0 MHz · 7P-B de 2,0 a 9,0 MHz · MPTEE transesofágica de 4,0 a 13,0 MHz"
+        ],
+        [
+          "Volumétricas",
+          "VC6-2 de 2,0 a 7,0 MHz · VE9-5 de 2,0 a 13,0 MHz"
+        ],
+        [
+          "Intraoperatorias",
+          "6CI-A y 6CT-A de 3,0 a 15,0 MHz · 12LI-A y 12LT-A de 4,0 a 16,0 MHz · 10I2 de 4,0 a 16,0 MHz"
+        ]
+      ]
+    },
+    {
+      "titulo": "Condiciones de uso y normas",
+      "filas": [
+        [
+          "Temperatura de trabajo",
+          "0 a 40 °C"
+        ],
+        [
+          "Humedad relativa",
+          "30 a 85 %, sin condensación"
+        ],
+        [
+          "Presión atmosférica",
+          "700 a 1060 hPa"
+        ],
+        [
+          "Almacenamiento y transporte",
+          "−20 a 55 °C, 20 a 90 % de humedad"
+        ],
         [
           "Sistema de calidad",
-          "ISO 13485"
+          "ISO 9001 e ISO 13485"
+        ],
+        [
+          "Normas",
+          "CSA C22.2 N.° 601-1, EN/IEC 60601-1, 60601-1-2, 60601-1-6 y 60601-2-37, EN/IEC 62304 y EN/IEC 62366"
         ],
         [
           "Marcado",
-          "CE 0197"
+          "CE 0197, conforme a la directiva 93/42/CEE"
+        ]
+      ]
+    },
+    {
+      "titulo": "Accesorios y opcionales",
+      "filas": [
+        [
+          "Impresión",
+          "Inyección de tinta a color, video blanco y negro y video color; impresión por video, red, USB y Windows"
+        ],
+        [
+          "Opcionales",
+          "WiFi interno, pedal, lector de código de barras USB, unidad DVD R/W, batería interna, disco duro de 1 TB, cable de ECG y EDVS"
         ]
       ]
     }
   ],
+  "incluye": [
+    "Abdomen y partes pequeñas",
+    "Obstetricia y ginecología",
+    "Cardiología adulta y pediátrica",
+    "Vascular y musculoesquelético",
+    "Urología",
+    "Ecografía intervencionista y de quirófano"
+  ],
   "revisar": [
-    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este equipo: su catálogo es de prestaciones y transductores. Faltan los datos duros —canales, rango de frecuencias, profundidad, medidas, peso y consumo—. Para una licitación hay que pedirlos al fabricante o al asesor de A. Jaime Rojas.",
-    "Los transductores se cotizan aparte y definen las aplicaciones. Pedir al proveedor la lista de los disponibles para el P20 y precisar con el cliente cuáles necesita."
+    "Los datos salen de la hoja de especificaciones técnicas del fabricante, documento 901-04620-A01. SonoScape advierte ahí mismo que las especificaciones pueden cambiar sin aviso y que algunas funciones no están disponibles en todos los países.",
+    "Muchas funciones son opcionales y no entran en el precio base: ECG, batería, DVD, CW, M color, M anatómico, TDI, 3D/4D, C-xlasto, contraste, panorámico y el quinto puerto activo. Antes de cotizar hay que confirmar con el proveedor qué configuración viene.",
+    "Las sondas se cotizan aparte y definen las aplicaciones. Precisar con el cliente cuáles necesita.",
+    "El disco duro de 1 TB figura como accesorio, no como estándar."
   ]
 }

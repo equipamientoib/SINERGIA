@@ -2,33 +2,365 @@
   "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
   "id": "imagenes-hs40",
   "titulo": "Ecógrafo rodable Samsung HS40",
-  "resumen": "Ecógrafo de carro con motor de imagen CrystalLive, almacenamiento en disco de estado sólido y una línea completa de transductores para uso general, obstetricia y cardiología.",
-  "fuente": "catálogo oficial del fabricante Samsung Medison «HS40 Powered by CrystalLive» y ficha del producto en samsunghealthcare.com",
+  "resumen": "Ecógrafo de carro con motor de imagen CrystalLive, monitor LED de 21,5 pulgadas, pantalla táctil de 10,1 pulgadas, profundidad de hasta 38 cm, 3D/4D, elastografía y una línea completa de transductores.",
+  "fuente": "hoja de datos del fabricante Samsung Medison «HS40 Data Sheet V1.00 Rev02», mayo de 2017, complementada con el catálogo «HS40 Powered by CrystalLive» y la ficha del producto en samsunghealthcare.com",
   "secciones": [
     {
-      "titulo": "Motor y pantalla",
+      "titulo": "Medidas, peso y alimentación",
       "filas": [
         [
-          "Motor de imagen",
-          "CrystalLive"
+          "Altura",
+          "1354 a 1620 mm, con monitor"
         ],
         [
+          "Ancho",
+          "520 mm"
+        ],
+        [
+          "Profundidad",
+          "730 mm"
+        ],
+        [
+          "Peso",
+          "54 kg sin accesorios; cerca de 57 kg con la carga de trabajo"
+        ],
+        [
+          "Alimentación",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Consumo",
+          "620 VA como máximo, con periféricos"
+        ],
+        [
+          "Disipación de calor",
+          "2729,7 BTU/h"
+        ],
+        [
+          "Ruido del sistema",
+          "Menor de 40 dBA"
+        ],
+        [
+          "Circuito equipotencial",
+          "Incorporado"
+        ]
+      ]
+    },
+    {
+      "titulo": "Pantallas y panel de control",
+      "filas": [
+        [
           "Monitor",
-          "LCD de 21,5 pulgadas con retroiluminación LED"
+          "LED de 21,5 pulgadas, 1920 × 1080 (16:9), 16,7 millones de colores, con regulación de brillo"
+        ],
+        [
+          "Brazo del monitor",
+          "Articulado: giro ±160°, inclinación +25°/−70°, elevación 180 mm"
         ],
         [
           "Pantalla táctil",
-          "10,1 pulgadas"
+          "LED capacitiva de 10,1 pulgadas, 1280 × 800, con teclado alfanumérico virtual"
         ],
         [
-          "Almacenamiento",
-          "Disco de estado sólido (SSD)"
+          "Panel de control",
+          "Ergonómico, retroiluminado en tres estados, 4 teclas de usuario, trackball, 5 portasondas y regulación de altura de 180 mm"
+        ],
+        [
+          "Teclado alfanumérico físico",
+          "Opcional"
+        ]
+      ]
+    },
+    {
+      "titulo": "Computadora y almacenamiento",
+      "filas": [
+        [
+          "Procesador",
+          "AMD RX-425BB"
+        ],
+        [
+          "Memoria",
+          "8 GB"
+        ],
+        [
+          "Disco duro interno",
+          "0,5 TB"
+        ],
+        [
+          "Sistema operativo",
+          "Windows Embedded Standard 7"
+        ],
+        [
+          "Memoria cine",
+          "Hasta 45 000 cuadros"
+        ],
+        [
+          "Memoria de bucle",
+          "Hasta 14 000 líneas"
+        ]
+      ]
+    },
+    {
+      "titulo": "Puertos de sonda y conexiones",
+      "filas": [
+        [
+          "Puertos de sonda",
+          "3 o 4 activos, a elección; conector de sonda CW opcional"
+        ],
+        [
+          "Salidas de video",
+          "D-SUB (VGA), S-Video y HDMI"
+        ],
+        [
+          "USB",
+          "6 puertos USB 2.0"
+        ],
+        [
+          "Red",
+          "Ethernet 10/100/1000BASE-T"
+        ],
+        [
+          "Audio",
+          "Entrada y salida izquierda y derecha, y micrófono"
+        ],
+        [
+          "Pedal",
+          "USB 2.0, con protección IPX8"
+        ],
+        [
+          "ECG",
+          "Por USB, parte aplicada tipo CF (opcional)"
+        ],
+        [
+          "Periféricos",
+          "Unidad DVD multi, grabadora DVD, impresoras de video en blanco y negro y a color, e impresora USB"
+        ]
+      ]
+    },
+    {
+      "titulo": "Modo 2D",
+      "filas": [
+        [
+          "Profundidad",
+          "0 a 38 cm, según la sonda"
+        ],
+        [
+          "Rango dinámico",
+          "30 a 256"
+        ],
+        [
+          "Ganancia",
+          "0 a 100"
+        ],
+        [
+          "Enfoque en emisión",
+          "Hasta 8 puntos, 4 seleccionables a la vez"
+        ],
+        [
+          "Enfoque en recepción",
+          "Dinámico digital continuo"
+        ],
+        [
+          "Número de focos",
+          "1 a 4"
+        ],
+        [
+          "Armónica",
+          "3 a 5 pasos, según la sonda, con inversión de pulso"
+        ],
+        [
+          "Dirección del haz",
+          "0°, ±7° y ±12°"
+        ],
+        [
+          "Mapa de grises",
+          "12 opciones; croma apagado y 1 a 11"
+        ],
+        [
+          "Niveles de TGC",
+          "8"
+        ],
+        [
+          "Promedio de cuadros",
+          "0 a 9"
+        ],
+        [
+          "MultiVision",
+          "Apagado, bajo, medio y alto"
+        ],
+        [
+          "ClearVision",
+          "Apagado y 1 a 5"
+        ],
+        [
+          "Zoom",
+          "Lectura de 100 a 800 % y zoom de escritura"
+        ],
+        [
+          "Área de barrido",
+          "40 a 100 %"
+        ],
+        [
+          "Trapezoidal",
+          "Solo en sondas lineales"
+        ]
+      ]
+    },
+    {
+      "titulo": "Doppler",
+      "filas": [
+        [
+          "Color: PRF",
+          "0,1 a 19,5 kHz, según la sonda"
+        ],
+        [
+          "Color: dirección del haz",
+          "0°, ±15°, ±20° y ±30°"
+        ],
+        [
+          "Color: línea base",
+          "−8 a 8; balance 0 a 16; sensibilidad 0 a 5"
+        ],
+        [
+          "PW: PRF",
+          "1,0 a 22,5 kHz, según la sonda"
+        ],
+        [
+          "PW: volumen de muestra",
+          "0,5 a 25 mm"
+        ],
+        [
+          "PW: corrección de ángulo",
+          "−80° a 80°, con rápidos de 0°, 60° y −60°"
+        ],
+        [
+          "PW: velocidad de barrido",
+          "15 a 117 mm/s"
+        ],
+        [
+          "CW: frecuencia de muestreo",
+          "1,8 a 57 kHz, según la sonda"
+        ],
+        [
+          "CW: velocidad de barrido",
+          "18 a 142 mm/s"
+        ],
+        [
+          "Doppler de potencia: PRF",
+          "0,1 a 19,5 kHz, según la sonda"
+        ],
+        [
+          "Filtro de pared",
+          "4 niveles en todos los modos Doppler"
+        ]
+      ]
+    },
+    {
+      "titulo": "Modos de operación",
+      "filas": [
+        [
+          "Básicos",
+          "2D, M, M color, M anatómico, Doppler color, PW, CW (dirigido y estático), Doppler de potencia y S-Flow"
+        ],
+        [
+          "Tisulares",
+          "TDI y TDW"
+        ],
+        [
+          "Volumen",
+          "3D, 4D, 3D XI y XI STIC"
+        ],
+        [
+          "Elastografía",
+          "ElastoScan, con ganancia y contraste 0 a 100, mezcla alfa y 5 mapas de color"
+        ],
+        [
+          "Presentación",
+          "Simple, dual, cuádruple, combinado, simultáneo y zoom"
+        ],
+        [
+          "3D/4D",
+          "Color 3D, MSV, Oblique View, VOCAL y XI VOCAL, MagiCut, 5D NT, 5D Follicle y RealisticVue con 9 direcciones de luz"
+        ],
+        [
+          "Ángulo de volumen",
+          "10 a 90°, según la sonda"
+        ],
+        [
+          "XI STIC",
+          "Tiempo de barrido de 7 a 15 segundos"
+        ]
+      ]
+    },
+    {
+      "titulo": "Aplicaciones y preajustes",
+      "filas": [
+        [
+          "Aplicaciones",
+          "Abdomen, cardiología, ginecología, musculoesquelético, obstetricia, pediatría, partes pequeñas, urología y vascular"
+        ],
+        [
+          "Preajustes",
+          "31 de fábrica, entre ellos abdomen, eco adulto, aorta, arco aórtico, arterial, vejiga, mama, carótida, corazón fetal, cabeza neonatal, translucencia nucal, próstata, renal, columna, tiroides, testículo, Doppler transcraneal, útero, venoso y los tres trimestres"
+        ],
+        [
+          "Mediciones",
+          "Paquetes de abdomen, cardiología, vascular, ginecología, obstetricia, corazón fetal, urología, musculoesquelético, partes pequeñas y pediatría"
+        ],
+        [
+          "Idiomas",
+          "Español, inglés, alemán, francés, italiano, portugués y chino"
+        ]
+      ]
+    },
+    {
+      "titulo": "Transductores (banda y elementos)",
+      "filas": [
+        [
+          "Lineal LA3-16AD",
+          "3 a 16 MHz · 192 elementos · campo de visión 38,4 mm · guía de biopsia"
+        ],
+        [
+          "Convexo CA2-8AD",
+          "2 a 8 MHz · 192 elementos · 58° · radio 60,4 mm · guía de biopsia"
+        ],
+        [
+          "Convexo CF4-9",
+          "4 a 9 MHz · 128 elementos · 92° · radio 14 mm"
+        ],
+        [
+          "Endocavitario EVN4-9",
+          "4 a 9 MHz · 128 elementos · 148° · guía de biopsia"
+        ],
+        [
+          "Volumétrico VN4-8",
+          "4 a 8 MHz · 128 elementos · 77,2° · guía de biopsia"
+        ],
+        [
+          "Volumétrico V5-9",
+          "5 a 9 MHz · 192 elementos · 150,6° · guía de biopsia"
+        ],
+        [
+          "Sectorial PN2-4",
+          "2 a 4 MHz · 64 elementos · 90°"
+        ],
+        [
+          "Lápiz DP2B",
+          "2,0 MHz, cardiología"
+        ],
+        [
+          "Clase de seguridad",
+          "Todos los transductores son tipo BF"
         ]
       ]
     },
     {
       "titulo": "Tecnologías de imagen",
       "filas": [
+        [
+          "Motor de imagen",
+          "CrystalLive"
+        ],
         [
           "S-Harmonic",
           "Imagen armónica en toda la profundidad"
@@ -60,42 +392,40 @@
       ]
     },
     {
-      "titulo": "Transductores del catálogo",
+      "titulo": "Condiciones de uso",
       "filas": [
         [
-          "Convexos",
-          "CA4-10M, CA1-7AD, CA2-8AD, C2-8 y C2-5"
+          "Temperatura de trabajo",
+          "10 a 35 °C"
         ],
         [
-          "Lineales",
-          "LA3-16AD, LN5-12, L5-12/50, L4-7, LS6-15, LA2-9S, L3-22 y LA3-22AI"
+          "Humedad de trabajo",
+          "30 a 75 %"
         ],
         [
-          "Sectoriales (phased array)",
-          "PA1-5A, PA3-9B, PN2-4 y SP3-8"
+          "Presión de trabajo",
+          "700 a 1060 hPa"
         ],
         [
-          "Endocavitarios",
-          "EV2-10A, EVN4-9 y ER4-9"
-        ],
-        [
-          "Volumétricos",
-          "VN4-8"
-        ],
-        [
-          "Doppler continuo",
-          "DP2B"
-        ],
-        [
-          "Tecnología",
-          "Varios son S-Vue Transducer, la gama avanzada de Samsung"
+          "Almacenamiento y transporte",
+          "−25 a 60 °C, 20 a 90 % de humedad"
         ]
       ]
     }
   ],
+  "incluye": [
+    "Abdomen y partes pequeñas",
+    "Obstetricia y ginecología",
+    "Cardiología adulta y pediátrica",
+    "Vascular y musculoesquelético",
+    "Urología",
+    "Pediatría"
+  ],
   "revisar": [
-    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este equipo: su catálogo es de prestaciones y transductores. Faltan los datos duros —canales, rango de frecuencias, profundidad, medidas, peso y consumo—. Para una licitación hay que pedirlos al fabricante o al asesor de A. Jaime Rojas.",
-    "Samsung advierte que no todos los productos, funciones, opciones y transductores están disponibles en todos los países. Confirmar con el proveedor qué transductores se pueden traer al Perú.",
-    "NerveTrack se vende con licencia que hay que renovar para seguir usándola. No ofrecerla como incluida sin confirmarlo."
+    "Los datos duros salen de la hoja de datos del fabricante HS40 Data Sheet V1.00 Rev02, de mayo de 2017. Ese documento lleva aviso de confidencialidad de Samsung Medison; se tomaron de él solo los valores de especificación. Si se quiere citar la fuente en una licitación, conviene pedirle a Samsung la hoja oficial vigente.",
+    "Por la fecha de la hoja, la lista de transductores es la de 2017. En 2021 Samsung añadió el transductor CA4-10M y la función NerveTrack, que aparecen en el catálogo pero no en esta hoja. El catálogo actual también lista CA1-7AD, LN5-12, L5-12/50, L4-7, LS6-15, LA2-9S, L3-22, LA3-22AI, PA1-5A, PA3-9B, SP3-8, EV2-10A y ER4-9.",
+    "Samsung advierte que no todos los productos, funciones, opciones y transductores están disponibles en todos los países. Confirmar con el proveedor qué se puede traer al Perú.",
+    "NerveTrack se vende con licencia que hay que renovar. No ofrecerla como incluida sin confirmarlo.",
+    "El teclado físico, la unidad óptica, el calentador de gel y el ECG son opcionales."
   ]
 }

@@ -2,15 +2,48 @@
   "_nota": "Ficha técnica del fabricante. Mismo formato que data/fichas/ (alquiler): scripts/generar_paginas_venta.py la muestra en la pestaña «Parámetros técnicos» de la página del equipo y arma con ella la hoja A4 de la que sale el PDF. Si este archivo no existe, la página no muestra parámetros ni ofrece el PDF. «revisar» es lo que Sinergia debe confirmar con el fabricante.",
   "id": "imagenes-v8",
   "titulo": "Ecógrafo rodable premium Samsung V8",
-  "resumen": "Ecógrafo de carro de gama premium con monitor LED de 23,8 pulgadas, pantalla táctil inclinable de 14 pulgadas y disco de estado sólido.",
-  "fuente": "catálogo oficial del fabricante Samsung Medison «V8» (CT-V8 V1.0-GI-ftw-210929-EN) y ficha del producto en samsunghealthcare.com",
+  "resumen": "Ecógrafo de carro de gama premium con monitor LCD de 23,8 pulgadas con retroiluminación LED, pantalla táctil inclinable de 14 pulgadas, cuatro puertos de sonda activos, profundidad de 2 a 55 cm y funciones asistidas por inteligencia artificial.",
+  "fuente": "hoja de especificaciones del fabricante «V8 Technical Specifications» y «V8 Transducer Guide» (1-V8-102 rev03, v1.07) de Samsung / Boston Imaging, el catálogo «V8» (CT-V8 V1.0) y el expediente 510(k) K250999 de la FDA",
   "secciones": [
+    {
+      "titulo": "Medidas, peso y alimentación",
+      "filas": [
+        [
+          "Ancho",
+          "559 mm"
+        ],
+        [
+          "Profundidad",
+          "964 mm"
+        ],
+        [
+          "Peso",
+          "80 kg aproximadamente"
+        ],
+        [
+          "Alimentación",
+          "100 a 240 V~, 50/60 Hz"
+        ],
+        [
+          "Consumo",
+          "800 VA como máximo"
+        ],
+        [
+          "Ruido",
+          "39 dB"
+        ],
+        [
+          "Panel de control",
+          "De altura regulable y giratorio"
+        ]
+      ]
+    },
     {
       "titulo": "Pantallas y almacenamiento",
       "filas": [
         [
           "Monitor",
-          "LCD LED de 23,8 pulgadas"
+          "LCD de 23,8 pulgadas con retroiluminación LED; versión de 27 pulgadas OLED como opción"
         ],
         [
           "Pantalla táctil",
@@ -23,56 +56,159 @@
       ]
     },
     {
-      "titulo": "Tecnologías y flujo de trabajo",
+      "titulo": "Puertos de sonda",
       "filas": [
         [
-          "ElastoScan+",
-          "Elastografía"
+          "Puertos activos",
+          "4"
         ],
         [
-          "S-Detect",
-          "Apoyo a la caracterización de lesiones"
+          "Puerto de sonda lápiz",
+          "Opcional"
         ],
         [
-          "EzCompare",
-          "Comparación de estudios"
-        ],
-        [
-          "EzExam",
-          "Protocolos de examen"
-        ],
-        [
-          "SonoSync",
-          "Sincronización de estudios"
-        ],
-        [
-          "BatteryAssist",
-          "Respaldo de batería para el traslado"
-        ],
-        [
-          "S-Vue Transducer",
-          "Tecnología avanzada de transductores de Samsung"
+          "Tarjeta CW",
+          "Opcional"
         ]
       ]
     },
     {
-      "titulo": "Transductores del catálogo",
+      "titulo": "Imagen",
       "filas": [
         [
-          "Convexos",
-          "CA3-10A y CA1-7S, para abdomen, obstetricia, ginecología, pediatría, musculoesquelético, vascular, urología y tórax"
+          "Rango de profundidad",
+          "2 a 55 cm, según la sonda y el preajuste"
         ],
         [
-          "Lineales",
-          "LA2-14A, LA4-18A y LA2-9A, para partes pequeñas, vascular, musculoesquelético, abdomen y pediatría"
+          "Arquitectura",
+          "Crystal Architecture, con transductores S-Vue de cristal único"
+        ],
+        [
+          "Modos según la FDA",
+          "2D, Doppler color, Doppler de potencia, M, PW, CW, TDI, TDW, ElastoScan, modos combinados, multiimagen (dual y cuádruple) y 3D/4D"
+        ],
+        [
+          "Elastografía",
+          "ElastoScan+"
+        ],
+        [
+          "Apoyo al diagnóstico",
+          "S-Detect para caracterización de lesiones"
+        ],
+        [
+          "Flujo de trabajo",
+          "EzCompare para comparar estudios, EzExam con protocolos de examen y SonoSync para sincronizar estudios"
+        ],
+        [
+          "Asistentes con inteligencia artificial",
+          "BiometryAssist, ViewAssist, HeartAssist, EzAssist y EzTrainer"
+        ],
+        [
+          "Traslado",
+          "BatteryAssist, con paquetes de batería opcionales"
+        ]
+      ]
+    },
+    {
+      "titulo": "Transductores (banda y campo de visión)",
+      "filas": [
+        [
+          "Convexo CA1-7S",
+          "1 a 7 MHz · 102° · abdomen, ginecología, musculoesquelético, obstetricia, pediatría, tórax, urología y vascular"
+        ],
+        [
+          "Convexo CA3-10A",
+          "3 a 10 MHz · 68° · las mismas aplicaciones"
+        ],
+        [
+          "Convexo CA4-10M",
+          "4 a 10 MHz · 91° · abdomen, pediatría y vascular"
+        ],
+        [
+          "Lineal LA2-14A",
+          "2 a 14 MHz · 50 mm · abdomen, musculoesquelético, pediatría, partes pequeñas, tórax, urología y vascular"
+        ],
+        [
+          "Lineal LA2-16S",
+          "2 a 16 MHz · 37,2 mm · musculoesquelético, partes pequeñas y vascular"
+        ],
+        [
+          "Lineal LA2-9S",
+          "2 a 9 MHz · 44 mm · abdomen, musculoesquelético, pediatría, partes pequeñas, urología y vascular"
+        ],
+        [
+          "Lineal LA3-22",
+          "3 a 22 MHz · 25,5 mm · musculoesquelético, pediatría, partes pequeñas y vascular"
+        ],
+        [
+          "Lineal LA3-22AI",
+          "3 a 22 MHz · 25,5 mm · intraoperatorio y musculoesquelético"
+        ],
+        [
+          "Lineal LA4-18AD",
+          "4 a 18 MHz · 37,4 mm · abdomen, musculoesquelético, pediatría, partes pequeñas, urología y vascular"
+        ],
+        [
+          "Volumétrico CV1-8A",
+          "1 a 8 MHz · 70° · 3D/4D · abdomen, ginecología, obstetricia y urología"
+        ],
+        [
+          "Volumétrico EV2-10A",
+          "2 a 10 MHz · 180° · endocavitario 3D/4D · ginecología, obstetricia y urología"
+        ],
+        [
+          "Sectorial PA1-5A",
+          "1 a 5 MHz · 90° · abdomen, cardiología, pediatría, Doppler transcraneal, tórax y vascular"
+        ],
+        [
+          "Sectorial PA3-8B",
+          "3 a 8 MHz · 90° · las mismas aplicaciones"
+        ],
+        [
+          "Sectorial PA4-12B",
+          "4 a 12 MHz · 90° · las mismas aplicaciones"
+        ],
+        [
+          "Lápiz DP2B",
+          "2 MHz · Doppler continuo, cardiología y vascular"
+        ]
+      ]
+    },
+    {
+      "titulo": "Aplicaciones",
+      "filas": [
+        [
+          "Áreas",
+          "Imagen general, salud de la mujer, cardiovascular y musculoesquelético"
+        ],
+        [
+          "Según la FDA (K250999)",
+          "Fetal y obstetricia, abdomen, ginecología, intraoperatorio, pediatría, órganos pequeños, cefálica neonatal, cefálica en adultos, transrectal, transvaginal, musculoesquelético convencional y superficial, urología, cardiología adulta y pediátrica, tórax, transesofágico cardiaco y vaso periférico"
+        ],
+        [
+          "Clase de riesgo (FDA)",
+          "Clase II, códigos IYN, IYO, ITX, LLZ y QIH; 21 CFR 892.1550, 892.1560, 892.1570 y 892.2050"
+        ],
+        [
+          "Índices en pantalla",
+          "Índice mecánico e índice térmico, mostrados automáticamente en tiempo real"
         ]
       ]
     }
   ],
+  "incluye": [
+    "Abdomen y partes pequeñas",
+    "Obstetricia y ginecología",
+    "Cardiología adulta y pediátrica",
+    "Vascular y musculoesquelético",
+    "Urología",
+    "Intraoperatorio"
+  ],
   "revisar": [
-    "ESTA FICHA ESTÁ INCOMPLETA. El fabricante no publica tabla de especificaciones de este equipo: su catálogo es de prestaciones y transductores. Faltan los datos duros —canales, rango de frecuencias, profundidad, medidas, peso y consumo—. Para una licitación hay que pedirlos al fabricante o al asesor de A. Jaime Rojas.",
-    "Samsung advierte que el producto, sus funciones, opciones y transductores no están disponibles en todos los países, y que las ventas dependen de la aprobación regulatoria. Confirmar con el proveedor antes de ofrecer una configuración.",
+    "Los números físicos y eléctricos salen de la hoja de especificaciones del fabricante y de la ficha técnica de su distribuidor oficial en Europa. El monitor de 27 pulgadas OLED es opción; el de serie es el de 23,8 pulgadas.",
+    "Samsung advierte que el producto, sus funciones, opciones y transductores no están disponibles en todos los países, y que la venta depende de la aprobación regulatoria. Confirmar con el proveedor antes de ofrecer una configuración.",
     "El valor de deformación de ElastoScan+ no aplica en Estados Unidos y Canadá; en el Perú sí, pero conviene confirmarlo.",
+    "La tarjeta CW, el puerto de sonda lápiz, los paquetes de batería y SonoSync son opcionales.",
     "Los transductores se cotizan aparte y definen las aplicaciones."
   ]
 }
