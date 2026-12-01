@@ -330,7 +330,7 @@ try:
 except Exception:
     TERMINOS = {'garantiaMeses': 12, 'plazoStock': 'de 2 a 5 días hábiles',
                 'plazoPedido': 'se confirma al emitir la cotización',
-                'pago': '50 % con la orden de compra y 50 % contra entrega.',
+                'pago': '60 % con la orden de compra y 40 % contra entrega.',
                 'incluye': 'Manual de usuario, certificado de garantía y capacitación de uso.'}
 
 

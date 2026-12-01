@@ -1454,6 +1454,13 @@
  ],
  "fotosFijas": {
   "_nota": "Fotos que reemplazan a la del proveedor cuando la suya está equivocada (id de la fila → fotos).",
+  "ca-mi-new-askir-230-12v-br": [
+   "img/venta/ca-mi-new-askir-230-12v-br.jpg",
+   "img/venta/web-askir230-equipo.jpg",
+   "img/venta/web-askir230-frasco2.jpg",
+   "img/venta/web-askir230-accesorios.jpg",
+   "img/venta/web-askir230-manual.jpg"
+  ],
   "cu-medical-cu-sp1-auto": [
    "img/venta/cu-medical-cu-sp1-auto.jpg",
    "img/venta/web-cu-sp1-auto-etiquetas.jpg",

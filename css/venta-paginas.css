@@ -278,3 +278,8 @@ details.pt .pt-tabla{margin:0}
   .pt-dest{grid-template-columns:1fr 1fr}
   .pt-tabla th{width:46%}
 }
+
+/* La miniatura de la ficha: el HTML le marca 120x90 y la dejaba parada, asi que
+   recortaba los costados y el equipo salia mochado. Con height auto manda el
+   aspect-ratio 1 de alquiler.css, y contain mete la foto entera. */
+.gal-minis img{height:auto;object-fit:contain;background:#fff}

@@ -880,17 +880,17 @@ function cargarPortal(){
   PORTAL_ESTADO='cargando';
 
   const css=document.createElement('link');
-  css.rel='stylesheet'; css.href='css/13-clientes.css?v=7a3e5c3e';
+  css.rel='stylesheet'; css.href='css/13-clientes.css?v=900992c7';
   document.head.appendChild(css);
   /* panel de expedientes (proyectos tipo "expediente"): sólo se carga con el portal,
      el resto del sitio no paga sus ~120 KB */
   const cssEx=document.createElement('link');
-  cssEx.rel='stylesheet'; cssEx.href='css/15-expediente.css?v=7a3e5c3e';
+  cssEx.rel='stylesheet'; cssEx.href='css/15-expediente.css?v=900992c7';
   document.head.appendChild(cssEx);
-  ['js/06-expediente.js?v=7a3e5c3e','js/06-tablero.js?v=7a3e5c3e'].forEach(src=>{ const e=document.createElement('script'); e.src=src; e.async=false; document.head.appendChild(e); });
+  ['js/06-expediente.js?v=900992c7','js/06-tablero.js?v=900992c7'].forEach(src=>{ const e=document.createElement('script'); e.src=src; e.async=false; document.head.appendChild(e); });
 
   const js=document.createElement('script');
-  js.src='js/06-clientes.js?v=7a3e5c3e'; js.async=false;      // async=false: se ejecuta después de los dos anteriores, en orden
+  js.src='js/06-clientes.js?v=900992c7'; js.async=false;      // async=false: se ejecuta después de los dos anteriores, en orden
   js.onload=()=>{
     PORTAL_ESTADO='listo';
     /* Ya existen las funciones reales: se pinta lo que corresponda. */
@@ -4047,7 +4047,7 @@ var VCOT_ENLACE_MAX = 1400;
 /* Términos de la cotización de venta: se pueden cambiar sin tocar código. */
 var VCOT_TERM = {vigenciaDias: 15, plazoStock: 'de 2 a 5 días hábiles',
   plazoPedido: 'se confirma al emitir la cotización', garantiaMeses: 12,
-  pago: '50 % con la orden de compra y 50 % contra entrega, salvo acuerdo distinto por escrito.',
+  pago: '60 % con la orden de compra y 40 % contra entrega, salvo acuerdo distinto por escrito.',
   incluye: 'Manual de usuario, certificado de garantía y capacitación de uso en la entrega.',
   /* Cuándo el viaje corre por cuenta de Sinergia. Ver data/terminos-venta.json. */
   instalacionIncluida: {desde: 40000, topePasaje: 260, desdePasajeCompleto: 80000,
